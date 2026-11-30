@@ -9,6 +9,9 @@ Phones: full-screen map with a pull-up list (peek / half / full); the page title
 
 comms:  communities from atlas_data.json with n, sub, homes, p, r12 (sold range, last 12 months)
 groups: [(area key, area label, [communities])]
+phone_snap: phones only. True (default) when the map sits right under a short title: the list panel floats
+        at the bottom of the screen and a scroll that stops above the map settles on it. False when there is
+        real content above the map (a home page film): the panel stays inside the map and scrolling is free.
 zone:   optional Leaflet rings ([[lat, lng], ...]) of a school attendance boundary, drawn as a
         dashed outline with everything outside it shaded; the map frames the zone.
 Stdlib only.
@@ -127,7 +130,7 @@ HEAD_JS = """<script>
 </script>"""
 
 
-def explorer(comms, groups, colors, pages, area_pages, *, list_title, hint, map_aria, map_note, zone=None, label_zoom=15, frame=None, levels=None):
+def explorer(comms, groups, colors, pages, area_pages, *, list_title, hint, map_aria, map_note, zone=None, label_zoom=15, frame=None, levels=None, phone_snap=True):
     def link(c):
         return pages.get(c["n"])
 
@@ -199,7 +202,7 @@ def explorer(comms, groups, colors, pages, area_pages, *, list_title, hint, map_
     js = '''<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="/assets/basemap.js"></script>
 <script>
-var HUB=''' + json.dumps(mdata, separators=(",", ":")) + ''';
+var HUB=''' + json.dumps(mdata, separators=(",", ":")) + ''', SNAP=''' + json.dumps(phone_snap) + ''';
 (function(){
   var C=HUB.c, A=HUB.areas, sel=-1, area=null;
   var wide=window.matchMedia('(min-width:980px)');
@@ -283,7 +286,7 @@ var HUB=''' + json.dumps(mdata, separators=(",", ":")) + ''';
   // ---- phone pull-up panel: peek / half / full ----
   function place(h){card.style.bottom=(off()+h+10)+'px';card.style.visibility=h>XP.clientHeight*.7?'hidden':'';}
   var head=document.getElementById('shHead'), btn=document.getElementById('shBtn'), state='peek';
-  function off(){return wide.matches?0:Math.max(0,Math.round(XP.getBoundingClientRect().top));}
+  function off(){return wide.matches||!SNAP?0:Math.max(0,Math.round(XP.getBoundingClientRect().top));}
   function hts(){var H=XP.clientHeight-off();return {peek:HUB.lv?206:150,half:Math.round(H*.55),full:H-8};}
   function snap(st){if(wide.matches){SH.style.height='';card.style.bottom='';return;}state=st;SH.style.height=hts()[st]+'px';place(hts()[st]);
     btn.textContent=st==='full'?'Show map':'Show list';btn.setAttribute('aria-expanded',st==='peek'?'false':'true');}
@@ -324,7 +327,7 @@ var HUB=''' + json.dumps(mdata, separators=(",", ":")) + ''';
   var lastY=window.scrollY,down=true,se;
   window.addEventListener('scroll',function(){lift();var y=window.scrollY;if(y!==lastY)down=y>lastY;lastY=y;
     clearTimeout(se);se=setTimeout(function(){if(wide.matches||boot)return;var t=xpTop(),y=window.scrollY;
-      if(y>4&&y<t-2){(down?toMap:toTitle)();return;}
+      if(SNAP&&y>4&&y<t-2){(down?toMap:toTitle)();return;}
       // settled: the map changed size on screen, so center all the neighborhoods again
       if(!userMoved&&!area&&sel<0)fitAll();},140);},{passive:true});
   fit();window.addEventListener('resize',function(){fit();snap(state);});

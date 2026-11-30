@@ -137,7 +137,7 @@ def main():
     xp = explorer(xcomms, xgroups, COLORS, pages, {}, list_title="Communities by Area",
                   hint="Every condo and townhome community in Carmel Valley, grouped by area. Open an area to see its communities, their type and how many homes each has, then tap one to find it on the map.",
                   map_aria="Map of Carmel Valley condo and townhome communities",
-                  map_note="Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.")
+                  map_note="Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.", phone_snap=False)
 
     # ---------- FAQ ----------
     biggest = max(groups, key=lambda g: len(g[2]))
@@ -197,12 +197,37 @@ def main():
     desc = "A directory of every condo and townhome community in Carmel Valley, San Diego, with home counts and links to each community guide."
     assert len(title) <= 60 and len(desc) <= 155, (len(title), len(desc))
     hero_key = "carmel-valley/arborlake/arborlake-carmel-valley-32.jpg"
-    hero = shell.hero("Every Condo and Townhome Community in Carmel Valley", [(None, "Home")],
-                      img=shell.lib_img(hero_key, "Arborlake condos around the lake in Carmel Valley", eager=True),
-                      eyebrow="Carmel Valley &middot; San Diego 92130",
-                      ctas=[("#map-section", "Explore the map"), ("#communities", "Browse by area")],
-                      extra=f'<div class="dir-stats"><div><b>{len(comms)}</b>communities</div><div><b>{homes_floor}+</b>homes</div><div><b>{len(groups)}</b>areas</div></div>')
-    body = f'''<section class="band intro-band"><div class="wrap narrow prose">
+    # PHR-style film: one line and one button per screen, photos of Carmel Valley condo communities only
+    hero = shell.chapters([
+        (hero_key, "Arborlake condos around the lake in Carmel Valley", "h1",
+         "Every Condo and Townhome Community in Carmel Valley", "#map-section", "Explore the map"),
+        ("carmel-valley/the-heights/the-heights-carmel-valley-08.jpg", "Palm-lined entry drive at The Heights in Carmel Valley", "h2",
+         "Compare communities, area by area", "#communities", "Browse by area"),
+        ("carmel-valley/arborlake/arborlake-carmel-valley-24.jpg", "The lake and condos at Arborlake in Carmel Valley", "h2",
+         "Know what your condo is worth", "/home-value/", "Get your home&rsquo;s value"),
+        ("carmel-valley/del-mar-villas/del-mar-villas-carmel-valley-17.jpg", "Del Mar Villas condo building in Carmel Valley", "h2",
+         "Questions about a Carmel Valley condo? Ask Sez.", "#contact", "Talk to Sez"),
+    ])
+    # guide tiles: one big photo per community guide
+    gt = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "tools", "communities", "*.json"))):
+        c = json.load(open(f, encoding="utf-8"))
+        fx = {x["icon"]: html.unescape(x["value"]) for x in c.get("facts", [])}
+        kind = {"condo": "condos", "town": "townhomes"}.get(c.get("type"), "homes")
+        line = " &middot; ".join(v for v in [f'{fx["units"]} {kind}' if "units" in fx else "", f'built {fx["built"]}' if "built" in fx else ""] if v)
+        hp, alt = c["hero"].get("photo"), c["hero"].get("photo_alt", c["hero"]["alt"])
+        if hp:
+            img = shell.lib_img(hp, alt, sizes="(max-width: 600px) 80vw, (max-width: 900px) 50vw, 400px", widths=(640, 960, 1600))
+        else:
+            img = f'<img src="{c["hero"]["img"]}" alt="{e(alt)}" width="1275" height="840" loading="lazy" decoding="async" sizes="(max-width: 600px) 80vw, (max-width: 900px) 50vw, 400px">'
+        gt.append((c["path"], e(c["name"]), line, img))
+    guide_tiles = shell.tiles(gt)
+    body = f'''{shell.sez_hello("Ask me anything about Carmel Valley condos and townhomes.")}
+<section class="band"><div class="wrap">
+<h2 class="center">Carmel Valley condo and townhome guides</h2>
+{guide_tiles}
+</div></section>
+<section class="band intro-band"><div class="wrap narrow prose">
 <p class="lead" data-speakable>Carmel Valley (San Diego, 92130) has {len(comms)} condo and townhome communities with more than {homes_floor} homes between them, spread across {len(groups)} areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.</p>
 <p>For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
 </div></section>
@@ -233,7 +258,7 @@ def main():
 {faq_html}
 </div></section>'''
     extra_head = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">\n'
-                  + shell.RS_HEAD + xp["head_js"] + "\n")
+                  + shell.RS_HEAD + '<script src="/assets/chapters.js?v=1" defer></script>\n' + xp["head_js"] + "\n")
     tail = jsonld + "\n" + xp["js"] + '''
 <script>
 // area cards: "Show on map" picks the community in the list beside the map

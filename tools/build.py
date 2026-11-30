@@ -140,6 +140,44 @@ def hero(h1, crumbs, *, img="", eyebrow="", lead="", ctas=(), extra=""):
 </div></div></section>'''
 
 
+def chapters(items):
+    """Home page film (pacifichighlandsranchhomes.com pattern): full-bleed photos that settle into a rounded frame,
+    one headline and one button per screen. items: [(photo key, alt, tag, headline, href, button)]. assets/chapters.js."""
+    n = len(items)
+    media, texts, dots = [], [], []
+    for i, (key, alt, tag, line, href, cta) in enumerate(items):
+        p = _catalog()[key]
+        ss = ", ".join(f"{photo_src(key, w)} {w}w" for w in (640, 960, 1600, 2400))
+        a = "" if i == 0 else "data-"
+        img = (f'<img {a}src="{photo_src(key, 1600)}" {a}srcset="{ss}" sizes="100vw" width="{p["width"]}" height="{p["height"]}" '
+               f'alt="{e(alt)}"{" fetchpriority=high" if i == 0 else ""} decoding="async">')
+        media.append(f'<div class="ch-media{" on" if i == 0 else ""}">{img}</div>')
+        texts.append(f'<section class="ch-slide" style="top:{i * 100}%" aria-label="Part {i + 1} of {n}"><div class="ch-text">'
+                     f'<{tag}>{line}</{tag}><div class="ctas"><a class="btn" href="{href}">{cta}</a></div></div></section>')
+        dots.append(f'<button type="button" class="ch-dot{" on" if i == 0 else ""}" data-ch="{i}" aria-label="Go to part {i + 1} of {n}"'
+                    f'{" aria-current=true" if i == 0 else ""}></button>')
+    return ('<div class="chapters" id="chapters"><div class="ch-stage">' + "".join(media)
+            + '<div class="ch-texts">' + "".join(texts) + '</div><div class="ch-dots">' + "".join(dots) + '</div></div>'
+            + '<div class="ch-panels" aria-hidden="true">' + '<div class="chapter"></div>' * n + '</div></div>')
+
+
+def sez_hello(line):
+    """Sez, right after the home page film."""
+    return f'''<section class="sez-hello"><div class="wrap narrow">
+<img src="{SEZ_IMG}" alt="Sez Sezer, Keller Williams Realty" width="112" height="112" decoding="async">
+<p class="hello-line">{line}</p>
+<p class="hello-who">Sez Sezer &middot; Keller Williams Realty</p>
+<div class="ctas"><a class="btn" href="sms:{PHONE}">Text Sez</a><a class="btn ghost" href="tel:{PHONE}">Call {PHONE_TXT}</a></div>
+</div></section>'''
+
+
+def tiles(items):
+    """Big photo tiles, title on the photo, one short line; a swipe row on phones. items: [(href, title, line, img tag)]."""
+    return '<div class="tiles">' + "".join(
+        f'<a class="tile" href="{h}"><span class="tile-img">{img}<span class="tile-title">{t}</span></span>'
+        f'<span class="tile-line">{line}</span></a>' for h, t, line, img in items) + '</div>'
+
+
 def contact(h2, lead, subject="Carmel Valley condo question"):
     """Sez's contact section: text, call or email, worded for the page."""
     mail = f"mailto:{EMAIL}?subject={e(subject).replace(' ', '%20')}"
