@@ -4,15 +4,15 @@
 
 Source page: https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/
 
-[The Heights Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
-![The Heights community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-heights-townhomes-carmel-valley.webp)
+![Palm-lined entry drive at The Heights in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-heights/the-heights-carmel-valley-08.jpg)
 
 *Carmel Valley · 92130*
 
 ## The Heights Townhomes for Sale
 
 A gated, Spanish-Mediterranean community built in 2003 on Carmel Country Road, a 5-minute walk from Carmel Valley Middle School — guided by an agent who has specialized in this community for more than 11 years.
+
+## The Heights Quick Facts
 
 - **Recent Sales:** $585K–$1.1M
 - **Monthly Dues:** $392–$485/mo
@@ -23,6 +23,14 @@ A gated, Spanish-Mediterranean community built in 2003 on Carmel Country Road, a
 - **Tax Rate:** ~1.1%
 - **Time to Sell:** ~3 weeks
 
+*Live MLS listings*
+
+## Homes for Sale Around The Heights
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[The Heights Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where The Heights Sits in Carmel Valley
@@ -31,9 +39,7 @@ Central Carmel Valley on Carmel Country Road, a short walk from Carmel Valley Mi
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9472%2C-117.2281)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District · about 0.5 miles · some listings show Carmel Creek; confirm with the district
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District · about 0.2 miles
@@ -42,9 +48,7 @@ Central Carmel Valley on Carmel Country Road, a short walk from Carmel Valley Mi
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Carmel Valley Middle School — ~5 min walk
 - Carmel Creek Elementary — ~9 min walk
@@ -54,7 +58,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - One Paseo — ~15 min walk
 - Torrey Pines High School — ~0.7 miles
 
-*The First Question*
+*The first question*
 
 ## What 1, 2 and 3 Bedrooms Actually Cost
 
@@ -88,6 +92,8 @@ Over the last 5 years, sales split across all three sizes: 12 one-bedrooms, 9 tw
 
 Closed MLS sales, last 5 years.
 
+*Life here*
+
 ## Life at The Heights
 
 Built in 2003, The Heights is a gated community on Carmel Country Road with tile roofs, stucco exteriors and mature palms. Most homes are recorded as condominiums in the MLS, even though the community is often called a townhome community, and they range from 1-bedroom starter homes to 3-bedrooms of more than 1,400 sq ft. See the full [The Heights community profile](https://www.carmelvalley.com/condos-for-sale/the-heights/).
@@ -98,7 +104,7 @@ Built in 2003, The Heights is a gated community on Carmel Country Road with tile
 - **Walk to school and errands.** Carmel Valley Middle School is about 5 minutes on foot, and Del Mar Highlands Town Center about 11.
 - **Room to grow.** With 1-, 2- and 3-bedroom homes, you can move up within the community instead of leaving it.
 
-*Around the Community*
+*Around the community*
 
 ## A Look Around The Heights
 
@@ -158,7 +164,7 @@ $392–$485/month
 
 The Heights' dues are mid-range for nearby communities, and include a gated entrance. Ranges are from 2025–2026 MLS listings.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Communities to Compare
 
@@ -204,11 +210,11 @@ Built around a lake with fountains and waterfalls, with no Mello-Roos.
 
 [Arborlake condos for sale →](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## The Heights Prices & Sales
 
-In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -265,27 +271,17 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 *Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/#sold-data*
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Home at The Heights Worth?
 
-$790,000
-
-Median sale price, last 12 months
-
-$739
-
-Average price per sq ft, last 12 months
-
-9 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $790,000
+- **Average price per sq ft, last 12 months:** $739
+- **Closed in the last 12 months:** 9 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every The Heights sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my The Heights home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is The Heights the Right Community for You?
 
@@ -303,8 +299,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Condo ownership** — Most homes are recorded as condominiums, so check the floor plan and what the association insures before you buy.
 - **Elementary assignment varies in listings** — Most show Carmel Del Mar Elementary, some Carmel Creek. Confirm with Del Mar Union for the specific address.
 - **Few sales a year** — About 6 homes a year have sold here, so the right size may take time to come up.
-
-*Good to Know*
 
 ## The Heights FAQs
 
@@ -340,20 +334,14 @@ About 6 homes a year have sold here over the last 5 years, with a median of abou
 
 Most listings show Carmel Del Mar Elementary (Del Mar Union), Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union); some show Carmel Creek Elementary instead. Canyon Crest Academy is a district-wide option. Confirm with each district for a specific address.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About The Heights?
 
 Whether you're buying your first home or selling at The Heights, let's talk strategy. No pressure — just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

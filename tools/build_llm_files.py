@@ -56,7 +56,8 @@ SKIP_TAGS = {"script", "style", "svg", "noscript", "button", "template",
              "nav", "select", "textarea", "input", "label", "canvas"}
 SKIP_CLASSES = {"fs-bar", "map-click-catch", "map-expand-hint", "quick-rail",
                 "bottom-nav", "hero-ctas", "listings-tag", "cl-open",
-                "cl-closed", "cl-icon", "trend-legend", "loc-map-tools", "am-num", "tour-num", "vp-num", "masthead"}
+                "cl-closed", "cl-icon", "trend-legend", "loc-map-tools", "am-num", "tour-num", "vp-num", "masthead",
+                "skip", "ctas", "cmp-arrow"}
 # Placeholders that JavaScript replaces with live MLS data on the HTML page.
 LIVE_CLASSES = {"snap-state", "sold-state", "trend-state"}
 # Two-part "value + label" widgets rendered as one "Label: value" line.

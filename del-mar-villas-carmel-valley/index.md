@@ -4,15 +4,15 @@
 
 Source page: https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/
 
-[Del Mar Villas Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
-![Del Mar Villas condos in Carmel Valley](https://www.carmelvalleycondos.com/images/del-mar-villas-condos-carmel-valley.webp)
+![Del Mar Villas condo building in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/del-mar-villas/del-mar-villas-carmel-valley-17.jpg)
 
 *Carmel Valley · 92130*
 
 ## Del Mar Villas Condos for Sale in Carmel Valley
 
 216 single-level condo homes on park-like grounds off Carmel Creek Road, with the elementary and middle schools about a third of a mile away — guided by an agent who has specialized in Carmel Valley condos for more than 11 years.
+
+## Del Mar Villas Quick Facts
 
 - **Recent Sales:** $593K–$700K
 - **Monthly Dues:** $330–$370/mo
@@ -23,6 +23,14 @@ Source page: https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/
 - **Tax Rate:** ~1.07%
 - **Time to Sell:** ~3 weeks
 
+*Live MLS listings*
+
+## Homes for Sale Around Del Mar Villas
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[Del Mar Villas Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where Del Mar Villas Sits in Carmel Valley
@@ -31,9 +39,7 @@ Central Carmel Valley on Carmel Creek Road, between Route 56 and Del Mar Heights
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9442%2C-117.2312)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District · about 0.3 miles
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District · about 0.3 miles
@@ -42,9 +48,7 @@ Central Carmel Valley on Carmel Creek Road, between Route 56 and Del Mar Heights
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Carmel Grove Park — Next door
 - Carmel Valley Recreation Center & Library — ~5 min walk
@@ -55,7 +59,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - Interstate 5 — ~2.5 miles
 - Del Mar beaches — ~3.5 miles
 
-*The First Question*
+*The first question*
 
 ## What a 1-Bed vs. a 2-Bed Sells For
 
@@ -81,6 +85,8 @@ About two of every three sales are 2-bedrooms. The 1-bedroom plan is one of the 
 
 Closed MLS sales, last 5 years.
 
+*Life here*
+
 ## Life at Del Mar Villas
 
 Del Mar Villas was built in 1990 as an apartment community and became condominiums in 2004. That history explains two things buyers notice right away: grounds with more than 30 years of mature trees and lawn, and an amenity list larger than most Carmel Valley condo complexes at this price. Every home is a single-level flat with its own patio or balcony.
@@ -91,7 +97,7 @@ Del Mar Villas was built in 1990 as an apartment community and became condominiu
 - **Walk to everything else.** The recreation center and library, Piazza Carmel, One Paseo and Del Mar Highlands Town Center are all within a 12-minute walk.
 - **Low monthly dues.** Dues of about $330–$370 a month are among the lowest of any Carmel Valley condo community, and they cover water and trash.
 
-*Around the Community*
+*Around the community*
 
 ## A Look Around Del Mar Villas
 
@@ -151,7 +157,7 @@ $330–$370/month
 
 Del Mar Villas has the lowest monthly dues of these nearby condo communities. It does carry a small Mello-Roos tax, which The Lakes does not. Ranges are from 2025–2026 MLS listings.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Condo Communities
 
@@ -205,11 +211,11 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 [Elysian townhomes in Carmel Valley →](https://www.carmelvalley.com/townhomes-for-sale/elysian/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## Del Mar Villas Prices & Sales
 
-In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -251,27 +257,17 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 *Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/#sold-data*
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Del Mar Villas Condo Worth?
 
-$599,000
-
-Median sale price, last 12 months
-
-$939
-
-Average price per sq ft, last 12 months
-
-2 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $599,000
+- **Average price per sq ft, last 12 months:** $939
+- **Closed in the last 12 months:** 2 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Del Mar Villas sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Del Mar Villas home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is Del Mar Villas the Right Community for You?
 
@@ -289,8 +285,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Covered parking, no garages** — Homes come with covered parking and storage, not private garages.
 - **Interiors vary a lot** — Built in 1990 and converted in 2004, so some homes are fully redone and others are close to original. The price gap can reach $100K.
 - **Mello-Roos** — A small special tax, about $366–$452 a year, on top of the property tax.
-
-*Good to Know*
 
 ## Del Mar Villas Carmel Valley FAQs
 
@@ -326,20 +320,14 @@ The median time on market over the last 5 years was about 20 days, so well-price
 
 Condition. Because the buildings date from 1990, buyers compare finishes closely, and a fully updated home can sell for $100K or more above one in original condition. Floor plan and location within the grounds matter next. I can show you which recent sales are true comparisons for your home.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About Del Mar Villas?
 
 Whether you're buying your first condo or selling at Del Mar Villas, let's talk strategy. No pressure, just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

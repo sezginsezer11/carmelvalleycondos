@@ -6,856 +6,51 @@
 <title>Carmel Valley Condo &amp; Townhome Communities (Directory)</title>
 <meta name="description" content="A directory of every condo and townhome community in Carmel Valley, San Diego, with home counts and links to each community guide.">
 <link rel="canonical" href="https://www.carmelvalleycondos.com/">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Carmel Valley Condos">
 <meta property="og:title" content="Carmel Valley Condo &amp; Townhome Communities (Directory)">
 <meta property="og:description" content="A directory of every condo and townhome community in Carmel Valley, San Diego, with home counts and links to each community guide.">
 <meta property="og:url" content="https://www.carmelvalleycondos.com/">
-<meta property="og:image" content="https://www.carmelvalleycondos.com/images/carmel-valley-condos-townhomes-san-diego.jpg">
+<meta property="og:image" content="https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=jpeg,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/markdown" href="https://www.carmelvalleycondos.com/index.md">
+<link rel="preconnect" href="https://photos.liveincarmelvalley.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=01a4bf08">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
-<style>
-  :root{
-    --ink:#101418;
-    --lake:#1456e8;
-    --lake-dark:#0d3eac;
-    --gold:#1456e8;
-    --label:#5b6470;
-    --paper:#f5f6f8;
-    --mist:#eef0f3;
-    --line:#e1e4e9;
-    --white:#ffffff;
-    --up:#15803d;
-    --serif:'Cormorant Garamond',Georgia,serif;
-    --sans:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
-    --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
-  a{color:var(--lake);text-decoration:none;transition:color .15s ease}
-  a:hover{color:var(--lake-dark)}
-  img{max-width:100%;height:auto;display:block}
-  .wrap{max-width:1156px;margin:0 auto;padding:0 28px}
-
-  /* ============ PRIMARY NAV ============ */
-  .masthead{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
-  .masthead .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 28px}
-  .brand{display:flex;flex-direction:column;line-height:1}
-  .brand .b-name{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--ink);letter-spacing:.01em}
-  .brand .b-sub{font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:#c9a96e;margin-top:6px;font-weight:500}
-  .primary-nav{display:flex;gap:4px;align-items:center}
-  .primary-nav a{font-size:14px;color:#37404a;font-weight:500;position:relative;padding:9px 12px;border-radius:7px}
-  .primary-nav a:hover{background:var(--paper);color:var(--ink)}
-  .nav-cta{background:var(--lake);color:var(--white)!important;padding:10px 18px!important;font-weight:600;border-radius:7px;margin-left:6px}
-  .nav-cta:hover{background:var(--lake-dark)!important}
-  .menu-toggle{display:none;background:none;border:none;cursor:pointer;font-size:24px;color:var(--ink)}
-  .nav-group{display:none}
-  @media(max-width:1080px){
-    .primary-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 65px);overflow-y:auto;background:var(--white);flex-direction:column;gap:0;border-bottom:1px solid var(--line);box-shadow:0 16px 32px rgba(16,20,24,.1)}
-    .primary-nav.open{display:flex}
-    .primary-nav a{width:100%;padding:16px 28px;border-bottom:1px solid var(--mist);border-radius:0}
-    .nav-cta{margin:16px 28px;text-align:center;border-radius:7px}
-    .menu-toggle{display:block}
-    .nav-group{display:block;width:100%}
-    .nav-group-label{padding:16px 28px 6px;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--label);font-weight:700;background:var(--paper)}
-    .nav-item{display:flex!important;align-items:center;gap:14px}
-    .nav-item svg{width:19px;height:19px;color:var(--lake);flex:none;stroke:currentColor;fill:none;stroke-width:1.6}
-  }
-
-  /* ============ BREADCRUMB ============ */
-  .breadcrumb{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:13px}
-  .breadcrumb .wrap{display:flex;align-items:center;gap:8px;padding:12px 28px;color:var(--label)}
-  .breadcrumb a{color:var(--label)}
-  .breadcrumb a:hover{color:var(--lake)}
-  .breadcrumb .sep{color:#c3c8cf}
-  .breadcrumb .current{color:var(--ink);font-weight:500}
-
-  /* ============ PAGE HERO (interior) ============ */
-  .page-hero{position:relative;min-height:38vh;display:flex;align-items:center;background:#2a3138;color:var(--white);overflow:hidden}
-  .page-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-  .page-hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(16,20,24,.42),rgba(16,20,24,.64))}
-  .page-hero-inner{position:relative;z-index:2;max-width:820px;padding:56px 28px;margin:0 auto;text-align:center}
-  .page-hero .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.02em;color:var(--white);background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:5px 14px;border-radius:100px;margin-bottom:20px;font-weight:600}
-  .page-hero h1{font-size:clamp(30px,4.6vw,48px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
-  .page-hero p{font-size:clamp(15px,1.6vw,17px);font-weight:400;margin:18px auto 0;max-width:600px;color:rgba(255,255,255,.92)}
-  .hero-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-  .hero-ctas .btn{padding:14px 28px}
-
-  /* ============ SECTION SCAFFOLD ============ */
-  section{padding:64px 0}
-  .sec-head{text-align:center;max-width:680px;margin:0 auto 40px}
-  .sec-head .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.02em;color:var(--lake);background:#eaf0fe;padding:5px 14px;border-radius:100px;font-weight:700;margin-bottom:14px}
-  .sec-head h2{font-size:clamp(26px,3.6vw,36px);font-weight:800;line-height:1.18;color:var(--ink);letter-spacing:-.02em}
-  .sec-head p{margin-top:14px;font-size:16px;color:var(--label);font-weight:400}
-
-  /* quick facts (moved under hero, before listings) */
-  .facts{background:var(--paper);padding:0;border-bottom:1px solid var(--line)}
-  .facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-  .fact{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;column-gap:6px;row-gap:2px;padding:16px 10px;text-align:center;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .fact:nth-child(4n+1){border-left:none}
-  .fact:nth-last-child(-n+4){border-bottom:none}
-  .fact svg{display:none}
-  .fact .lbl{order:-1;font-size:14px;color:var(--label);font-weight:500}
-  .fact .lbl::after{content:":"}
-  .fact .num{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
-  @media(max-width:760px){.facts-grid{grid-template-columns:repeat(2,1fr)}.fact:nth-child(4n+1){border-left:1px solid var(--line)}.fact:nth-child(2n+1){border-left:none}.fact:nth-last-child(-n+4){border-bottom:1px solid var(--line)}.fact:nth-last-child(-n+2){border-bottom:none}}
-
-  /* price & size at a glance (dashboard panel) */
-  .glance{background:var(--white)}
-  .glance-lede{max-width:680px;margin:0 auto 32px;font-size:15.5px;color:#333a42;text-align:center}
-  .glance-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .glance-grid.g3{grid-template-columns:repeat(3,1fr)}
-  @media(max-width:760px){.glance-grid.g3{grid-template-columns:1fr 1fr}.glance-grid.g3 .glance-card:last-child{grid-column:1/-1}}
-
-  .glance-card{background:var(--white);padding:26px 26px 22px}
-  .glance-card .gc-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
-  .glance-card .gc-head h3{font-size:16px;font-weight:800;color:var(--ink)}
-  .glance-card .gc-head .gc-count{font-family:var(--mono);font-size:12px;color:var(--label)}
-  .glance-row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-top:1px solid var(--mist)}
-  .glance-row:first-of-type{border-top:none}
-  .glance-row .gr-lbl{font-size:13px;color:var(--label)}
-  .glance-row .gr-val{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;text-align:right}
-
-  /* realscout listings CTA / map */
-  .listings{background:var(--white)}
-  .listings-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-  .listings-title{font-size:18px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
-  .listings-tag{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--lake);background:#eaf0fe;padding:5px 10px;border-radius:100px;font-weight:700;white-space:nowrap}
-  .rs-embed{width:100%;background:var(--white);position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .rs-embed iframe{width:100%;height:760px;border:0;display:block}
-
-  .btn{display:inline-block;padding:13px 26px;font-size:14.5px;font-weight:600;border:1.5px solid transparent;cursor:pointer;transition:all .15s ease;border-radius:8px}
-  .btn-solid{background:var(--white);color:var(--ink)!important}
-  .btn-solid:hover{background:var(--mist)}
-  .btn-outline{background:transparent;color:var(--white)!important;border:1.5px solid rgba(255,255,255,.55)}
-  .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.1)}
-
-  /* sticky jump nav */
-  section[id]{scroll-margin-top:118px}
-
-  /* collapsible secondary sections */
-  .collapsible{text-align:center}
-  .collapsible summary{display:inline-flex;align-items:center;gap:8px;list-style:none;cursor:pointer;font-size:14px;font-weight:600;color:var(--lake);margin-bottom:32px;padding:11px 20px;border:1.5px solid var(--line);border-radius:8px;white-space:nowrap;background:var(--white)}
-  .collapsible summary:hover{border-color:var(--lake);background:#eaf0fe}
-  .collapsible summary::-webkit-details-marker{display:none}
-  .collapsible summary .cl-icon{font-size:16px;font-weight:400}
-  .collapsible summary .cl-open{display:none}
-  .collapsible[open] summary .cl-closed{display:none}
-  .collapsible[open] summary .cl-open{display:inline}
-  .collapsible>:not(summary){text-align:left}
-
-  /* intro */
-  .intro{background:var(--white)}
-  .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-  .intro-grid h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;line-height:1.18;margin-bottom:20px;letter-spacing:-.02em}
-  .intro-grid .lead{font-size:17px;color:#333a42;margin-bottom:16px;font-weight:500}
-  .intro-grid p{color:var(--label);margin-bottom:16px}
-  .intro-img img{border-radius:14px;border:1px solid var(--line)}
-  @media(max-width:860px){.intro-grid{grid-template-columns:1fr;gap:32px}}
-
-  /* HOA cost breakdown */
-  .hoa{background:var(--white)}
-  .hoa-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  .hoa-covers{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-  .hoa-covers li{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:var(--paper);border:1px solid var(--line);border-radius:999px;color:#333a42;font-size:14px;line-height:1.3}
-  .hoa-covers li::before{content:"\2713";color:var(--lake);font-weight:800}
-  .hoa-compare{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px}
-  .hoa-compare h3{font-size:13px;letter-spacing:.03em;text-transform:uppercase;font-weight:700;color:var(--label);margin-bottom:18px}
-  .hoa-bar-row{margin-bottom:14px}
-  .hoa-bar-row:last-of-type{margin-bottom:0}
-  .hoa-bar-label{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;color:#333a42;margin-bottom:6px}
-  .hoa-bar-label .amt{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600}
-  .hoa-bar-track{background:var(--mist);height:6px;border-radius:3px;overflow:hidden}
-  .hoa-bar-fill{height:100%;border-radius:3px;background:var(--line)}
-  .hoa-bar-row.this-community .hoa-bar-label{font-weight:700;color:var(--ink)}
-  .hoa-bar-row.this-community .hoa-bar-fill{background:var(--lake)}
-  @media(max-width:860px){.hoa-grid{grid-template-columns:1fr;gap:28px}}
-
-  /* market snapshot (stat boxes + by-year table) */
-  .snapshot{background:var(--white)}
-  .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:28px}
-  .stat-box{background:var(--white);padding:22px 20px;text-align:left;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .stat-box:nth-child(2n){border-right:none}
-  .stat-box:nth-last-child(-n+2){border-bottom:none}
-  .stat-box .num{font-family:var(--mono);font-size:clamp(20px,2.6vw,26px);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-  .stat-box .delta{font-family:var(--mono);font-size:11.5px;margin-top:3px;color:var(--label)}
-  .stat-box .delta.up{color:var(--up)}
-  .stat-box .lbl{font-size:12.5px;color:var(--label);margin-top:8px;font-weight:500}
-  @media(max-width:760px){.stat-grid{margin-bottom:18px}.stat-box{padding:14px 12px}.stat-box .num{font-size:18px}.stat-box .delta{font-size:10.5px}.stat-box .lbl{margin-top:4px;font-size:12px}}
-  .snap-caption{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--label);font-weight:700;margin:0 0 14px}
-  .hist-table-wrap{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:10px}
-  table.hist{width:100%;border-collapse:collapse;min-width:520px}
-  table.hist th,table.hist td{padding:12px 16px;text-align:left;font-size:13.5px;border-bottom:1px solid var(--mist)}
-  table.hist th{color:var(--label);font-weight:600;font-size:11px;letter-spacing:.03em;text-transform:uppercase}
-  table.hist td{color:#333a42}
-  table.hist tr:last-child td{border-bottom:none}
-  table.hist tr.ytd td{background:#f5f8ff}
-  table.hist td.num{font-family:var(--mono);font-weight:600;color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums}
-  table.hist td.yr{font-family:var(--mono);color:var(--label)}
-  table.hist .bar-cell{display:flex;align-items:center;gap:10px}
-  table.hist .bar-wrap{position:relative;height:6px;background:var(--mist);border-radius:3px;flex:1;min-width:48px}
-  table.hist .bar-fill{position:absolute;inset:0;background:var(--lake);border-radius:3px}
-  .snap-note{text-align:center;font-size:13px;color:var(--label);margin-top:16px}
-  .snap-state{text-align:center;padding:40px;color:var(--label);font-size:15px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
-
-  /* recently sold */
-  .sold{background:var(--paper)}
-  .sold-table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);border-radius:10px;font-size:13.5px}
-  .sold-table th{text-align:left;font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:var(--label);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--line)}
-  .sold-table td{padding:13px 16px;border-bottom:1px solid var(--mist);color:#333a42}
-  .sold-table tr:last-child td{border-bottom:none}
-  .sold-table td.price{font-family:var(--mono);font-weight:600;font-size:14.5px;color:var(--ink);font-variant-numeric:tabular-nums}
-  .sold-table td.addr{color:var(--ink);font-weight:500}
-  .sold-table .num{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--label)}
-  .sold-note{text-align:center;font-size:13px;color:var(--label);margin-top:16px}
-  .sold-state{text-align:center;padding:40px;color:var(--label);font-size:15px;background:var(--white);border:1px solid var(--line);border-radius:14px}
-  .sold-table-wrap{overflow-x:auto;border-radius:10px}
-  .sold-group{margin-bottom:28px}
-  .sold-group:last-of-type{margin-bottom:0}
-  .sold-group-head{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
-  .sold-group-head h3{font-size:16px;font-weight:800;color:var(--ink)}
-  .sold-group-head .cnt{font-family:var(--mono);font-size:12px;color:var(--label)}
-  @media(max-width:700px){.sold-table th:nth-child(4),.sold-table td:nth-child(4){display:none}}
-
-  /* price trend chart */
-  .trend{background:var(--white)}
-  .trend-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px}
-  .trend-chart{width:100%;height:auto;display:block}
-  .trend-chart .gridline{stroke:var(--line);stroke-width:1}
-  .trend-chart .axis-label{font-family:var(--mono);font-size:10.5px;fill:var(--label)}
-  .trend-legend{display:flex;gap:24px;justify-content:center;margin-top:18px;flex-wrap:wrap}
-  .trend-legend span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#333a42}
-  .trend-legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
-  .trend-note{text-align:center;font-size:13px;color:var(--label);margin-top:16px}
-  .trend-state{text-align:center;padding:40px;color:var(--label);font-size:15px}
-
-  /* crawlable sales summary */
-  .px-summary{max-width:760px;margin:-14px auto 22px;text-align:center;font-size:15px;color:#333a42;line-height:1.6}
-  /* seller section */
-  .seller{background:var(--white)}
-  .seller-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}
-  .seller-tile{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-  .seller-tile .sv{font-family:var(--mono);font-size:22px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-  .seller-tile .sl{font-size:13px;color:var(--label);margin-top:2px}
-  .seller-copy{font-size:15px;color:#333a42;line-height:1.6;max-width:820px;margin:0 0 18px}
-  .seller-cta{display:flex;flex-wrap:wrap;gap:10px}
-  .seller-cta a{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:10px;font-weight:700;font-size:15px;border:1.5px solid var(--lake)}
-  .seller-cta a.solid{background:var(--lake);color:#fff!important}
-  .seller-cta a.line{background:#fff;color:var(--lake)!important}
-  @media(max-width:760px){.seller-grid{grid-template-columns:1fr 1fr;gap:8px}.seller-tile{padding:12px}.seller-tile .sv{font-size:17px}.seller-grid .seller-tile:last-child{grid-column:1/-1}.seller-copy{font-size:14px}.seller-cta a{flex:1 1 140px;padding:12px 14px}.px-summary{font-size:14px;margin:-8px auto 16px}}
-
-  /* prices & sales tabs */
-  .prices{background:var(--white)}
-  .data-stamp{font-size:12.5px;color:var(--label);margin-top:8px}
-  .glance .data-stamp{text-align:center;margin-top:10px}
-  .px-tabs{display:flex;gap:4px;max-width:760px;margin:0 auto 22px;padding:4px;background:var(--mist);border-radius:12px;overflow-x:auto;scrollbar-width:none}
-  .px-tabs::-webkit-scrollbar{display:none}
-  .px-tabs button{flex:1 0 auto;border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--label);padding:9px 14px;border-radius:9px;cursor:pointer;white-space:nowrap}
-  .px-tabs button[aria-selected="true"]{background:var(--white);color:var(--lake);box-shadow:0 1px 4px rgba(16,20,24,.1)}
-  .px-tabs button:focus-visible{outline:2px solid var(--lake);outline-offset:2px}
-  .px-panel{scroll-margin-top:130px}
-  .px-intro{text-align:center;font-size:14px;color:var(--label);margin:0 auto 18px;max-width:620px}
-  .px-h{font-size:21px;font-weight:800;letter-spacing:-.01em;margin:0 auto}
-  #analysis .data-stamp{margin:6px auto 18px}
-  .takeaways{margin:0 auto 18px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-  @media(max-width:860px){.takeaways{grid-template-columns:1fr;gap:10px}}
-  .takeaways li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;color:#2b323a;line-height:1.5}
-  .takeaways strong{color:var(--ink);display:block;margin-bottom:2px}
-  .px-more{margin:0 auto}
-  .px-more > summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;color:var(--lake);padding:10px 0 18px}
-  .px-more > summary::-webkit-details-marker{display:none}
-  .px-more .cl-open{display:none}
-  .px-more[open] .cl-open{display:inline}
-  .px-more[open] .cl-closed{display:none}
-
-  /* market analysis (article-style content) */
-  .analysis-body{max-width:760px;margin:0 auto;text-align:left}
-  .analysis-body h3{font-size:19px;font-weight:800;letter-spacing:-.01em;margin:36px 0 12px}
-  .analysis-body h3:first-child{margin-top:0}
-  .analysis-body p{font-size:15.5px;color:#2b323a;margin-bottom:14px}
-  .analysis-body strong{color:var(--ink);font-weight:700}
-  .analysis-callout{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0}
-  .analysis-chip{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 20px;flex:1;min-width:140px}
-  .analysis-chip .cv{font-size:21px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
-  .analysis-chip .cl{font-size:12px;color:var(--label);font-weight:600;margin-top:4px}
-  .analysis-pull{border-left:3px solid var(--lake);padding:4px 0 4px 20px;margin:22px 0;font-size:17px;font-weight:600;color:var(--ink);line-height:1.4}
-
-  /* who it's for */
-  .fit{background:var(--paper)}
-  .fit-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-  .fit-col{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
-  .fit-col-h{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;font-weight:800;color:var(--ink);margin-bottom:6px}
-  .fit-col-h::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--up) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
-  .fit-col.weigh .fit-col-h::before{background:#b7791f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M12 6v8M12 18v.5'/%3E%3C/svg%3E") center/14px no-repeat}
-  .fit-list{list-style:none;margin:0;padding:0}
-  .fit-list li{padding:12px 0;border-top:1px solid var(--line)}
-  .fit-list li:first-child{border-top:0}
-  .fit-list h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}
-  .fit-list p{font-size:14px;color:var(--label);margin:0;line-height:1.55}
-  @media(max-width:860px){.fit-cols{grid-template-columns:1fr;gap:12px}}
-  @media(min-width:861px){
-    .life-wrap{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;grid-template-areas:"h sub" "lead list";align-items:start}
-    .life-wrap h2{grid-area:h}
-    .life-wrap .lead{grid-area:lead}
-    .life-wrap .life-sub{grid-area:sub;margin-top:10px!important}
-    .life-wrap .reasons{grid-area:list}
-  }
-  .life-wrap h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;line-height:1.18;margin-bottom:14px;letter-spacing:-.02em}
-  .life-wrap .lead{font-size:16.5px;color:#333a42;line-height:1.6}
-  .life-sub{font-size:13px;letter-spacing:.04em;text-transform:uppercase;font-weight:800;color:var(--label);margin:26px 0 8px}
-  .reasons{list-style:none;margin:0;padding:0}
-  .reasons li{position:relative;padding:10px 0 10px 28px;border-top:1px solid var(--line);font-size:15px;color:var(--label);line-height:1.5}
-  .reasons li:first-child{border-top:0}
-  .reasons li::before{content:"\2713";position:absolute;left:2px;top:10px;color:var(--lake);font-weight:800}
-  .reasons strong{color:var(--ink)}
-  .cost-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:32px}
-  .cost-tile{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
-  .cost-tile .ct-val{font-family:var(--mono);font-size:24px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-  .cost-tile .ct-val span{font-size:14px;color:var(--label);font-weight:500}
-  .cost-tile .ct-lbl{font-size:13px;font-weight:700;color:var(--ink);margin-top:4px}
-  .cost-tile .ct-note{font-size:12.5px;color:var(--label);margin-top:2px}
-  .hoa-fee{display:flex;align-items:center;gap:18px;background:var(--lake-soft,#eaf0fe);border:1px solid #d6e2fc;border-radius:14px;padding:18px 22px;margin-bottom:28px}
-  .hoa-fee .hf-amt{font-family:var(--mono);font-size:34px;font-weight:700;color:var(--lake-dark);white-space:nowrap;font-variant-numeric:tabular-nums}
-  .hoa-fee .hf-amt span{font-size:15px;font-weight:500;color:var(--label)}
-  .hoa-fee .hf-text{font-size:14.5px;color:#333a42;line-height:1.5}
-  .hoa-fee .hf-text strong{display:block;color:var(--ink);font-size:15px}
-  .amen-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .amen-grid li{display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.3}
-  .amen-grid svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--lake);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-  .hoa-also{font-size:13.5px;color:var(--label);margin:12px 0 0}
-  .hoa-also strong{color:var(--ink)}
-  .hoa-h{font-size:13px;letter-spacing:.03em;text-transform:uppercase;font-weight:700;color:var(--label);margin-bottom:8px}
-  .fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .fit-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
-  .fit-card svg{width:26px;height:26px;color:var(--lake);margin-bottom:16px}
-  .fit-card h3{font-size:17px;font-weight:700;margin-bottom:10px;color:var(--ink)}
-  .fit-card p{font-size:14.5px;color:var(--label)}
-  @media(max-width:860px){.fit-grid{grid-template-columns:1fr}}
-
-  /* what to know before buying */
-  .know{background:var(--white)}
-  .know-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .know-item{display:flex;gap:14px;align-items:flex-start}
-  .know-item svg{flex:none;width:20px;height:20px;color:var(--lake);margin-top:2px}
-  .know-item h3{font-size:15px;font-weight:700;margin-bottom:4px;color:var(--ink)}
-  .know-item p{font-size:14px;color:var(--label);margin:0}
-  @media(max-width:760px){.know-grid{grid-template-columns:1fr}}
-
-  /* photo walkthrough */
-  .walkthrough{background:var(--paper)}
-  .walk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .walk-tile{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--white);border-radius:12px;border:1px solid var(--line)}
-  .walk-tile img{width:100%;height:100%;object-fit:cover}
-  .walk-tile .cap{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;background:linear-gradient(transparent,rgba(16,20,24,.72));color:var(--white);font-size:12.5px}
-  .walk-tile.placeholder{border:1.5px dashed var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--label);font-size:13px;padding:16px}
-  @media(max-width:760px){.walk-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:480px){.walk-grid{grid-template-columns:1fr}.walk-tile{aspect-ratio:16/10}}
-
-  /* touring checklist */
-
-  /* location & schools */
-  .location{background:var(--paper)}
-  .loc-map{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:40px;background:var(--mist)}
-  .loc-map-canvas{width:100%;height:400px}
-  .loc-map-tools{position:absolute;top:10px;left:10px;z-index:500;display:inline-flex;gap:2px;padding:3px;background:rgba(255,255,255,.96);border-radius:10px;box-shadow:0 2px 8px rgba(16,20,24,.18)}
-  .loc-map-tools button{border:0;background:none;font:inherit;font-size:12.5px;font-weight:600;color:var(--label);padding:5px 11px;border-radius:7px;cursor:pointer}
-  .loc-map-tools button[aria-pressed="true"]{background:var(--lake);color:#fff}
-  .loc-map-open{position:absolute;right:10px;top:10px;z-index:500;background:rgba(255,255,255,.96);border-radius:10px;padding:6px 11px;font-size:12.5px;font-weight:700;box-shadow:0 2px 8px rgba(16,20,24,.18)}
-  .loc-map.is-fallback .loc-map-canvas{display:none}
-  .loc-map.is-fallback .loc-map-tools{display:none}
-  .loc-map.is-fallback .loc-map-open{position:static;display:block;text-align:center;box-shadow:none;padding:28px}
-  .loc-map .leaflet-tooltip.loc-lbl{background:none;border:0;box-shadow:none;padding:0;color:#fff;font-family:var(--sans);font-weight:800;font-size:15px;text-shadow:0 0 4px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.9)}
-  .loc-map .leaflet-tooltip.loc-lbl::before{display:none}
-  .loc-map.is-street .leaflet-tooltip.loc-lbl{color:#0d3eac;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
-  .loc-map .leaflet-control-attribution{font-size:9.5px;line-height:1.3}
-  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-  .loc-list{list-style:none}
-  .loc-list li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:#333a42}
-  .loc-list li span:last-child{color:var(--lake);font-weight:700;white-space:nowrap;padding-left:16px;font-variant-numeric:tabular-nums}
-  .school-list{list-style:none}
-  .school-list li{padding:14px 0;border-bottom:1px solid var(--line)}
-  .school-list .s-level{font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:var(--label);font-weight:700;margin-bottom:4px}
-  .school-list .s-name{font-size:16px;font-weight:700;color:var(--ink)}
-  .school-list .s-district{font-size:13.5px;color:var(--label);margin-top:2px}
-  @media(max-width:860px){.loc-grid{grid-template-columns:1fr;gap:28px}}
-  .loc-tabs{max-width:440px}
-  .px-wide{max-width:none}
-  .btn-tabs{margin:0 auto 16px;padding:0;gap:8px;background:none;border-radius:0}
-  .btn-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 10px;font-size:15px;font-weight:700;color:var(--lake);background:var(--white);border:1.5px solid var(--lake);border-radius:12px;box-shadow:none}
-  .btn-tabs button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-  .btn-tabs button[aria-selected="true"]{background:var(--lake);color:#fff;box-shadow:0 4px 12px rgba(20,86,232,.25)}
-  .location .loc-panel .sec-head{display:none}
-  @media(min-width:861px){
-    .loc-tabs{display:none}
-    .loc-panel[hidden]{display:block}
-    .location .loc-panel .sec-head{display:block}
-  }
-
-  /* compare communities */
-  .compare{background:var(--paper)}
-  .cmp-carousel{position:relative}
-  .cmp-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 2px 6px;margin:0;list-style:none}
-  .cmp-track::-webkit-scrollbar{display:none}
-  .cmp-card{flex:0 0 calc((100% - 48px)/4);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--white);overflow:hidden;color:inherit;text-decoration:none!important;transition:box-shadow .2s,transform .2s}
-  .cmp-card:hover{box-shadow:0 6px 18px rgba(16,20,24,.08);transform:translateY(-2px)}
-  .cmp-img{aspect-ratio:16/10;background:var(--mist);overflow:hidden}
-  .cmp-img img{width:100%;height:100%;object-fit:cover;display:block}
-  .cmp-img.ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eef3fe,#dfe8fb);font-family:var(--serif);font-size:26px;font-weight:600;color:var(--lake-dark);text-align:center;padding:12px}
-  .cmp-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-  .cmp-card h3{font-size:16px;font-weight:700;margin-bottom:4px;color:var(--lake)}
-  .cmp-meta{font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:6px}
-  .cmp-card p{font-size:13.5px;line-height:1.5;color:var(--label);margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .cmp-go{margin-top:auto;font-size:13px;font-weight:700;color:var(--lake)}
-  .cmp-arrow{position:absolute;top:calc(50% - 22px);width:40px;height:44px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.95);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(16,20,24,.08);z-index:2;transition:opacity .2s}
-  .cmp-arrow.prev{left:-20px}
-  .cmp-arrow.next{right:-20px}
-  .cmp-arrow[disabled]{opacity:0;pointer-events:none}
-  @media(max-width:1100px){.cmp-card{flex-basis:calc((100% - 32px)/3)}}
-  @media(max-width:860px){.cmp-card{flex-basis:calc((100% - 16px)/2)}}
-
-  /* FAQ */
-  .faq-ol{margin:0 30px 18px 20px;padding:0;color:var(--label);font-size:14.5px;display:grid;gap:6px}
-  .faq-ol strong{color:var(--ink)}
-  .faq{background:var(--white)}
-  .faq-list{margin:0 auto}
-  .faq-list details{border-bottom:1px solid var(--line);padding:4px 0}
-  .faq-list summary{font-size:16.5px;font-weight:700;padding:20px 40px 20px 0;cursor:pointer;list-style:none;position:relative;color:var(--ink)}
-  .faq-list summary::-webkit-details-marker{display:none}
-  .faq-list summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--lake);transition:transform .2s ease}
-  .faq-list details[open] summary::after{content:"\2013"}
-  .faq-list details p{padding:0 40px 22px 0;color:var(--label);font-size:15px}
-
-  /* contact block — white CTA text on accent bg */
-  .contact{background:#eef3fe;color:var(--ink);border-top:1px solid #dbe5fb}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .contact h2{font-size:clamp(26px,3.8vw,38px);font-weight:800;line-height:1.15;margin-bottom:18px;letter-spacing:-.02em;color:var(--ink)}
-  .contact .c-lead{font-size:16.5px;color:#333a42;margin-bottom:26px;font-weight:400}
-  .contact .c-detail{font-size:14.5px;color:var(--label);margin-bottom:9px}
-  .contact .c-detail strong{color:var(--ink);font-weight:700}
-  .contact-cta{background:var(--white);padding:24px;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 20px rgba(16,20,24,.06)}
-  .agent{display:flex;align-items:center;gap:16px;margin-bottom:18px}
-  .agent-photo{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #eef3fe;box-shadow:0 2px 8px rgba(16,20,24,.12)}
-  .agent-info{min-width:0}
-  .contact-cta .agent-name{font-size:21px;font-weight:800;color:var(--ink);line-height:1.2}
-  .contact-cta .agent-role{font-size:13px;color:var(--label);margin:2px 0 4px;font-weight:500}
-  .agent-phone{font-size:15px;font-weight:700;color:var(--lake);white-space:nowrap}
-  .contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .contact-btns .contact-btn{margin:0;text-align:center}
-  .contact-btns .contact-btn.wide{grid-column:1/-1}
-  .contact-btn{display:block;width:100%;background:var(--lake);color:var(--white)!important;padding:14px;font-size:14.5px;font-weight:700;margin-bottom:12px;transition:background .15s ease;border-radius:10px;border:1.5px solid var(--lake)}
-  .contact-btn:hover{background:var(--lake-dark)}
-  .contact-btn.outline{background:var(--white);color:var(--lake)!important;border:1.5px solid var(--lake)}
-  .contact-btn.outline:hover{background:#eef3fe}
-  @media(max-width:820px){.contact-grid{grid-template-columns:1fr;gap:36px}}
-
-  /* ============ FOOTER (light) ============ */
-  .footer{background:var(--paper);color:var(--label);padding:52px 0 0;font-size:14.5px;border-top:1px solid var(--line)}
-  .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
-  .footer h4{font-size:14px;color:var(--ink);font-weight:700;margin-bottom:14px}
-  .footer .f-brand .b-name{font-family:var(--serif);font-size:24px;color:var(--ink);font-weight:600;line-height:1.1}
-  .footer .f-brand .b-sub{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#c9a96e;margin:6px 0 14px;font-weight:600}
-  .footer .f-brand p{font-size:14px;color:var(--label);max-width:300px}
-  .footer-nav{list-style:none}
-  .footer-nav li{margin-bottom:10px}
-  .footer-nav a{color:#333a42;font-size:14px}
-  .footer-nav a:hover{color:var(--lake)}
-  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:20px 0;font-size:12.5px;color:var(--label)}
-  .footer-bottom .secondary-nav{display:flex;gap:22px;flex-wrap:wrap}
-  .footer-bottom .secondary-nav a{color:var(--label)}
-  .footer-bottom .secondary-nav a:hover{color:var(--lake)}
-  .disclaimer{padding:18px 0 32px;font-size:11.5px;line-height:1.7;color:#7a8389;border-top:1px solid var(--line)}
-  @media(max-width:860px){.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
-  @media(max-width:520px){.footer-top{grid-template-columns:1fr}}
-  @media(max-width:860px){.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
-  @media(max-width:520px){.footer-top{grid-template-columns:1fr}}
-
-  /* ============ MOBILE SPACING TIGHTENING ============ */
-  @media(max-width:760px){
-    .wrap{padding:0 18px}
-    .masthead{transition:transform .25s ease}
-    .masthead .wrap{padding:14px 20px}
-    .brand .b-name{font-size:21px}
-    .brand .b-sub{font-size:9px;margin-top:4px}
-    .breadcrumb .wrap{padding:9px 18px}
-    section{padding:22px 0}
-    .sec-head{margin:0 auto 12px}
-    .sec-head .eyebrow{margin-bottom:10px}
-    .sec-head h2{font-size:clamp(22px,6.5vw,28px)}
-    .sec-head p{margin-top:8px;font-size:14.5px}
-
-    .page-hero{min-height:auto}
-    .page-hero-inner{padding:18px 16px}
-    .page-hero .eyebrow{font-size:11px;padding:4px 11px;margin-bottom:8px}
-    .page-hero h1{font-size:clamp(19px,6.2vw,24px);line-height:1.15}
-    .page-hero p{margin-top:7px;font-size:12.5px;line-height:1.45}
-    .hero-ctas{margin-top:12px;gap:8px}
-    .hero-ctas .btn{padding:9px 16px;font-size:13px}
-
-    .fact{padding:10px 4px;column-gap:4px}
-    .fact .lbl{font-size:12.5px}
-    .fact .num{font-size:13.5px}
-
-    .glance-lede{margin-bottom:12px;font-size:14px}
-    .glance-card{padding:12px 12px 8px}
-    .glance-card .gc-head{display:block;margin-bottom:4px}
-    .glance-card .gc-head .gc-count{font-size:11px}
-    .glance-row{display:block;padding:6px 0}
-    .glance-row .gr-lbl{display:block;font-size:11.5px}
-    .glance-row .gr-val{display:block;text-align:left;font-size:14px}
-
-    .listings-head{margin-bottom:10px}
-    .listings-title{font-size:16px}
-    .rs-embed iframe{height:460px}
-
-    section[id]{scroll-margin-top:85px}
-
-    .collapsible summary{margin-bottom:12px;padding:8px 14px}
-
-    .intro-grid{gap:20px}
-    .intro-grid h2{margin-bottom:12px}
-    .intro-grid .lead{margin-bottom:10px;font-size:15.5px}
-    .intro-grid p{margin-bottom:10px}
-
-    .hoa-grid{gap:12px}
-    .hoa-fee{gap:12px;padding:12px 14px;margin-bottom:16px}
-    .hoa-fee .hf-amt{font-size:24px}
-    .hoa-fee .hf-amt span{font-size:12px}
-    .hoa-fee .hf-text{font-size:13px}
-    .hoa-fee .hf-text strong{font-size:14px}
-    .amen-grid{gap:6px}
-    .amen-grid li{padding:9px 10px;font-size:13px;gap:8px}
-    .amen-grid svg{width:20px;height:20px}
-    .hoa-also{font-size:12.5px;margin-top:8px}
-    .hoa-covers{gap:6px}
-    .hoa-covers li{padding:5px 10px;font-size:12.5px}
-    .hoa-compare{padding:18px}
-    .hoa-bar-row{margin-bottom:8px}
-    .hoa-bar-label{font-size:12.5px;margin-bottom:4px}
-    .hoa-compare h3{margin-bottom:10px}
-
-    .stat-grid{margin-bottom:18px}
-    .stat-box{padding:16px 16px}
-    .stat-box .lbl{margin-top:5px}
-    .snap-caption{margin:0 0 8px}
-    table.hist th,table.hist td{padding:9px 12px;font-size:12.5px}
-
-    .sold-table-wrap{overflow-x:visible}
-    table.sold-table{min-width:0;table-layout:fixed;font-size:12px}
-    .sold-table th,.sold-table td{padding:9px 8px}
-    .sold-table td.addr{font-size:12px;line-height:1.35}
-    .sold-table th:nth-child(1),.sold-table td:nth-child(1){width:38%}
-    .sold-table th:nth-child(2),.sold-table td:nth-child(2){width:20%}
-    .sold-table th:nth-child(3),.sold-table td:nth-child(3){width:18%}
-    .sold-table th:nth-child(5),.sold-table td:nth-child(5){width:24%}
-    .sold-table th:nth-child(6),.sold-table td:nth-child(6){display:none}
-
-    .trend-card{padding:16px}
-    .trend-legend{margin-top:12px;gap:14px}
-
-    .analysis-body h3{margin:24px 0 8px;font-size:17px}
-    .analysis-body p{font-size:14.5px;margin-bottom:11px}
-    .analysis-callout{gap:10px;margin:16px 0}
-    .analysis-chip{padding:13px 15px}
-    .analysis-pull{font-size:15.5px;margin:18px 0}
-
-    .fit-grid{gap:7px}
-    .fit-card{padding:16px 16px}
-    .fit-card svg{width:19px;height:19px;margin-bottom:9px}
-    .fit-card h3{font-size:15px;margin-bottom:5px}
-    .fit-card p{font-size:13px;line-height:1.5}
-
-    .know-grid{gap:11px}
-
-    .walk-grid{gap:8px}
-
-
-    .loc-map{margin-bottom:20px}
-    .loc-map-canvas{height:280px}
-    .life-wrap .lead{font-size:15px}
-    .life-sub{margin:18px 0 4px}
-    .reasons li{font-size:14px;padding:9px 0 9px 26px}
-    .reasons li::before{top:9px}
-    .cost-tiles{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:18px}
-    .cost-tile{padding:11px 10px}
-    .cost-tile .ct-val{font-size:17px}
-    .cost-tile .ct-val span{font-size:11px}
-    .cost-tile .ct-lbl{font-size:11.5px}
-    .cost-tile .ct-note{display:none}
-    .fit-col{padding:14px 16px}
-    .fit-list li{padding:9px 0}
-    .fit-list h4{font-size:14px}
-    .fit-list p{font-size:13px}
-    .px-tabs{margin-bottom:16px;gap:2px;padding:3px}
-    .px-tabs button{flex:1 1 0;padding:8px 4px;font-size:13px}
-    .btn-tabs button{padding:10px 6px;font-size:14.5px}
-    #sold-data .btn-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-    .px-intro{font-size:12.5px;margin-bottom:12px}
-    .px-h{font-size:18px}
-    .takeaways li{font-size:14px;padding:12px 14px}
-    .loc-grid{gap:12px}
-    .loc-list li{display:block;padding:8px 0;font-size:14px}
-    .loc-list li span:last-child{display:block;padding-left:0;font-size:13px;margin-top:1px}
-    .school-list li{padding:11px 0}
-
-
-    .cmp-track{gap:10px;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px}
-    .cmp-card{flex-basis:62%}
-    .cmp-body{padding:10px 12px 12px}
-    .cmp-card h3{font-size:15px}
-    .cmp-meta{font-size:12px}
-    .cmp-card p{font-size:13px;margin-bottom:8px}
-    .cmp-arrow{display:none}
-
-    .faq-list summary{padding:15px 28px 15px 0;font-size:15.5px}
-    .faq-list details p{padding:0 28px 16px 0;font-size:14px}
-
-    .contact-grid{gap:16px}
-    .contact h2{font-size:clamp(22px,7vw,26px);margin-bottom:12px}
-    .contact .c-lead{margin-bottom:18px}
-    .contact .c-lead{font-size:14.5px}
-    .contact-cta{padding:16px}
-    .agent{gap:14px;margin-bottom:14px}
-    .agent-photo{width:76px;height:76px}
-    .contact-cta .agent-name{font-size:19px}
-    .contact-cta .agent-role{font-size:12.5px}
-    .footer .f-brand .b-name{font-size:21px}
-    .contact-btns{gap:8px}
-    .contact-btns .contact-btn{padding:12px 8px}
-
-    .footer{padding:24px 0 0}
-    .footer-top{grid-template-columns:1fr 1fr;padding-bottom:14px;gap:14px 16px}
-    .footer .f-brand{grid-column:1/-1}
-    .footer .f-brand p,.footer .f-explore{display:none}
-    .footer .f-brand .b-sub{margin:4px 0 0}
-    .footer h4{margin-bottom:8px;font-size:14px}
-    .footer-nav li{margin-bottom:6px;font-size:13px}
-    .footer-nav a{font-size:13px}
-    .footer-bottom{padding:12px 0;gap:6px}
-    .disclaimer{padding:12px 0 20px}
-  }
-
-  /* ============ QUICK-JUMP RAIL ============ */
-  /* ============ MOBILE BOTTOM NAV ============ */
-  .bottom-nav{display:none}
-  @media(max-width:760px){
-    body{padding-bottom:64px}
-    .bottom-nav{
-      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;
-      background:var(--white);border-top:1px solid var(--line);
-      padding:6px 2px calc(6px + env(safe-area-inset-bottom));
-      box-shadow:0 -2px 12px rgba(0,0,0,.07);
-    }
-    .bottom-nav a{
-      flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
-      gap:2px;padding:5px 1px;color:#8b909a;font-size:9.5px;font-weight:600;
-      text-align:center;letter-spacing:0;line-height:1.1;white-space:nowrap;
-    }
-    .bottom-nav a svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8}
-    .bottom-nav a.active{color:var(--lake)}
-    .bottom-nav a.active svg{stroke-width:2.1}
-  }
-
-  /* ============ HOME: DIRECTORY ============ */
-  .hub-intro .lead-links{max-width:680px;margin:10px auto 0;font-size:15px;color:var(--label)}
-  .hub-intro .lead-links a{font-weight:600}
-  .choose{padding:36px 0 8px}
-  .choose-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:1100px;margin:0 auto}
-  .choose-grid div{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-  .choose-grid h3{font-size:16.5px;font-weight:800;margin-bottom:6px}
-  .choose-grid p{font-size:15px;color:#333a42}
-  .choose .answer{max-width:820px;margin:0 auto 18px;font-size:16px;color:#333a42}
-  /* ============ COMMUNITIES HUB ============ */
-  .hub-intro{padding:40px 0 8px;text-align:center}
-  .hub-intro .eyebrow{display:inline-block;font-size:12.5px;color:var(--lake);background:#eaf0fe;padding:5px 14px;border-radius:100px;font-weight:700;margin-bottom:14px}
-  .hub-intro h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.12;letter-spacing:-.02em;max-width:820px;margin:0 auto}
-  .hub-intro p{max-width:680px;margin:14px auto 0;color:var(--label);font-size:16px}
-  .hub-stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
-  .hub-stats div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px;color:var(--label)}
-  .hub-stats b{color:var(--ink);font-size:16px;margin-right:4px}
-
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .map-sec{padding:12px 0 8px}
-  .dot{width:10px;height:10px;border-radius:50%;background:var(--ac);flex:none;display:inline-block}
-  .map-box{position:relative;z-index:0;isolation:isolate;max-width:1100px;margin:0 auto;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  #map{height:min(64vh,560px);background:#e8ecef}
-  .map-views{position:absolute;top:10px;right:10px;z-index:500;display:flex;background:#fff;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.18);overflow:hidden}
-  .map-views button{border:0;background:#fff;font:600 12.5px var(--sans);padding:7px 11px;cursor:pointer;color:#37404a}
-  .map-views button[aria-pressed="true"]{background:var(--lake);color:#fff}
-  .map-card{position:absolute;left:10px;bottom:10px;z-index:500;background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.18);padding:14px 16px;max-width:300px;display:none}
-  .map-card.show{display:block}
-  .map-card h3{font-size:17px;font-weight:800;margin-right:22px}
-  .map-card .mc-area{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--label);margin-top:4px}
-  .map-card .mc-homes{font-size:14px;margin-top:6px}
-  .map-card a.mc-go{display:inline-block;margin-top:10px;background:var(--lake);color:#fff;font-weight:600;font-size:13.5px;padding:8px 14px;border-radius:7px}
-  .map-card .mc-acts{display:flex;flex-wrap:wrap;gap:8px}
-  .map-card a.mc-alt{background:#fff;color:var(--lake);box-shadow:inset 0 0 0 1.5px var(--lake)}
-  .map-card .mc-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:20px;line-height:1;color:var(--label);cursor:pointer}
-  .map-note{text-align:center;font-size:13px;color:var(--label);margin-top:10px}
-  .leaflet-container{font-family:var(--sans)}
-  .leaflet-interactive:focus{outline:none}
-  .leaflet-control-attribution{font-size:9.5px!important}
-  .leaflet-tooltip.lbl{background:none;border:0;box-shadow:none;padding:0;color:#101418;font-weight:700;font-size:11.5px;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap}
-  .leaflet-tooltip.lbl::before{display:none}
-  .sat .leaflet-tooltip.lbl{color:#fff;text-shadow:0 0 3px #000,0 0 3px #000,0 0 2px #000}
-  /* explorer: area list left, sticky map right (stacked on phones) */
-  .xp{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
-  .xp-map{order:-1}
-  .xp-list h2{font-size:20px;font-weight:800;letter-spacing:-.01em}
-  .xp-list .xp-hint{font-size:14px;color:var(--label);margin:4px 0 12px}
-  .ax{border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:10px;background:var(--white);margin-bottom:8px;overflow:hidden}
-  .ax summary{list-style:none;display:flex;align-items:center;gap:10px;padding:13px 14px;cursor:pointer;font-weight:700;font-size:16px}
-  .ax summary::-webkit-details-marker{display:none}
-  .ax summary:hover{background:var(--paper)}
-  .ax-name{flex:1;min-width:0}
-  .ax-n{font-size:13px;font-weight:600;color:var(--label);background:var(--paper);border-radius:100px;padding:2px 9px}
-  .ax-chev{width:18px;height:18px;fill:none;stroke:var(--label);stroke-width:2;transition:transform .2s}
-  .ax[open] .ax-chev{transform:rotate(180deg)}
-  .ax[open] summary{border-bottom:1px solid var(--line)}
-  .ax-body{padding:4px 14px 6px}
-  .nr:first-child{border-top:0}
-  .ax-guide{display:block;border-top:1px solid var(--line);padding:11px 4px 8px;font-size:14px;font-weight:600;color:var(--lake)}
-  .nr-list{list-style:none}
-  .nr{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line)}
-  .nr-pick{flex:1;min-width:0;text-align:left;border:0;background:none;padding:10px 4px;cursor:pointer;font:inherit;color:var(--ink);display:flex;flex-direction:column;gap:1px;border-radius:6px}
-  .nr-name{font-weight:700;font-size:15px}
-  .nr-meta{font-size:13px;color:var(--label)}
-  .nr-pick:hover .nr-name,.nr.on .nr-name{color:var(--lake)}
-  .nr.on{background:#eef5fa}
-  .nr-go{flex:none;font-size:13px;font-weight:700;color:var(--lake);padding:6px 6px;white-space:nowrap}
-  .xp .map-box{max-width:none}
-  .sh-grab,.sh-btn{display:none}
-  /* level switch (schools map): Elementary / Middle / High */
-  .lv-tabs{display:flex;gap:4px;background:var(--paper);border-radius:10px;padding:4px;margin:0 0 12px}
-  .lv-tabs button{flex:1;border:0;background:none;border-radius:7px;font:600 14px var(--sans);padding:9px 4px;cursor:pointer;color:#37404a;display:flex;flex-direction:column;align-items:center;gap:1px;line-height:1.2}
-  .lv-tabs button small{font-size:11.5px;font-weight:500;color:var(--label)}
-  .lv-tabs button[aria-selected="true"]{background:var(--lake);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
-  .lv-tabs button[aria-selected="true"] small{color:#dbeaf4}
-  .ax[hidden]{display:none}
-  @media(max-width:979px){
-    .map-sec{padding:6px 0 0}
-    .xp{position:relative;display:block;height:calc(100svh - 64px);min-height:440px;padding:0}
-    .xp-map{position:absolute;inset:0}
-    .xp .map-box{height:100%;border-radius:0}
-    .xp #map{height:100%}
-    .xp .map-note{display:none}
-    .xp .map-card{top:auto;bottom:160px;left:10px;right:10px;max-width:none;transition:bottom .25s ease}
-    .xp-list.dragging~.xp-map .map-card{transition:none}
-    .xp-list{position:absolute;left:0;right:0;bottom:0;z-index:600;height:150px;display:flex;flex-direction:column;
-      background:var(--white);border-radius:16px 16px 12px 12px;box-shadow:0 -4px 18px rgba(0,0,0,.18);transition:height .25s ease}
-    .xp-list.dragging{transition:none}
-    .sh-head{position:relative;flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 14px 10px;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
-    .sh-grab{display:block;position:absolute;top:6px;left:50%;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:#c9cfd6}
-    .sh-head h2{font-size:17px}
-    .sh-btn{display:block;border:1px solid var(--line);background:var(--white);border-radius:100px;font:600 13px var(--sans);color:var(--lake);padding:6px 12px;cursor:pointer}
-    .xp-list .lv-tabs{flex:none;margin:0 12px 8px}
-    .xp-lv .xp-list{height:206px}
-    .xp-lv .map-card{bottom:216px}
-    .sh-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 12px 12px}
-    .xp-list .xp-hint{display:none}
-    .xp .leaflet-control-zoom{display:none}
-  }
-  @media(min-width:980px){
-    .xp{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:24px;align-items:start}
-    .xp-map{order:0;position:sticky;top:76px}
-    .xp #map{height:calc(100vh - 150px);min-height:460px;max-height:820px}
-  }
-  @media(max-width:760px){
-    .map-card{padding:12px 14px}
-    .map-card a.mc-go{margin-top:8px;padding:7px 12px}
-    #map{height:58vh}
-    .map-box{border-radius:10px}
-    .map-card{right:10px;max-width:none}
-  }
-
-  .areas-wrap{padding:32px 0 8px}
-  .area{padding:28px 0}
-  .area + .area{border-top:1px solid var(--line)}
-  .area-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .area-head h3{display:flex;align-items:center;gap:10px;font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.01em}
-  .area-head .dot{width:14px;height:14px}
-  .area-stats{font-size:14px;color:var(--label);font-weight:600}
-  .area-text{margin:8px 0 18px;color:#333a42;font-size:15.5px;max-width:820px}
-  .cc-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
-  .cc{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white);display:flex;flex-direction:column}
-  .cc img,.cc-ph{width:100%;aspect-ratio:16/10;object-fit:cover}
-  .cc-ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--paper),var(--mist));color:var(--ac);font:700 34px var(--serif);border-bottom:3px solid var(--ac)}
-  .cc-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-  .cc h4{font-size:16px;font-weight:800}
-  .cc-meta{font-size:13.5px;color:var(--label)}
-  .cc-cta{font-size:13.5px;font-weight:700;color:var(--lake);margin-top:auto;padding-top:4px}
-  .cc-link{position:absolute;inset:0;z-index:1}
-  .cc:has(.cc-link):hover{border-color:var(--lake);box-shadow:0 4px 14px rgba(20,86,232,.12)}
-  .cc-map{position:relative;z-index:2;align-self:flex-start;border:0;background:none;padding:0;font:600 12.5px var(--sans);color:var(--label);text-decoration:underline;cursor:pointer}
-  .cc-map:hover{color:var(--lake)}
-  @media(max-width:760px){
-    .hub-intro{padding:26px 0 0}
-    .hub-intro p{font-size:15px}
-    .hub-stats{gap:6px;flex-wrap:nowrap}
-    .hub-stats div{padding:6px 9px;font-size:12.5px}
-    .hub-stats b{font-size:14px;margin-right:3px}
-    .cc-grid{grid-template-columns:1fr 1fr;gap:10px}
-    .cc h4{font-size:14.5px}
-    .cc-body{padding:10px 10px 12px}
-    .area{padding:22px 0}
-  }
-</style>
 <script>
 (function(){var h=location.hash;if(h.indexOf('#area-')===0&&window.innerWidth<980&&history.replaceState){
   window.__area=h;history.replaceState(null,'',location.pathname+location.search);}})();
 </script>
 </head>
 <body>
-
-<!-- ============ PRIMARY NAVIGATION ============ -->
-<header class="masthead">
-  <div class="wrap">
-    <a href="/" class="brand">
-      <span class="b-name">Carmel Valley Condos</span>
-      <span class="b-sub">Sez Sezer &middot; Keller Williams</span>
-    </a>
-    <nav class="primary-nav" id="pnav">
-      <a href="/">Home</a>
-      <a href="/carmel-valley-condos-for-sale/">Condos</a>
-      <a href="/carmel-valley-townhomes-for-sale/">Townhomes</a>
-      <a href="/carmel-valley-condo-market-report/">Market Report</a>
-      <a href="/home-value/">Home Value</a>
-      <a href="#contact" class="nav-cta">Contact</a>
-      <div class="nav-group">
-        <div class="nav-group-label">Finances</div>
-        <a href="mailto:sez@carmelvalley.com" class="nav-item"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h2M8 15h2M12 15h2M16 15h2"/></svg>Discover your buying power</a>
-        <a href="mailto:sez@carmelvalley.com" class="nav-item"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 14l6 6M15 14l-6 6"/></svg>Compare mortgage rates</a>
-      </div>
-      <div class="nav-group">
-        <div class="nav-group-label">Prepare to Move with Sez Sezer</div>
-        <a href="/home-value/" class="nav-item"><svg viewBox="0 0 24 24"><path d="M20.59 13.41 11 3.83a2 2 0 0 0-2.83 0L3.83 8.17a2 2 0 0 0 0 2.83L13.41 20.6a2 2 0 0 0 2.83 0l4.35-4.35a2 2 0 0 0 0-2.83z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg>Sell my home</a>
-        <a href="mailto:sez@carmelvalley.com" class="nav-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>Why sell with Sez Sezer</a>
-        <a href="tel:+18584366585" class="nav-item"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.6 2.7-6.5 6-6.5s6 2.9 6 6.5"/><path d="M16.5 9.5 19 7l2.5 2.5M19 7v7"/></svg>Connect with a Carmel Valley real estate agent</a>
-        <a href="mailto:sez@carmelvalley.com" class="nav-item"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V11l4-3 4 3v9M13 20v-6l6-3v9"/></svg>Real estate news</a>
-      </div>
-    </nav>
-  </div>
-</header>
-
-<section class="hub-intro">
-  <div class="wrap">
-    <span class="eyebrow">Carmel Valley &middot; San Diego 92130</span>
-    <h1>Every Condo and Townhome Community in Carmel Valley</h1>
-    <p data-speakable>Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more than 5,700 homes between them, spread across 5 areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.</p>
-    <p class="lead-links">For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
-    <div class="hub-stats"><div><b>41</b>communities</div><div><b>5,700+</b>homes</div><div><b>5</b>areas</div></div>
-  </div>
-</section>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap">
+<a href="/" class="brand"><span class="b-name">Carmel Valley Condos</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></a>
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="pnav" aria-expanded="false"><span class="mt-bar"></span><span class="mt-bar"></span><span class="mt-bar"></span></button>
+<nav class="primary-nav" id="pnav" aria-label="Main"><a href="/" aria-current=page>All Communities</a><a href="/carmel-valley-condos-for-sale/">Condos</a><a href="/carmel-valley-townhomes-for-sale/">Townhomes</a><a href="/carmel-valley-condo-market-report/">Market Report</a><a href="/home-value/">Home Value</a><a href="#contact" class="nav-cta">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="hero has-photo"><div class="hero-grid">
+<div class="hero-photo"><img src="https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg" srcset="https://photos.liveincarmelvalley.com/cdn-cgi/image/width=640,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg 640w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg 960w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg 1600w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=2400,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg 2400w" sizes="100vw" width="1250" height="669" alt="Arborlake condos around the lake in Carmel Valley" fetchpriority="high" decoding="async"></div>
+<div class="hero-text">
+<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li></ol></nav>
+<div class="eyebrow">Carmel Valley &middot; San Diego 92130</div><h1>Every Condo and Townhome Community in Carmel Valley</h1>
+<div class="ctas"><a class="btn" href="#map-section">Explore the map</a><a class="btn ghost" href="#communities">Browse by area</a></div><div class="dir-stats"><div><b>41</b>communities</div><div><b>5,700+</b>homes</div><div><b>5</b>areas</div></div>
+</div></div></section>
+<section class="band intro-band"><div class="wrap narrow prose">
+<p class="lead" data-speakable>Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more than 5,700 homes between them, spread across 5 areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.</p>
+<p>For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
+</div></section>
+<section class="band alt map-band">
 <section class="map-sec" id="map-section">
   <div class="wrap xp">
     <div class="xp-list" id="areas">
@@ -907,202 +102,112 @@
     </div>
   </div>
 </section>
-
-<div class="areas-wrap" id="communities">
-<div class="wrap"><div class="sec-head" style="margin-bottom:8px"><h2>Carmel Valley Condo and Townhome Complexes by Area</h2><p>Each area has its own feel, prices and mix of homes. Start with the area, then compare the communities in it.</p></div></div>
-<section class="area" id="cards-north-of-del-mar-heights-road" style="--ac:#0d8f84">
-  <div class="wrap">
+</section>
+<section class="band" id="communities"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">By area</div><h2>Carmel Valley Condo and Townhome Complexes by Area</h2><p>Each area has its own feel, prices and mix of homes. Start with the area, then compare the communities in it.</p></div>
+<div class="area" id="cards-north-of-del-mar-heights-road" style="--ac:#0d8f84">
     <div class="area-head">
-      <h3><span class="dot"></span>North of Del Mar Heights Road</h3>
+      <h3><span class="dot" aria-hidden="true"></span>North of Del Mar Heights Road</h3>
       <div class="area-stats">8 communities &middot; 970 homes</div>
     </div>
     <p class="area-text">The northern half of central Carmel Valley, above Del Mar Heights Road. Its condo and townhome communities sit among single-family neighborhoods, a short drive from the Del Mar coast and Torrey Pines.</p>
     <ul class="cc-grid">
       <li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/cambria/"><span class="sr">Cambria</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Cambria</h4><div class="cc-meta">235 homes</div><button type="button" class="cc-map" data-n="Cambria">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/condos-for-sale/east-bluff/"><span class="sr">East Bluff</span></a><div class="cc-ph" aria-hidden="true">E</div><div class="cc-body"><h4>East Bluff</h4><div class="cc-meta">306 homes</div><button type="button" class="cc-map" data-n="East Bluff">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/condos-for-sale/martinique/"><span class="sr">Martinique</span></a><div class="cc-ph" aria-hidden="true">M</div><div class="cc-body"><h4>Martinique</h4><div class="cc-meta">116 homes</div><button type="button" class="cc-map" data-n="Martinique">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/pacifica/"><span class="sr">Pacifica</span></a><img src="/images/pacifica-townhomes-carmel-valley.jpg" alt="Pacifica in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/pacifica-townhomes-carmel-valley-640.webp 640w, /images/pacifica-townhomes-carmel-valley-960.webp 960w, /images/pacifica-townhomes-carmel-valley.jpg 1275w"><div class="cc-body"><h4>Pacifica</h4><div class="cc-meta">192 homes</div><button type="button" class="cc-map" data-n="Pacifica">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/palmilla/"><span class="sr">Palmilla</span></a><img src="/images/palmilla-townhomes-carmel-valley.jpg" alt="Palmilla in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/palmilla-townhomes-carmel-valley-640.webp 640w, /images/palmilla-townhomes-carmel-valley-960.webp 960w, /images/palmilla-townhomes-carmel-valley-1280.webp 1275w"><div class="cc-body"><h4>Palmilla</h4><div class="cc-meta">92 homes</div><button type="button" class="cc-map" data-n="Palmilla">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/regents-square/"><span class="sr">Regents Square</span></a><div class="cc-ph" aria-hidden="true">R</div><div class="cc-body"><h4>Regents Square</h4><div class="cc-meta">29 homes</div><button type="button" class="cc-map" data-n="Regents Square">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>Senterra</h4><div class="cc-meta">Detached condos</div><button type="button" class="cc-map" data-n="Senterra">Show on map</button></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>Stratford</h4><div class="cc-meta">Detached condos</div><button type="button" class="cc-map" data-n="Stratford">Show on map</button></div></li>
     </ul>
-  </div>
-</section>
-<section class="area" id="cards-south-of-del-mar-heights-road" style="--ac:#1456e8">
-  <div class="wrap">
+</div>
+<div class="area" id="cards-south-of-del-mar-heights-road" style="--ac:#1456e8">
     <div class="area-head">
-      <h3><span class="dot"></span>South of Del Mar Heights Road</h3>
+      <h3><span class="dot" aria-hidden="true"></span>South of Del Mar Heights Road</h3>
       <div class="area-stats">23 communities &middot; 4,183 homes</div>
     </div>
     <p class="area-text">Where most of Carmel Valley&#x27;s condos and townhomes are. These communities sit below Del Mar Heights Road, close to the shopping, offices and freeway access (I-5 and SR-56) in the center of Carmel Valley, with the widest range of sizes and prices.</p>
     <ul class="cc-grid">
       <li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/andalucia/"><span class="sr">Andalucia</span></a><img src="/images/andalucia-townhomes-carmel-valley.jpg" alt="Andalucia in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/andalucia-townhomes-carmel-valley-640.webp 640w, /images/andalucia-townhomes-carmel-valley-960.webp 960w, /images/andalucia-townhomes-carmel-valley.jpg 1275w"><div class="cc-body"><h4>Andalucia</h4><div class="cc-meta">184 homes</div><button type="button" class="cc-map" data-n="Andalucia">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/antares/"><span class="sr">Antares</span></a><div class="cc-ph" aria-hidden="true">A</div><div class="cc-body"><h4>Antares</h4><div class="cc-meta">100 homes</div><button type="button" class="cc-map" data-n="Antares">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/arborlake-carmel-valley/"><span class="sr">Arborlake</span></a><img src="/images/arborlake-condos-carmel-valley.jpg" alt="Arborlake in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/arborlake-condos-carmel-valley-640.webp 640w, /images/arborlake-condos-carmel-valley-960.webp 960w, /images/arborlake-condos-carmel-valley.jpg 1275w"><div class="cc-body"><h4>Arborlake</h4><div class="cc-meta">189 homes</div><button type="button" class="cc-map" data-n="Arborlake">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/camino-villas-condos-for-sale/"><span class="sr">Camino Villas</span></a><img src="/images/camino-villas-condos-carmel-valley.webp" alt="Camino Villas in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/camino-villas-condos-carmel-valley-640.webp 640w, /images/camino-villas-condos-carmel-valley-960.webp 960w, /images/camino-villas-condos-carmel-valley.webp 1250w"><div class="cc-body"><h4>Camino Villas</h4><div class="cc-meta">316 homes</div><button type="button" class="cc-map" data-n="Camino Villas">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/canyon-ridge/"><span class="sr">Canyon Ridge</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Canyon Ridge</h4><div class="cc-meta">116 homes</div><button type="button" class="cc-map" data-n="Canyon Ridge">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/carmel-pointe-carmel-valley/"><span class="sr">Carmel Pointe</span></a><img src="/images/carmel-pointe-condos-carmel-valley.jpg" alt="Carmel Pointe in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/carmel-pointe-condos-carmel-valley-640.webp 640w, /images/carmel-pointe-condos-carmel-valley-960.webp 960w, /images/carmel-pointe-condos-carmel-valley.jpg 1275w"><div class="cc-body"><h4>Carmel Pointe</h4><div class="cc-meta">202 homes</div><button type="button" class="cc-map" data-n="Carmel Pointe">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/chateau-village/"><span class="sr">Chateau Village</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Chateau Village</h4><div class="cc-meta">170 homes</div><button type="button" class="cc-map" data-n="Chateau Village">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/coral-cove/"><span class="sr">Coral Cove</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Coral Cove</h4><div class="cc-meta">118 homes</div><button type="button" class="cc-map" data-n="Coral Cove">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/crest-del-mar/"><span class="sr">Crest Del Mar</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Crest Del Mar</h4><div class="cc-meta">197 homes</div><button type="button" class="cc-map" data-n="Crest Del Mar">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/del-mar-villas-carmel-valley/"><span class="sr">Del Mar Villas</span></a><img src="/images/del-mar-villas-condos-carmel-valley.webp" alt="Del Mar Villas in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/del-mar-villas-condos-carmel-valley-640.webp 640w, /images/del-mar-villas-condos-carmel-valley-960.webp 960w, /images/del-mar-villas-condos-carmel-valley.webp 1275w"><div class="cc-body"><h4>Del Mar Villas</h4><div class="cc-meta">241 homes</div><button type="button" class="cc-map" data-n="Del Mar Villas">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/elysian/"><span class="sr">Elysian</span></a><div class="cc-ph" aria-hidden="true">E</div><div class="cc-body"><h4>Elysian</h4><div class="cc-meta">160 homes</div><button type="button" class="cc-map" data-n="Elysian">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/halcyon/"><span class="sr">Halcyon</span></a><div class="cc-ph" aria-hidden="true">H</div><div class="cc-body"><h4>Halcyon</h4><div class="cc-meta">184 homes</div><button type="button" class="cc-map" data-n="Halcyon">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/la-plage/"><span class="sr">La Plage</span></a><div class="cc-ph" aria-hidden="true">L</div><div class="cc-body"><h4>La Plage</h4><div class="cc-meta">126 homes</div><button type="button" class="cc-map" data-n="La Plage">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/montemar/"><span class="sr">Montemar</span></a><div class="cc-ph" aria-hidden="true">M</div><div class="cc-body"><h4>Montemar</h4><div class="cc-meta">118 homes</div><button type="button" class="cc-map" data-n="Montemar">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/palermo/"><span class="sr">Palermo</span></a><div class="cc-ph" aria-hidden="true">P</div><div class="cc-body"><h4>Palermo</h4><div class="cc-meta">188 homes</div><button type="button" class="cc-map" data-n="Palermo">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/pelagos/"><span class="sr">Pelagos</span></a><div class="cc-ph" aria-hidden="true">P</div><div class="cc-body"><h4>Pelagos</h4><div class="cc-meta">99 homes</div><button type="button" class="cc-map" data-n="Pelagos">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/condos-for-sale/pell-place/"><span class="sr">Pell Place</span></a><div class="cc-ph" aria-hidden="true">P</div><div class="cc-body"><h4>Pell Place</h4><div class="cc-meta">317 homes</div><button type="button" class="cc-map" data-n="Pell Place">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>Stone Canyon</h4><div class="cc-meta">99 homes</div><button type="button" class="cc-map" data-n="Stone Canyon">Show on map</button></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/sunstream/"><span class="sr">Sunstream</span></a><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>Sunstream</h4><div class="cc-meta">260 homes</div><button type="button" class="cc-map" data-n="Sunstream">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/the-groves/"><span class="sr">The Groves</span></a><div class="cc-ph" aria-hidden="true">T</div><div class="cc-body"><h4>The Groves</h4><div class="cc-meta">173 homes</div><button type="button" class="cc-map" data-n="The Groves">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/the-heights-townhomes-for-sale/"><span class="sr">The Heights</span></a><img src="/images/the-heights-townhomes-carmel-valley.webp" alt="The Heights in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/the-heights-townhomes-carmel-valley-640.webp 640w, /images/the-heights-townhomes-carmel-valley-960.webp 960w, /images/the-heights-townhomes-carmel-valley.webp 1275w"><div class="cc-body"><h4>The Heights</h4><div class="cc-meta">267 homes</div><button type="button" class="cc-map" data-n="The Heights">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="/the-lakes-condos-for-sale/"><span class="sr">The Lakes</span></a><img src="/images/the-lakes-condos-carmel-valley.jpg" alt="The Lakes in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px" srcset="/images/the-lakes-condos-carmel-valley-640.webp 640w, /images/the-lakes-condos-carmel-valley-960.webp 960w, /images/the-lakes-condos-carmel-valley.jpg 1275w"><div class="cc-body"><h4>The Lakes</h4><div class="cc-meta">192 homes</div><button type="button" class="cc-map" data-n="The Lakes">Show on map</button><span class="cc-cta">Community guide &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/windwood/"><span class="sr">Windwood</span></a><div class="cc-ph" aria-hidden="true">W</div><div class="cc-body"><h4>Windwood</h4><div class="cc-meta">167 homes</div><button type="button" class="cc-map" data-n="Windwood">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li>
     </ul>
-  </div>
-</section>
-<section class="area" id="cards-carmel-country-highlands" style="--ac:#c27a0e">
-  <div class="wrap">
+</div>
+<div class="area" id="cards-carmel-country-highlands" style="--ac:#c27a0e">
     <div class="area-head">
-      <h3><span class="dot"></span>Carmel Country Highlands</h3>
+      <h3><span class="dot" aria-hidden="true"></span>Carmel Country Highlands</h3>
       <div class="area-stats">2 communities &middot; 127 homes</div>
     </div>
     <p class="area-text">A quieter, mostly single-family area in the north-east of Carmel Valley. Only a couple of attached-home communities are here, so listings come up less often than in the central neighborhoods.</p>
     <ul class="cc-grid">
       <li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/carmel-row/"><span class="sr">Carmel Row</span></a><div class="cc-ph" aria-hidden="true">C</div><div class="cc-body"><h4>Carmel Row</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Carmel Row">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/highlands-village/"><span class="sr">Highlands Village</span></a><div class="cc-ph" aria-hidden="true">H</div><div class="cc-body"><h4>Highlands Village</h4><div class="cc-meta">127 homes</div><button type="button" class="cc-map" data-n="Highlands Village">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li>
     </ul>
-  </div>
-</section>
-<section class="area" id="cards-pacific-highlands-ranch" style="--ac:#e0691c">
-  <div class="wrap">
+</div>
+<div class="area" id="cards-pacific-highlands-ranch" style="--ac:#e0691c">
     <div class="area-head">
-      <h3><span class="dot"></span>Pacific Highlands Ranch</h3>
+      <h3><span class="dot" aria-hidden="true"></span>Pacific Highlands Ranch</h3>
       <div class="area-stats">6 communities &middot; 256 homes</div>
     </div>
     <p class="area-text">The newest part of Carmel Valley, built out from the 2000s onward, and home to Canyon Crest Academy. Its condos and townhomes are newer construction; check each community&#x27;s Mello-Roos tax along with the HOA fee.</p>
     <ul class="cc-grid">
       <li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/airoso/"><span class="sr">Airoso</span></a><div class="cc-ph" aria-hidden="true">A</div><div class="cc-body"><h4>Airoso</h4><div class="cc-meta">256 homes</div><button type="button" class="cc-map" data-n="Airoso">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">A</div><div class="cc-body"><h4>Alta Del Mar-Coastal</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Alta Del Mar-Coastal">Show on map</button></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/laterra/"><span class="sr">Laterra</span></a><div class="cc-ph" aria-hidden="true">L</div><div class="cc-body"><h4>Laterra</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Laterra">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">L</div><div class="cc-body"><h4>Lumen</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Lumen">Show on map</button></div></li><li class="cc"><a class="cc-link" href="https://www.carmelvalley.com/townhomes-for-sale/rancho-milagro/"><span class="sr">Rancho Milagro</span></a><div class="cc-ph" aria-hidden="true">R</div><div class="cc-body"><h4>Rancho Milagro</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Rancho Milagro">Show on map</button><span class="cc-cta">See homes &rarr;</span></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">V</div><div class="cc-body"><h4>Villa Andalucia</h4><div class="cc-meta">Condos &amp; townhomes</div><button type="button" class="cc-map" data-n="Villa Andalucia">Show on map</button></div></li>
     </ul>
-  </div>
-</section>
-<section class="area" id="cards-torrey-hills" style="--ac:#d0346f">
-  <div class="wrap">
+</div>
+<div class="area" id="cards-torrey-hills" style="--ac:#d0346f">
     <div class="area-head">
-      <h3><span class="dot"></span>Torrey Hills</h3>
+      <h3><span class="dot" aria-hidden="true"></span>Torrey Hills</h3>
       <div class="area-stats">2 communities &middot; 225 homes</div>
     </div>
     <p class="area-text">South of SR-56, Torrey Hills is close to Sorrento Valley and the I-5/I-805 merge. It has two condo and townhome communities among its single-family neighborhoods.</p>
     <ul class="cc-grid">
       <li class="cc"><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>San Raphael</h4><div class="cc-meta">125 homes &middot; Detached condos</div><button type="button" class="cc-map" data-n="San Raphael">Show on map</button></div></li><li class="cc"><div class="cc-ph" aria-hidden="true">S</div><div class="cc-body"><h4>Sausalito</h4><div class="cc-meta">100 homes &middot; Detached condos</div><button type="button" class="cc-map" data-n="Sausalito">Show on map</button></div></li>
     </ul>
-  </div>
-</section>
 </div>
-
-<section class="choose" id="choose">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:14px"><h2>How to Choose a Carmel Valley Condo Community</h2></div>
-    <p class="answer">Start with location, then compare what you pay each month and what you get for it. Two homes at the same price can cost very different amounts to own once monthly dues and Mello-Roos are added, and a community&rsquo;s age, size and layout shape day-to-day life more than its name does.</p>
-    <div class="choose-grid">
-      <div><h3>Area and commute</h3><p>Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.</p></div>
-      <div><h3>Condo or townhome</h3><p>Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.</p></div>
-      <div><h3>Full monthly cost</h3><p>Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.</p></div>
-      <div><h3>Schools</h3><p>Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.</p></div>
-      <div><h3>Size and turnover</h3><p>Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.</p></div>
-      <div><h3>Rules and amenities</h3><p>Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="listings-head" style="padding:36px 0 0">
-  <div class="wrap"><div class="sec-head" style="margin-bottom:12px"><h2>Condos and Townhomes on the Market Now</h2><p>Live MLS listings across Carmel Valley (92130). Tap to search full screen.</p></div></div>
-</section>
-<section class="listings" id="listings" style="padding:8px 0 24px">
-  <div class="wrap">
-    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
-      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=TC&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Carmel Valley Condo and Townhome Listings"></iframe>
-    </div>
-  </div>
-</section>
-
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div class="sec-head"><h2>Carmel Valley Communities: Common Questions</h2></div>
-    <div class="faq-list">
+</div></section>
+<section class="band alt" id="choose"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">How to choose</div><h2>How to Choose a Carmel Valley Condo Community</h2></div>
+<p class="lede">Start with location, then compare what you pay each month and what you get for it. Two homes at the same price can cost very different amounts to own once monthly dues and Mello-Roos are added, and a community&rsquo;s age, size and layout shape day-to-day life more than its name does.</p>
+<ul class="facts">
+<li><strong>Area and commute</strong>Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.</li>
+<li><strong>Condo or townhome</strong>Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.</li>
+<li><strong>Full monthly cost</strong>Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.</li>
+<li><strong>Schools</strong>Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.</li>
+<li><strong>Size and turnover</strong>Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.</li>
+<li><strong>Rules and amenities</strong>Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.</li>
+</ul></div></section>
+<section class="band listings" id="listings"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Live MLS listings</div><h2>Condos and Townhomes on the Market Now</h2><p>Live MLS listings across Carmel Valley (92130). Tap to search full screen.</p></div>
+<div class="rs-embed"><iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=TC&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Carmel Valley Condo and Townhome Listings"></iframe></div>
+</div></section>
+<section class="band alt" id="faq"><div class="wrap narrow faq">
+<h2>Carmel Valley Communities: Common Questions</h2>
       <details><summary>How many condo and townhome communities are in Carmel Valley?</summary><p>This map shows 41 condo and townhome communities in Carmel Valley (San Diego, 92130), with more than 5,700 homes between them. They are spread across 5 areas, and 23 of them are south of Del Mar Heights Road.</p></details>
       <details><summary>Which part of Carmel Valley has the most condos?</summary><p>South of Del Mar Heights Road. It has 23 of the 41 condo and townhome communities on this map, so it usually has the most listings and the widest range of sizes and prices.</p></details>
       <details><summary>What are the largest condo communities in Carmel Valley?</summary><p>By number of homes, the largest are Pell Place (317 homes), Camino Villas (316 homes), East Bluff (306 homes). Bigger communities tend to have more sales each year, which makes prices easier to compare.</p></details>
       <details><summary>Are there newer condos and townhomes in Carmel Valley?</summary><p>Yes. Pacific Highlands Ranch, in the east of Carmel Valley, was built out from the 2000s onward, so its attached homes are newer. Many communities there carry a Mello-Roos tax on top of the HOA fee, so compare the full monthly cost.</p></details>
       <details><summary>Is there a list of every condo community in Carmel Valley?</summary><p>Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, grouped by area, with their type and number of homes. Open an area, then tap a community to see it on the map.</p></details>
       <details><summary>How do I find out what is for sale in a specific community?</summary><p>Tap the community on the map, then See homes. Where we have a community guide, it shows live listings, recent sales, monthly dues and schools. For any other community, call or email Sez Sezer for current listings and recent sales.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT BLOCK ============ -->
-<section class="contact" id="contact">
-  <div class="wrap contact-grid">
-    <div class="contact-copy">
-      <h2>Thinking About a Carmel Valley Condo or Townhome?</h2>
-      <p class="c-lead">Tell me what matters to you (size, budget, schools, commute) and I&rsquo;ll point you to the communities that fit, with current listings and recent sales for each.</p>
-    </div>
-    <div class="contact-cta">
-      <div class="agent">
-        <img class="agent-photo" src="/images/sez-sezer-carmel-valley-realtor.jpg" alt="Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty" width="96" height="96" loading="lazy">
-        <div class="agent-info">
-          <div class="agent-name">Sez Sezer</div>
-          <div class="agent-role">Keller Williams Realty &middot; DRE #01988197</div>
-          <a class="agent-phone" href="tel:+18584366585">(858) 436-6585</a>
-        </div>
-      </div>
-      <div class="contact-btns">
-        <a href="tel:+18584366585" class="contact-btn">Call Now</a>
-        <a href="mailto:sez@carmelvalley.com" class="contact-btn outline">Email Sez</a>
-        <a href="https://www.carmelvalley.com/" class="contact-btn outline wide">Search All Listings</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div class="f-brand">
-        <div class="b-name">Carmel Valley Condos</div>
-        <div class="b-sub">Sez Sezer &middot; Keller Williams</div>
-        <p>Your trusted source for Carmel Valley condos and townhomes in San Diego &mdash; expert guidance for buyers and sellers with 11+ years of local market experience.</p>
-      </div>
-      <div class="f-explore">
-        <h4>Explore</h4>
-        <ul class="footer-nav">
-          <li><a href="/">Home</a></li>
-          <li><a href="/carmel-valley-condos-for-sale/">Condos for Sale</a></li>
-          <li><a href="/carmel-valley-townhomes-for-sale/">Townhomes for Sale</a></li>
-          <li><a href="/carmel-valley-condo-market-report/">Market Report</a></li>
-          <li><a href="/home-value/#valuation-form">Home Value</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Communities</h4>
-        <ul class="footer-nav">
-          <li><a href="/">All Communities</a></li>
-          <li><a href="/arborlake-carmel-valley/">Arborlake</a></li>
-          <li><a href="/carmel-pointe-carmel-valley/">Carmel Pointe</a></li>
-          <li><a href="/del-mar-villas-carmel-valley/">Del Mar Villas</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul class="footer-nav">
-          <li>12750 High Bluff Drive</li>
-          <li>San Diego, CA 92130</li>
-          <li><a href="tel:+18584366585">(858) 436-6585</a></li>
-          <li><a href="mailto:sez@carmelvalley.com">Email Sez</a></li>
-          <li>DRE #01988197</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, Keller Williams Realty</div>
-      <nav class="secondary-nav">
-        <a href="/sitemap.xml">Sitemap</a>
-      </nav>
-    </div>
-    <div class="disclaimer">
-      Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
-    </div>
-  </div>
-</footer>
-
+</div></section>
+<section class="band" id="contact"><div class="wrap narrow">
+<div class="agent">
+<img src="/images/sez-sezer-carmel-valley-realtor.jpg" alt="Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty" width="140" height="140" loading="lazy" decoding="async">
+<div class="prose">
+<h2>Thinking About a Carmel Valley Condo or Townhome?</h2>
+<p>Tell me what matters to you (size, budget, schools, commute) and I&rsquo;ll point you to the communities that fit, with current listings and recent sales for each.</p>
+<div class="ctas"><a class="btn" href="sms:+18584366585">Text Sez</a><a class="btn ghost" href="tel:+18584366585">Call (858) 436-6585</a><a class="btn ghost" href="mailto:sez@carmelvalley.com?subject=Carmel%20Valley%20condo%20and%20townhome%20question">Email Sez</a></div>
+<p class="note" style="margin-top:16px">Sez Sezer &middot; Keller Williams Realty &middot; DRE #01988197 &middot; (858) 436-6585 &middot; sez@carmelvalley.com &middot; 12750 High Bluff Drive, San Diego, CA 92130</p>
+</div>
+</div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">
+<div class="footer-top four">
+<div><div class="b-name">Carmel Valley Condos</div><div class="b-sub">Sez Sezer &middot; Keller Williams</div>
+<p>A guide to the condo and townhome communities of Carmel Valley, San Diego 92130: where each one is, what it costs to own and what has sold.</p></div>
+<div><h2>Community guides</h2><ul><li><a href="/arborlake-carmel-valley/">Arborlake</a></li><li><a href="/camino-villas-condos-for-sale/">Camino Villas</a></li><li><a href="/carmel-pointe-carmel-valley/">Carmel Pointe</a></li><li><a href="/del-mar-villas-carmel-valley/">Del Mar Villas</a></li><li><a href="/the-heights-townhomes-for-sale/">The Heights</a></li><li><a href="/the-lakes-condos-for-sale/">The Lakes</a></li></ul></div>
+<div><h2>Explore</h2><ul><li><a href="/">All Communities</a></li><li><a href="/carmel-valley-condos-for-sale/">Condos</a></li><li><a href="/carmel-valley-townhomes-for-sale/">Townhomes</a></li><li><a href="/carmel-valley-condo-market-report/">Market Report</a></li><li><a href="/home-value/">Home Value</a></li></ul></div>
+<div><h2>Contact</h2><ul><li>Sez Sezer, Keller Williams Realty</li><li>12750 High Bluff Drive</li><li>San Diego, CA 92130</li>
+<li><a href="tel:+18584366585">(858) 436-6585</a></li><li><a href="mailto:sez@carmelvalley.com">sez@carmelvalley.com</a></li><li>California DRE #01988197</li></ul></div>
+</div>
+<div class="disclaimer">&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. &middot; <a href="/sitemap.xml">Sitemap</a></div>
+</div></footer>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Carmel Valley Condos", "url": "https://www.carmelvalleycondos.com/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Every Condo and Townhome Community in Carmel Valley", "url": "https://www.carmelvalleycondos.com/", "isPartOf": {"@type": "WebSite", "url": "https://www.carmelvalleycondos.com/"}, "about": {"@type": "Place", "name": "Carmel Valley, San Diego, CA 92130"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 41, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cambria"}, {"@type": "ListItem", "position": 2, "name": "East Bluff"}, {"@type": "ListItem", "position": 3, "name": "Martinique"}, {"@type": "ListItem", "position": 4, "name": "Pacifica"}, {"@type": "ListItem", "position": 5, "name": "Palmilla"}, {"@type": "ListItem", "position": 6, "name": "Regents Square"}, {"@type": "ListItem", "position": 7, "name": "Senterra"}, {"@type": "ListItem", "position": 8, "name": "Stratford"}, {"@type": "ListItem", "position": 9, "name": "Andalucia"}, {"@type": "ListItem", "position": 10, "name": "Antares"}, {"@type": "ListItem", "position": 11, "name": "Arborlake", "url": "https://www.carmelvalleycondos.com/arborlake-carmel-valley/"}, {"@type": "ListItem", "position": 12, "name": "Camino Villas", "url": "https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/"}, {"@type": "ListItem", "position": 13, "name": "Canyon Ridge"}, {"@type": "ListItem", "position": 14, "name": "Carmel Pointe", "url": "https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/"}, {"@type": "ListItem", "position": 15, "name": "Chateau Village"}, {"@type": "ListItem", "position": 16, "name": "Coral Cove"}, {"@type": "ListItem", "position": 17, "name": "Crest Del Mar"}, {"@type": "ListItem", "position": 18, "name": "Del Mar Villas", "url": "https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/"}, {"@type": "ListItem", "position": 19, "name": "Elysian"}, {"@type": "ListItem", "position": 20, "name": "Halcyon"}, {"@type": "ListItem", "position": 21, "name": "La Plage"}, {"@type": "ListItem", "position": 22, "name": "Montemar"}, {"@type": "ListItem", "position": 23, "name": "Palermo"}, {"@type": "ListItem", "position": 24, "name": "Pelagos"}, {"@type": "ListItem", "position": 25, "name": "Pell Place"}, {"@type": "ListItem", "position": 26, "name": "Stone Canyon"}, {"@type": "ListItem", "position": 27, "name": "Sunstream"}, {"@type": "ListItem", "position": 28, "name": "The Groves"}, {"@type": "ListItem", "position": 29, "name": "The Heights", "url": "https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/"}, {"@type": "ListItem", "position": 30, "name": "The Lakes", "url": "https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/"}, {"@type": "ListItem", "position": 31, "name": "Windwood"}, {"@type": "ListItem", "position": 32, "name": "Carmel Row"}, {"@type": "ListItem", "position": 33, "name": "Highlands Village"}, {"@type": "ListItem", "position": 34, "name": "Airoso"}, {"@type": "ListItem", "position": 35, "name": "Alta Del Mar-Coastal"}, {"@type": "ListItem", "position": 36, "name": "Laterra"}, {"@type": "ListItem", "position": 37, "name": "Lumen"}, {"@type": "ListItem", "position": 38, "name": "Rancho Milagro"}, {"@type": "ListItem", "position": 39, "name": "Villa Andalucia"}, {"@type": "ListItem", "position": 40, "name": "San Raphael"}, {"@type": "ListItem", "position": 41, "name": "Sausalito"}]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carmelvalleycondos.com/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Sez Sezer", "image": "https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg", "url": "https://www.carmelvalleycondos.com/", "mainEntityOfPage": "https://www.carmelvalleycondos.com/", "telephone": "+1-858-436-6585", "email": "sez@carmelvalley.com", "priceRange": "$$$", "description": "Real estate agent with Keller Williams Realty (DRE #01988197) specializing in Carmel Valley condo and townhome communities in San Diego, with more than 11 years of local experience.", "address": {"@type": "PostalAddress", "streetAddress": "12750 High Bluff Drive", "addressLocality": "San Diego", "addressRegion": "CA", "postalCode": "92130", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Carmel Valley, San Diego, CA 92130"}, "memberOf": {"@type": "Organization", "name": "Keller Williams Realty"}, "sameAs": ["https://www.carmelvalley.com/", "https://www.carmelvalleyhomesforsale.com/", "https://www.homesforsaleinranchosantafe.com/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many condo and townhome communities are in Carmel Valley?", "acceptedAnswer": {"@type": "Answer", "text": "This map shows 41 condo and townhome communities in Carmel Valley (San Diego, 92130), with more than 5,700 homes between them. They are spread across 5 areas, and 23 of them are south of Del Mar Heights Road."}}, {"@type": "Question", "name": "Which part of Carmel Valley has the most condos?", "acceptedAnswer": {"@type": "Answer", "text": "South of Del Mar Heights Road. It has 23 of the 41 condo and townhome communities on this map, so it usually has the most listings and the widest range of sizes and prices."}}, {"@type": "Question", "name": "What are the largest condo communities in Carmel Valley?", "acceptedAnswer": {"@type": "Answer", "text": "By number of homes, the largest are Pell Place (317 homes), Camino Villas (316 homes), East Bluff (306 homes). Bigger communities tend to have more sales each year, which makes prices easier to compare."}}, {"@type": "Question", "name": "Are there newer condos and townhomes in Carmel Valley?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pacific Highlands Ranch, in the east of Carmel Valley, was built out from the 2000s onward, so its attached homes are newer. Many communities there carry a Mello-Roos tax on top of the HOA fee, so compare the full monthly cost."}}, {"@type": "Question", "name": "Is there a list of every condo community in Carmel Valley?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, grouped by area, with their type and number of homes. Open an area, then tap a community to see it on the map."}}, {"@type": "Question", "name": "How do I find out what is for sale in a specific community?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the community on the map, then See homes. Where we have a community guide, it shows live listings, recent sales, monthly dues and schools. For any other community, call or email Sez Sezer for current listings and recent sales."}}]}</script>
-
-<nav class="bottom-nav" aria-label="Jump to section">
-  <a href="#expand-map"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Find Homes</a>
-  <a href="#map-section"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Map</a>
-  <a href="#communities"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Communities</a>
-  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Contact</a>
-  <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
-</nav>
-
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="/assets/basemap.js"></script>
 <script>
@@ -1271,55 +376,15 @@ document.querySelectorAll('.cc-map').forEach(function(b){b.addEventListener('cli
   var r=document.querySelector('.nr-pick[data-n="'+b.dataset.n.replace(/"/g,'\"')+'"]');if(!r)return;
   document.getElementById('map-section').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){r.click();},350);});});
 </script>
-<script>
-(function(){
-  var links=Array.prototype.slice.call(document.querySelectorAll('.bottom-nav a[href^="#"]')).filter(function(a){return a.getAttribute('href').length>1&&document.getElementById(a.getAttribute('href').slice(1));});
-  if(!links.length||!('IntersectionObserver' in window))return;
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
-    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});});},{rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(function(a){io.observe(document.getElementById(a.getAttribute('href').slice(1)));});
-})();
-</script>
-<script>
-(function(){
-  if (window.innerWidth > 760) return;
-  var masthead = document.querySelector('.masthead');
-  var jumpNav = document.querySelector('.jump-nav');
-  var lastY = window.scrollY;
-  var ticking = false;
-  var hidden = false;
-  var upAccum = 0;
-  function setHidden(h){
-    if (h === hidden) return;
-    hidden = h;
-    upAccum = 0;
-    var mh = masthead.getBoundingClientRect().height;
-    masthead.style.transform = h ? 'translateY(-' + mh + 'px)' : '';
-    if (jumpNav) {
-      var jh = jumpNav.getBoundingClientRect().height;
-      jumpNav.style.transform = h ? 'translateY(-' + (mh + jh) + 'px)' : '';
-    }
-  }
-  function onScroll(){
-    var y = Math.max(0, window.scrollY);
-    var delta = y - lastY;
-    if (Math.abs(delta) > 6) {
-      if (delta > 0) {
-        upAccum = 0;
-        if (y > 60) setHidden(true);
-      } else if (hidden) {
-        upAccum += -delta;
-        if (upAccum >= window.innerHeight * 0.25) setHidden(false);
-      }
-      lastY = y;
-    }
-    ticking = false;
-  }
-  window.addEventListener('scroll', function(){
-    if (!ticking) { requestAnimationFrame(onScroll); ticking = true; }
-  }, {passive:true});
-  window.__showMasthead = function(){ setHidden(false); };
-})();
-</script>
+<script>(function(){
+var nav=document.getElementById('pnav'),btn=document.querySelector('.menu-toggle'),head=document.querySelector('.masthead');
+function setOpen(o){if(o)nav.scrollTop=0;nav.classList.toggle('open',o);head.classList.toggle('menu-open',o);btn.setAttribute('aria-expanded',o?'true':'false');btn.setAttribute('aria-label',o?'Close menu':'Open menu');}
+btn.addEventListener('click',function(){setOpen(!nav.classList.contains('open'));});
+head.addEventListener('click',function(e){if(e.target===head&&nav.classList.contains('open'))setOpen(false);});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A')setOpen(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);btn.focus();}});
+function edge(){head.classList.toggle('scrolled',window.scrollY>4);}
+window.addEventListener('scroll',edge,{passive:true});edge();
+})();</script>
 </body>
 </html>

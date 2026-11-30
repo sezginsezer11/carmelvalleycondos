@@ -4,13 +4,19 @@
 
 Source page: https://www.carmelvalleycondos.com/carmel-valley-condos-for-sale/
 
-[Carmel Valley Condos for Sale — Live Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+![Arborlake condos around the lake in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg)
 
 *San Diego · 92130*
 
 ## Carmel Valley Condos for Sale
 
-Single-level, low-maintenance living across nine established condo communities — browse live listings above, updated directly from the MLS.
+Single-level, low-maintenance living across nine established condo communities. Browse live listings below, updated directly from the MLS.
+
+*Live MLS listings*
+
+## Condos on the Market Now
+
+[Carmel Valley Condos for Sale — Live Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
 
 ## Condo Living in Carmel Valley
 
@@ -20,9 +26,7 @@ From gated enclaves near One Paseo to established communities throughout West Ca
 
 As a Keller Williams Realty agent who has worked these streets for 11+ years, I help buyers and sellers move with confidence — backed by real market data, not guesswork.
 
-![Carmel Valley condo community in San Diego](https://www.carmelvalleycondos.com/images/carmel-valley-condos-for-sale.jpg)
-
-*Explore by Community*
+*Explore by community*
 
 ## Carmel Valley Condo Communities
 
@@ -32,51 +36,41 @@ A starting point for your search — each links to current availability and loca
 
 Condos
 
-### Arborlake
+### [Arborlake](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
 
-[View Listings →](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
+[View listings](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
 
 ![Carmel Pointe community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/carmel-pointe-condos-carmel-valley.jpg)
 
 Condos
 
-### Carmel Pointe
+### [Carmel Pointe](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
 
-[View Listings →](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
+[View listings](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
 
 ![The Lakes community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-lakes-condos-carmel-valley.jpg)
 
 Condos
 
-### The Lakes
+### [The Lakes](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
 
-[View Listings →](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
+[View listings](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
 
 ![Camino Villas community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/camino-villas-condos-carmel-valley.webp)
 
 Condos
 
-### Camino Villas
+### [Camino Villas](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/)
 
-[View Listings →](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/)
+[View listings](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/)
 
-*Why Work With Sez*
+*Why work with Sez*
 
 ## Local Expertise That Moves the Needle
 
-### Neighborhood Fluency
-
-Eleven-plus years specializing in Carmel Valley, Del Mar, and Rancho Santa Fe — I know the communities, the HOAs, and the hidden value.
-
-### Data-Driven Pricing
-
-Every recommendation is grounded in current comps and market trends, so you buy or sell at the right number.
-
-### Concierge Service
-
-From first showing to closing table, you get responsive, detail-obsessed representation backed by a full transaction team.
-
-*Good to Know*
+1. **Neighborhood fluency**Eleven-plus years specializing in Carmel Valley, Del Mar, and Rancho Santa Fe — I know the communities, the HOAs, and the hidden value.
+2. **Data-driven pricing**Every recommendation is grounded in current comps and market trends, so you buy or sell at the right number.
+3. **Concierge service**From first showing to closing table, you get responsive, detail-obsessed representation backed by a full transaction team.
 
 ## Carmel Valley Condo FAQs
 
@@ -96,24 +90,14 @@ Carmel Valley's top-rated schools, coastal access, and steady demand have histor
 
 Well-priced condos in desirable communities often move quickly. Working with a local specialist who sees new inventory early — and understands each HOA — gives you a meaningful edge.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Start Your Condo Search
 
-Whether you're buying your first condo, right-sizing, or selling in a competitive market, let's talk strategy. No pressure — just straight answers from someone who knows this market.
+Whether you’re buying your first condo, right-sizing, or selling, text, call or email with the communities you’re considering and your timeline. No pressure, just straight answers from someone who knows this market.
 
-**Sez Sezer** · Keller Williams Realty
-
-DRE #01988197
-
-12750 High Bluff Drive, San Diego, CA 92130
-
-**Phone:** (858) 436-6585
-
-Sez Sezer
-
-Luxury Real Estate Advisor
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

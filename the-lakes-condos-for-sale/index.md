@@ -4,15 +4,15 @@
 
 Source page: https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/
 
-[The Lakes Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
-![The Lakes condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-lakes-condos-carmel-valley.jpg)
+![The Lakes entrance sign in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg)
 
 *Carmel Valley · 92130*
 
 ## The Lakes Condos for Sale
 
 A 192-unit condo community built around five small lakes, koi ponds and walking paths in southwest Carmel Valley — guided by an agent who has specialized in this community for more than 11 years.
+
+## The Lakes Quick Facts
 
 - **Recent Sales:** $630K–$935K
 - **HOA Fee:** $560–$599/mo
@@ -23,6 +23,14 @@ A 192-unit condo community built around five small lakes, koi ponds and walking 
 - **Tax Rate:** ~1.07%
 - **Time to Sell:** ~2 weeks
 
+*Live MLS listings*
+
+## Homes for Sale Around The Lakes
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[The Lakes Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where The Lakes Sits in Carmel Valley
@@ -31,9 +39,7 @@ Southwest Carmel Valley along Carmel Vista Road, a short walk from Piazza Carmel
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.941%2C-117.2374)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District · within 0.5 miles
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District · within 0.5 miles
@@ -42,9 +48,7 @@ Southwest Carmel Valley along Carmel Vista Road, a short walk from Piazza Carmel
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Piazza Carmel (Vons, dining) — ~5 min walk
 - Carmel Valley Recreation Center — ~10 min walk
@@ -55,7 +59,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - Del Mar beaches — ~3.5 miles
 - Torrey Pines State Reserve — ~10 min drive
 
-*The First Question*
+*The first question*
 
 ## What a 1-Bed vs. a 2-Bed Actually Costs
 
@@ -81,6 +85,8 @@ One- and two-bedrooms sell about equally often here, so there are recent comps f
 
 Closed MLS sales, last 5 years.
 
+*Life here*
+
 ## Life at The Lakes
 
 Built by Baldwin Homes in 1984–1985, The Lakes is set around five small lakes connected by streams, with koi and lily ponds, grassy walkways and four decades of mature trees. It's one of the most affordable ways into a 92130 address, with no Mello-Roos. See the full [The Lakes community profile](https://www.carmelvalley.com/condos-for-sale/the-lakes/).
@@ -91,7 +97,7 @@ Built by Baldwin Homes in 1984–1985, The Lakes is set around five small lakes 
 - **Walk to errands and schools.** Piazza Carmel is about 5 minutes on foot, and the elementary and middle schools are within half a mile.
 - **No Mello-Roos.** Older construction means no special tax on top of the property tax — a real monthly saving next to newer communities.
 
-*Around the Community*
+*Around the community*
 
 ## A Look Around The Lakes
 
@@ -139,7 +145,7 @@ $560–$599/month
 
 The Lakes' HOA is on the high side for nearby condos, but there's no Mello-Roos, which narrows the gap with newer communities. Ranges are from 2025–2026 MLS listings.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Condo Communities
 
@@ -191,11 +197,11 @@ Shares a border with The Lakes; 2- and 3-bedroom homes for buyers who need more 
 
 [The Groves homes for sale →](https://www.carmelvalley.com/townhomes-for-sale/the-groves/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## The Lakes Prices & Sales
 
-In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 41 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 40 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -250,27 +256,17 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 *Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/#sold-data*
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Condo at The Lakes Worth?
 
-$660,000
-
-Median sale price, last 12 months
-
-$710
-
-Average price per sq ft, last 12 months
-
-5 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $660,000
+- **Average price per sq ft, last 12 months:** $710
+- **Closed in the last 12 months:** 5 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every The Lakes sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my The Lakes home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is The Lakes the Right Community for You?
 
@@ -288,8 +284,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Higher HOA than nearby condos** — About $599/mo in 2026, more than Arborlake or Carmel Pointe. Ask what reserves and recent projects look like.
 - **1980s buildings** — Built in 1984–1985; interiors range from original to fully updated, so compare finishes carefully.
 - **Few 3-bedrooms** — Almost every sale is a 1- or 2-bedroom; for more space, look at Chateau Village or The Groves next door.
-
-*Good to Know*
 
 ## The Lakes Condo FAQs
 
@@ -321,20 +315,14 @@ About 8 homes a year have sold here over the last 5 years. The median time on ma
 
 The Lakes and neighboring Arborlake are the two Carmel Valley condo communities built around water. The Lakes is a few years older, sells at similar prices, has a higher HOA ($560–$599 vs. $450–$460) and carport parking. Carmel Pointe is newer with garage parking and a lower HOA.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About The Lakes?
 
 Whether you're buying your first condo or selling at The Lakes, let's talk strategy. No pressure — just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

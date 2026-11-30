@@ -4,15 +4,15 @@
 
 Source page: https://www.carmelvalleycondos.com/arborlake-carmel-valley/
 
-[Arborlake Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
-![Arborlake community entrance sign in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/arborlake-condos-carmel-valley.jpg)
+![The lake and condos at Arborlake in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-24.jpg)
 
 *Carmel Valley · 92130*
 
 ## Arborlake Condos for Sale in Carmel Valley
 
 A 190-unit lake-and-waterfall condo community in southwest Carmel Valley — guided by an agent who has specialized in this community for more than 11 years.
+
+## Arborlake Quick Facts
 
 - **Recent Sales:** $600K–$900K
 - **Monthly Dues:** $450–$460/mo
@@ -23,6 +23,14 @@ A 190-unit lake-and-waterfall condo community in southwest Carmel Valley — gui
 - **Tax Rate:** ~1.07%
 - **Time to Sell:** 14–21 days
 
+*Live MLS listings*
+
+## Homes for Sale Around Arborlake
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[Arborlake Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where Arborlake Sits in Carmel Valley
@@ -31,9 +39,7 @@ Southwest Carmel Valley, just north of Carmel View Road and Camino Mira Del Mar.
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9446313%2C-117.233088)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District
@@ -42,9 +48,7 @@ Southwest Carmel Valley, just north of Carmel View Road and Camino Mira Del Mar.
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Carmel Valley Recreation Center — ~5 min walk
 - Piazza Carmel (Vons, dining) — ~8 min walk
@@ -54,7 +58,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - Interstate 5 — ~2.5 miles
 - Del Mar beaches — ~3.5 miles
 
-*The First Question*
+*The first question*
 
 ## What a 1-Bed vs. a 2-Bed Actually Costs
 
@@ -80,6 +84,8 @@ Over the last 5 years, two-bedrooms have sold nearly three times as often as one
 
 Closed MLS sales, last 5 years.
 
+*Life here*
+
 ## Life at Arborlake
 
 A 190-unit condo community in southwest Carmel Valley, built by Baldwin Homes in 1986–1989 around a central lake, fountains, waterfalls and greenbelt walking paths. Most patios and balconies face the water and landscaping, not the parking. See the full [Arborlake community profile](https://www.carmelvalley.com/condos-for-sale/arborlake/).
@@ -90,7 +96,7 @@ A 190-unit condo community in southwest Carmel Valley, built by Baldwin Homes in
 - **Resort-style amenities.** Two lighted tennis courts, a heated pool, two spas, a sauna and a fitness center, all HOA-maintained.
 - **Mature, walkable grounds.** Nearly 40 years of tree canopy, greenbelts and paved walking paths.
 
-*Around the Community*
+*Around the community*
 
 ## A Look Around Arborlake
 
@@ -150,7 +156,7 @@ $450–$460/month
 
 Ranges are from 2025–2026 MLS listings. Arborlake sits in the middle: below The Lakes, above Carmel Pointe and Del Mar Villas.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Condo Communities
 
@@ -204,11 +210,11 @@ One of the lower-HOA condo options among nearby comparable communities — worth
 
 [Martinique condos for sale →](https://www.carmelvalley.com/condos-for-sale/martinique/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## Arborlake Prices & Sales
 
-In the last 12 months, 3 condos sold at Arborlake, at a median of $755,750 ($793/sq ft). Over the last 5 years, 22 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 3 condos sold at Arborlake, at a median of $755,750 ($793/sq ft). Over the last 5 years, 22 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -299,27 +305,17 @@ None of this happens in a vacuum. Arborlake's HOA is $450–$460/month in 2025�
 
 **If you're selling:** the data says pricing discipline matters more now than it did in the slower 2023–2024 stretch. The fastest, highest sales in this dataset — several under 10 days on market in 2025 — went to units priced right and presented well from day one, not to units that started high and chased the market down.
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Arborlake Condo Worth?
 
-$755,750
-
-Median sale price, last 12 months
-
-$793
-
-Average price per sq ft, last 12 months
-
-3 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $755,750
+- **Average price per sq ft, last 12 months:** $793
+- **Closed in the last 12 months:** 3 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Arborlake sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Arborlake home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is Arborlake the Right Community for You?
 
@@ -337,8 +333,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Floor plans vary by building** — Some units have stairs. Confirm the floor level and elevator access.
 - **HOA covers the exterior, not the interior** — Kitchens, baths and flooring are the owner's job. Ask about a unit's updates.
 - **No private yard** — Outdoor space is a patio or balcony. Lake-facing units are the most sought after.
-
-*Good to Know*
 
 ## Arborlake Carmel Valley FAQs
 
@@ -374,20 +368,14 @@ Well-priced, updated listings typically go under contract within 2–3 weeks, re
 4. **Age of systems:** water heater, HVAC and plumbing updates. The buildings date to 1986–1989.
 5. **Carport and storage:** which space and storage unit convey, and how far they are from the door.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About Arborlake?
 
 Whether you're buying your first condo or selling in Arborlake, let's talk strategy. No pressure — just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

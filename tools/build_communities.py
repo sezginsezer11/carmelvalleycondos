@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build every community page from one shared template.
 
-    tools/community-template.html      the page design (shared by all communities)
+    tools/community-template.html      the page body (shared by all communities)
+    tools/build.py                     the shared shell (head, header, hero, contact, footer); run it to build the whole site
     tools/communities/<slug>.json      one data file per community
     -> /<path>/index.html               the generated page
 
@@ -27,6 +28,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, "tools")
 SITE = "https://www.carmelvalleycondos.com"
 PHOTO_LIB = os.path.expanduser("~/Desktop/allwebsites/photo-library")
+sys.path.insert(0, TOOLS)
+import build as shell  # noqa: E402  shared head, header, hero, contact section and footer
 
 FACT_ICONS = {
     "price": '<path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
@@ -82,8 +85,7 @@ def plain(s):
 def render_facts(c):
     out = []
     for f in c["facts"]:
-        icon = svg(FACT_ICONS.get(f["icon"], FACT_ICONS["price"]), ' viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"')
-        out.append(f'    <div class="fact">{icon}<div class="num">{f["value"]}</div><div class="lbl">{f["label"]}</div></div>')
+        out.append(f'      <div class="stat"><div class="v">{f["value"]}</div><div class="l">{f["label"]}</div></div>')
     return "\n".join(out)
 
 
@@ -112,16 +114,16 @@ def render_glance_cards(c):
 
 def render_glance_after(c):
     link = ' See the <a href="#analysis">full breakdown</a>.' if c.get("analysis") else ' See the <a href="#sold-data">price history</a>.'
-    return f'<p class="glance-lede" style="margin-top:14px;margin-bottom:0"><span id="g-ratio">{c["glance"]["ratio"]}</span>{link}</p>'
+    return f'<p class="glance-after"><span id="g-ratio">{c["glance"]["ratio"]}</span>{link}</p>'
 
 
 def render_life(c):
     L = c["life"]
     reasons = "\n".join(f'      <li><strong>{t}</strong> {d}</li>' for t, d in L["reasons"])
-    return f'''    <h2>Life at {c["name"]}</h2>
+    return f'''    <div class="sec-head"><div class="eyebrow">Life here</div><h2>Life at {c["name"]}</h2></div>
     <p class="lead">{L["lead"]}</p>
     <h3 class="life-sub">Why buyers choose {c["name"]}</h3>
-    <ul class="reasons">
+    <ul class="facts">
 {reasons}
     </ul>'''
 
@@ -140,10 +142,10 @@ def render_walk(c):
                     css="width:100%;height:100%;object-fit:cover")
         tiles.append(f'      <figure class="walk-tile">{img}<figcaption class="cap">{p["cap"]}</figcaption></figure>')
     return f'''<!-- ============ PHOTOS ============ -->
-<section class="walkthrough" id="photos">
+<section class="band walkthrough" id="photos">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Around the Community</div>
+      <div class="eyebrow">Around the community</div>
       <h2>A Look Around {c["name"]}</h2>
     </div>
     <div class="walk-grid">
@@ -185,7 +187,7 @@ def render_hoa(c):
       <div class="hoa-compare">
         <h3>{h.get("compare_h3", "How " + c["name"] + "'s HOA Compares")}</h3>
 {rows}
-        <p style="margin-top:20px;font-size:13.5px;color:#7a8389">{h["compare_note"]}</p>
+        <p class="note hoa-note">{h["compare_note"]}</p>
       </div>
     </div>'''
 
@@ -459,21 +461,22 @@ def render_seller(c, st):
     psf = money(st["t12_psf"]) if st and st["t12_psf"] else "&mdash;"
     cnt = (f'{len(st["t12"])} sale{"s" if len(st["t12"]) != 1 else ""}') if st and st["t12"] else "&mdash;"
     return f'''<!-- ============ SELLER: WHAT'S IT WORTH ============ -->
-<section class="seller" id="sell">
+<section class="band seller" id="sell">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Thinking of Selling?</div>
+      <div class="eyebrow">Thinking of selling?</div>
       <h2>{worth_heading(c)}</h2>
     </div>
-    <div class="seller-grid">
-      <div class="seller-tile"><div class="sv" id="sv-median">{med}</div><div class="sl">Median sale price, last 12 months</div></div>
-      <div class="seller-tile"><div class="sv" id="sv-psf">{psf}</div><div class="sl">Average price per sq ft, last 12 months</div></div>
-      <div class="seller-tile"><div class="sv" id="sv-count">{cnt}</div><div class="sl">Closed in the last 12 months</div></div>
+    <div class="stats three">
+      <div class="stat"><div class="v" id="sv-median">{med}</div><div class="l">Median sale price, last 12 months</div></div>
+      <div class="stat"><div class="v" id="sv-psf">{psf}</div><div class="l">Average price per sq ft, last 12 months</div></div>
+      <div class="stat"><div class="v" id="sv-count">{cnt}</div><div class="l">Closed in the last 12 months</div></div>
     </div>
-    <p class="seller-copy">{c.get("seller_copy") or f"Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every {n} sale and can tell you what yours would likely sell for today, with the comps to back it up."}</p>
-    <div class="seller-cta">
-      <a class="solid" href="/home-value/#valuation-form">Get my {n} home value</a>
-      <a class="line" href="tel:+18584366585">Call Sez &middot; (858) 436-6585</a>
+    <p class="lede">{c.get("seller_copy") or f"Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every {n} sale and can tell you what yours would likely sell for today, with the comps to back it up."}</p>
+    <div class="ctas">
+      <a class="btn" href="/home-value/#valuation-form">Get my {n} home value</a>
+      <a class="btn ghost" href="sms:+18584366585">Text Sez</a>
+      <a class="btn ghost" href="tel:+18584366585">Call (858) 436-6585</a>
     </div>
   </div>
 </section>'''
@@ -517,14 +520,24 @@ def build(slug):
     missing = set(re.findall(r"\{\{(\w+)\}\}", t)) - set(v)
     if missing:
         raise SystemExit(f"{slug}: template needs {sorted(missing)}")
-    if c["parent_url"] == "/":  # parent is the home page (the community directory): Home / Name
-        t = t.replace('    <a href="{{parent_url}}">{{parent_name}}</a>\n    <span class="sep">/</span>\n', "")
-    out = re.sub(r"\{\{(\w+)\}\}", lambda m: str(v[m.group(1)]), t)
-    dest = os.path.join(ROOT, c["path"].strip("/"), "index.html")
-    os.makedirs(os.path.dirname(dest), exist_ok=True)
-    with open(dest, "w", encoding="utf-8") as f:
-        f.write(out)
-    print(f"built {c['path']}")
+    filled = re.sub(r"\{\{(\w+)\}\}", lambda m: str(v[m.group(1)]), t)
+    body, tail = filled.split("<!--TAIL-->")
+    # shared shell from tools/build.py: head, header, photo hero, Sez contact section, footer
+    crumbs = [("/", "Home")] + ([] if c["parent_url"] == "/" else [(c["parent_url"], c["parent_name"])]) + [(None, c["name"])]
+    hp = c["hero"].get("photo")  # a photo-library key; Carmel Pointe has none in the library yet
+    if hp:
+        img = shell.lib_img(hp, c["hero"].get("photo_alt", c["hero"]["alt"]), eager=True)
+        og = shell.og_photo(hp)
+    else:
+        img = (f'<img src="{c["hero"]["img"]}" alt="{c["hero"]["alt"]}" width="1275" height="840" '
+               'sizes="100vw" fetchpriority="high" decoding="async">')
+        og = SITE + c["hero"]["img"]
+    hero = shell.hero(c["hero"]["h1"], crumbs, img=img, eyebrow=c["hero"]["eyebrow"], lead=c["hero"]["lead"],
+                      ctas=[("#listings", "See homes for sale"), ("sms:+18584366585", "Text Sez")])
+    out = shell.page(c["path"], c["seo"]["title"], v["seo_description"], hero_html=hero, body=body, og_image=og,
+                     contact_html=shell.contact(f"Thinking About {c['name']}?", c["contact_lead"], f"{c['name']} question"),
+                     extra_head=shell.RS_HEAD, tail=tail)
+    shell.write(c["path"], out)
 
 
 def main(argv):

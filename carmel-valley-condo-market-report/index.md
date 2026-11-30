@@ -4,23 +4,26 @@
 
 Source page: https://www.carmelvalleycondos.com/carmel-valley-condo-market-report/
 
+![Arborlake condos in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-22.jpg)
+
 *Carmel Valley · 92130*
 
 ## Condo & Townhome Market Report
 
-Median sale price, price per square foot, and days on market for Carmel Valley condos and townhomes — tracked year over year by local specialist Sez Sezer.
+Median sale price, price per square foot, and days on market for Carmel Valley condos and townhomes, tracked year over year.
 
-Updated November 2026 · Attached Homes · San Diego 92130
+Updated November 2026 · Attached homes · San Diego 92130
 
-*2026 Year to Date*
+*2026 year to date*
 
 ## Where Condo & Townhome Prices Stand
 
 Figures below cover closed condo and townhome sales in the 92130 zip code, reported in the MLS.
 
-- $995,000 · Median Sale Price · 98 sales · Jan 1 – Oct 22, 2026
-- $815 · Price / Sq Ft · Average, 2026 year to date
-- 32 days · Days on Market · Average, 2026 year to date
+- **Median sale price · 98 sales, Jan 1 – Oct 22, 2026:** $995,000
+- **Average price per sq ft, 2026 year to date:** $815
+- **Average days on market, 2026 year to date:** 32 days
+- **Sale price vs. original list, 2026 year to date:** 97.9%
 
 *2022 – 2026*
 
@@ -38,19 +41,12 @@ Closed condo and townhome sales in Carmel Valley San Diego 92130, by calendar ye
 
 Condos and townhomes are reported together as attached homes, since listing agents frequently enter a townhome as a condo — or the reverse — in the MLS. Source: closed sales reported in the MLS for zip code 92130, January 3, 2022 – October 22, 2026, compiled by Sez Sezer, Keller Williams Realty. 2026 is year to date.
 
-*What It Means*
+*What it means*
 
 ## Reading the Carmel Valley Condo Market
 
-### For Buyers
-
-The median condo and townhome price has climbed from $942,500 in 2022 to $995,000 year to date in 2026 — a gain of roughly 5.6% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
-
-### For Sellers
-
-Price per square foot has held in the high-$700s to low-$800s range every year since 2022, with 2026 pricing right in line with 2025. Units are still selling close to original list price — 97.9% to 100% most years — which means overpricing, not a soft market, is the main thing costing sellers time on market. A well-priced, well-presented condo in an established Carmel Valley community is still moving in roughly a month or less.
-
-*Good to Know*
+- **For Buyers**The median condo and townhome price has climbed from $942,500 in 2022 to $995,000 year to date in 2026 — a gain of roughly 5.6% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
+- **For Sellers**Price per square foot has held in the high-$700s to low-$800s range every year since 2022, with 2026 pricing right in line with 2025. Units are still selling close to original list price — 97.9% to 100% most years — which means overpricing, not a soft market, is the main thing costing sellers time on market. A well-priced, well-presented condo in an established Carmel Valley community is still moving in roughly a month or less.
 
 ## Market Report FAQ
 
@@ -70,24 +66,14 @@ Condos and townhomes averaged 32 days on market in 2026 year to date, up slightl
 
 Prices have risen steadily and days on market remain reasonable by historical standards, which tends to favor sellers who price accurately and buyers who are prepared to move quickly on well-presented units. The right strategy depends on your specific community and timeline — reach out for a tailored read on your situation.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Get a Community-Specific Breakdown
 
-Zip-wide averages only tell part of the story — HOA fees, price per square foot, and days on market all vary by community. Let's talk about what the data means for your specific building or neighborhood.
+Zip-wide averages only tell part of the story: HOA fees, price per square foot and days on market all vary by community. Text, call or email and I’ll send the numbers for your building or neighborhood.
 
-**Sez Sezer** · Keller Williams Realty
-
-DRE #01988197
-
-12750 High Bluff Drive, San Diego, CA 92130
-
-**Phone:** (858) 436-6585
-
-Sez Sezer
-
-Luxury Real Estate Advisor
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Browse Condos for Sale](https://www.carmelvalleycondos.com/carmel-valley-condos-for-sale/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

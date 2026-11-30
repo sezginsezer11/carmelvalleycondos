@@ -4,15 +4,15 @@
 
 Source page: https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/
 
-[Camino Villas Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
-![Camino Villas condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/camino-villas-condos-carmel-valley.webp)
+![Camino Villas entrance and condo buildings in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/camino-villas/camino-villas-carmel-valley-12.jpg)
 
 *Carmel Valley · 92130*
 
 ## Camino Villas Condos for Sale
 
 A 316-home condo community from the mid-1990s, with a pool, spa and tennis courts set in mature, resort-style landscaping — guided by an agent who has specialized in this community for more than 11 years.
+
+## Camino Villas Quick Facts
 
 - **Recent Sales:** $500K–$775K
 - **Monthly Dues:** $375–$450/mo
@@ -23,6 +23,14 @@ A 316-home condo community from the mid-1990s, with a pool, spa and tennis court
 - **Tax Rate:** ~1.1%
 - **Time to Sell:** ~2–3 weeks
 
+*Live MLS listings*
+
+## Homes for Sale Around Camino Villas
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[Camino Villas Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where Camino Villas Sits in Carmel Valley
@@ -31,9 +39,7 @@ Central Carmel Valley on Caminito El Rincon and Ruette Alliante, next to Arborla
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9447%2C-117.2368)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District · about 0.6 miles · confirm assignment with the district
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District · about 0.4 miles
@@ -42,9 +48,7 @@ Central Carmel Valley on Caminito El Rincon and Ruette Alliante, next to Arborla
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Carmel Valley Recreation Center — ~8 min walk
 - Carmel Valley Middle School — ~10 min walk
@@ -54,7 +58,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - Carmel Valley Library — ~16 min walk
 - Torrey Pines High School — ~1.1 miles
 
-*The First Question*
+*The first question*
 
 ## What a 1-Bed vs. a 2-Bed Actually Costs
 
@@ -80,6 +84,8 @@ Over the last 5 years, 41 of 47 sales were 2-bedrooms. A 1-bedroom comes up abou
 
 Closed MLS sales, last 5 years.
 
+*Life here*
+
 ## Life at Camino Villas
 
 Built in 1993–1997, Camino Villas is one of Carmel Valley's larger condo communities: 316 homes along two quiet loop streets, set among mature trees and lush common grounds. Nearly every home is a 2-bedroom, 2-bath condo of about 950 sq ft, which makes it one of the more affordable ways into a 92130 address. See the full [Camino Villas community profile](https://www.carmelvalley.com/condos-for-sale/camino-villas/).
@@ -90,7 +96,7 @@ Built in 1993–1997, Camino Villas is one of Carmel Valley's larger condo commu
 - **Walk to the center of Carmel Valley.** The recreation center is about 8 minutes on foot, and One Paseo, Piazza Carmel and Del Mar Highlands are all within about 15 minutes.
 - **Easy to compare.** With dozens of near-identical 2-bedroom sales, it's easy to see what a unit is worth and whether a list price is fair.
 
-*Around the Community*
+*Around the community*
 
 ## A Look Around Camino Villas
 
@@ -150,7 +156,7 @@ $375–$450/month
 
 Camino Villas' dues sit in the middle for nearby condos. Ranges are from 2025–2026 MLS listings.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Condo Communities
 
@@ -206,11 +212,11 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 [The Heights homes for sale →](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## Camino Villas Prices & Sales
 
-In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -252,27 +258,17 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 *Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/#sold-data*
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Camino Villas Condo Worth?
 
-$750,000
-
-Median sale price, last 12 months
-
-$799
-
-Average price per sq ft, last 12 months
-
-6 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $750,000
+- **Average price per sq ft, last 12 months:** $799
+- **Closed in the last 12 months:** 6 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Camino Villas sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Camino Villas home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is Camino Villas the Right Community for You?
 
@@ -290,8 +286,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Carport parking, not garages** — Listings show assigned carport spaces; there are no private garages.
 - **Few 1-bedrooms** — Only about one 1-bedroom sells a year, so options at the lowest price point are limited.
 - **1990s buildings** — Interiors range from original to fully updated, so compare finishes carefully.
-
-*Good to Know*
 
 ## Camino Villas Condo FAQs
 
@@ -327,20 +321,14 @@ Listings show Carmel Del Mar Elementary (Del Mar Union), Carmel Valley Middle Sc
 
 Arborlake is older (1986–1989), built around a lake, with higher dues ($450–$460) and no Mello-Roos. Camino Villas is newer and larger, with mostly 2-bedroom, 2-bath condos and lower dues, but a small Mello-Roos assessment.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About Camino Villas?
 
 Whether you're buying your first condo or selling at Camino Villas, let's talk strategy. No pressure — just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

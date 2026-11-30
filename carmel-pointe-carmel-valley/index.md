@@ -4,8 +4,6 @@
 
 Source page: https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/
 
-[Carmel Pointe Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
-
 ![Carmel Pointe condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/carmel-pointe-condos-carmel-valley.jpg)
 
 *Carmel Valley · 92130*
@@ -13,6 +11,8 @@ Source page: https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/
 ## Carmel Pointe Condos for Sale in Carmel Valley
 
 A 200-unit resort-style condo community with underground garage parking, a short walk from Del Mar Highlands — guided by an agent who has specialized in this community for more than 11 years.
+
+## Carmel Pointe Quick Facts
 
 - **Recent Sales:** $540K–$995K
 - **Monthly Dues:** $340–$433/mo
@@ -23,6 +23,14 @@ A 200-unit resort-style condo community with underground garage parking, a short
 - **Tax Rate:** ~1.1%
 - **Time to Sell:** ~5 weeks
 
+*Live MLS listings*
+
+## Homes for Sale Around Carmel Pointe
+
+Condos and townhomes for sale in Carmel Valley (92130), updated directly from the MLS. Tap to search full screen.
+
+[Carmel Pointe Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=TC&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
 *Location*
 
 ## Where Carmel Pointe Sits in Carmel Valley
@@ -31,9 +39,7 @@ Central Carmel Valley, off Elijah Court near Del Mar Heights Road and El Camino 
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9464961%2C-117.2332252)
 
-*Schools*
-
-## Assigned Schools
+### Assigned Schools
 
 - Elementary — Carmel Del Mar Elementary — Del Mar Union Elementary School District
 - Middle School — Carmel Valley Middle School — San Dieguito Union High School District
@@ -42,9 +48,7 @@ Central Carmel Valley, off Elijah Court near Del Mar Heights Road and El Camino 
 
 School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/about/boundary-maps) before relying on them for a purchase decision.
 
-*Getting Around*
-
-## What's Nearby
+### What's Nearby
 
 - Del Mar Highlands Town Center — ~5 min walk
 - One Paseo — ~8 min walk
@@ -54,7 +58,7 @@ School assignments can change. Verify current boundaries directly with [Del Mar 
 - Del Mar beaches — ~3 miles
 - UC San Diego — ~6 miles
 
-*The First Question*
+*The first question*
 
 ## What a 1-, 2- or 3-Bed Actually Costs
 
@@ -87,6 +91,8 @@ last 3 sales · since Nov 2023
 Over the last 5 years, two-bedrooms have sold about twice as often as one-bedrooms — a narrower buyer pool for the smaller units usually means more negotiating room if a 1-bed is what you’re after. See the [price history](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/#sold-data).
 
 Closed MLS sales, last 5 years.
+
+*Life here*
 
 ## Life at Carmel Pointe
 
@@ -130,7 +136,7 @@ $340–$433/month
 
 Ranges are from 2025–2026 MLS listings. Counting the utilities it covers, Carmel Pointe's real monthly cost is lower than the fee alone suggests.
 
-*Explore More*
+*Explore more*
 
 ## Other Carmel Valley Condo Communities
 
@@ -184,11 +190,11 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 [Elysian townhomes in Carmel Valley →](https://www.carmelvalley.com/townhomes-for-sale/elysian/)
 
-*Sold Data · Last 5 Years*
+*Sold data · last 5 years*
 
 ## Carmel Pointe Prices & Sales
 
-In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Nov 27, 2026.
+In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Nov 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -253,27 +259,17 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 *Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/#sold-data*
 
-*Thinking of Selling?*
+*Thinking of selling?*
 
 ## What's Your Carmel Pointe Condo Worth?
 
-$575,000
-
-Median sale price, last 12 months
-
-$753
-
-Average price per sq ft, last 12 months
-
-5 sales
-
-Closed in the last 12 months
+- **Median sale price, last 12 months:** $575,000
+- **Average price per sq ft, last 12 months:** $753
+- **Closed in the last 12 months:** 5 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Carmel Pointe sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Carmel Pointe home value](https://www.carmelvalleycondos.com/home-value/#valuation-form) [Call Sez · (858) 436-6585](tel:+18584366585)
-
-*Find Your Fit*
+*Find your fit*
 
 ## Is Carmel Pointe the Right Community for You?
 
@@ -291,8 +287,6 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 - **Compact floor plans** — Most homes are 1- and 2-bedrooms under 1,200 sq ft. 3-bedrooms are rare.
 - **Few sales to compare** — Only about 5 homes a year sell here, so good units go fast and recent comps are thin.
 - **Interiors vary** — Some units still have their original 2002 finishes. Ask what's been updated.
-
-*Good to Know*
 
 ## Carmel Pointe Carmel Valley FAQs
 
@@ -324,20 +318,14 @@ About 5 homes sell here a year. Over the last 5 years the median time on market 
 
 Carmel Pointe (2001–2002) is newer than neighboring Arborlake (1986–1989) and The Lakes, has garage parking instead of carports, and its HOA ($340–$433/mo) is lower while also covering utilities.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About Carmel Pointe?
 
 Whether you're buying your first condo or selling at Carmel Pointe, let's talk strategy. No pressure — just straight answers from someone who knows this community.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

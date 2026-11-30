@@ -4,19 +4,21 @@
 
 Source page: https://www.carmelvalleycondos.com/
 
+![Arborlake condos around the lake in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-32.jpg)
+
 *Carmel Valley · San Diego 92130*
 
 ## Every Condo and Townhome Community in Carmel Valley
-
-Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more than 5,700 homes between them, spread across 5 areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.
-
-For everything currently on the market, browse [Carmel Valley condos for sale](https://www.carmelvalley.com/condos-for-sale/) or [Carmel Valley townhomes for sale](https://www.carmelvalley.com/townhomes-for-sale/).
 
 **41**communities
 
 **5,700+**homes
 
 **5**areas
+
+Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more than 5,700 homes between them, spread across 5 areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.
+
+For everything currently on the market, browse [Carmel Valley condos for sale](https://www.carmelvalley.com/condos-for-sale/) or [Carmel Valley townhomes for sale](https://www.carmelvalley.com/townhomes-for-sale/).
 
 ## Communities by Area
 
@@ -40,6 +42,8 @@ Every condo and townhome community in Carmel Valley, grouped by area. Open an ar
 ### Torrey Hills2
 
 Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.
+
+*By area*
 
 ## Carmel Valley Condo and Townhome Complexes by Area
 
@@ -121,33 +125,20 @@ South of SR-56, Torrey Hills is close to Sorrento Valley and the I-5/I-805 merge
 - **San Raphael** — 125 homes · Detached condos
 - **Sausalito** — 100 homes · Detached condos
 
+*How to choose*
+
 ## How to Choose a Carmel Valley Condo Community
 
 Start with location, then compare what you pay each month and what you get for it. Two homes at the same price can cost very different amounts to own once monthly dues and Mello-Roos are added, and a community’s age, size and layout shape day-to-day life more than its name does.
 
-### Area and commute
+- **Area and commute**Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.
+- **Condo or townhome**Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.
+- **Full monthly cost**Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.
+- **Schools**Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.
+- **Size and turnover**Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.
+- **Rules and amenities**Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.
 
-Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.
-
-### Condo or townhome
-
-Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.
-
-### Full monthly cost
-
-Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.
-
-### Schools
-
-Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.
-
-### Size and turnover
-
-Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.
-
-### Rules and amenities
-
-Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.
+*Live MLS listings*
 
 ## Condos and Townhomes on the Market Now
 
@@ -181,20 +172,14 @@ Yes. The list beside the map on this page has all 41 condo and townhome communit
 
 Tap the community on the map, then See homes. Where we have a community guide, it shows live listings, recent sales, monthly dues and schools. For any other community, call or email Sez Sezer for current listings and recent sales.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Thinking About a Carmel Valley Condo or Townhome?
 
 Tell me what matters to you (size, budget, schools, commute) and I’ll point you to the communities that fit, with current listings and recent sales for each.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
-
-Sez Sezer
-
-Keller Williams Realty · DRE #01988197
-
-[(858) 436-6585](tel:+18584366585)
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://www.carmelvalley.com/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)

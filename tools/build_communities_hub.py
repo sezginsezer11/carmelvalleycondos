@@ -12,7 +12,7 @@ Inputs
 - tools/hub_communities.json   which communities appear (condos & townhomes), area text, links, photos
 - tools/atlas_home_types.json  condo / townhome type per community
 - tools/communities/*.json     verified year built, for communities with a guide
-- tools/community-template.html  site CSS, masthead, contact block and footer (so the look stays in sync)
+- tools/build.py                 the shared shell (head, header, hero, Sez contact section, footer)
 Run tools/build_atlas.py first when the map changes, and tools/build_llm_files.py after. Stdlib only.
 """
 import glob
@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from explorer import explorer  # noqa: E402  (shared with carmelvalleyhomesforsale.com)
+import build as shell  # noqa: E402  shared head, header, hero, contact section and footer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = "/"
@@ -45,8 +46,7 @@ def load():
     atlas = open(os.path.join(ROOT, "community-atlas", "index.html"), encoding="utf-8").read()
     data = json.loads(re.search(r"var DATA=(\{.*?\});\n", atlas, re.S).group(1))
     hub = json.load(open(os.path.join(ROOT, "tools", "hub_communities.json"), encoding="utf-8"))
-    tpl = open(os.path.join(ROOT, "tools", "community-template.html"), encoding="utf-8").read()
-    return data, hub, tpl
+    return data, hub
 
 
 def verified_facts():
@@ -61,7 +61,7 @@ def verified_facts():
 
 
 def main():
-    data, hub, tpl = load()
+    data, hub = load()
     types = json.load(open(os.path.join(ROOT, "tools", "atlas_home_types.json"), encoding="utf-8"))
     built = verified_facts()
     by_name = {c["n"]: c for c in data["c"]}
@@ -102,18 +102,16 @@ def main():
                 cards.append(f'<li class="cc"><a class="cc-link" href="{u}"><span class="sr">{e(c["n"])}</span></a>{inner}</li>')
             else:
                 cards.append(f'<li class="cc">{inner}</li>')
-        sec.append(f'''<section class="area" id="cards-{slug(label)}" style="--ac:{COLORS.get(k, "#64748b")}">
-  <div class="wrap">
+        sec.append(f'''<div class="area" id="cards-{slug(label)}" style="--ac:{COLORS.get(k, "#64748b")}">
     <div class="area-head">
-      <h3><span class="dot"></span>{e(label)}</h3>
+      <h3><span class="dot" aria-hidden="true"></span>{e(label)}</h3>
       <div class="area-stats">{len(cs)} communit{"y" if len(cs) == 1 else "ies"}{f" &middot; {homes:,} homes" if homes else ""}</div>
     </div>
     <p class="area-text">{e(atext.get(k, ""))}</p>
     <ul class="cc-grid">
       {"".join(cards)}
     </ul>
-  </div>
-</section>''')
+</div>''')
 
     # ---------- map explorer (same as carmelvalleyhomesforsale.com): area list beside the map ----------
     # Map card buttons: "See homes" and "Community guide".
@@ -194,184 +192,61 @@ def main():
     ]
     jsonld = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
 
-    # ---------- shell from the community template ----------
-    css = re.search(r"<style>(.*?)</style>", tpl, re.S).group(1)
-    masthead = tpl[tpl.index("<!-- ============ PRIMARY NAVIGATION"):tpl.index("</header>") + len("</header>")]
-    contact_footer = tpl[tpl.index("<!-- ============ CONTACT BLOCK"):tpl.index("</footer>") + len("</footer>")]
-    contact_footer = contact_footer.replace("{{name}}", "a Carmel Valley Condo or Townhome").replace(
-        "{{contact_lead}}", "Tell me what matters to you (size, budget, schools, commute) and I&rsquo;ll point you to the communities that fit, with current listings and recent sales for each.")
-    hide_js = tpl[tpl.rindex("<script>"):tpl.rindex("</script>") + len("</script>")]
-
+    # ---------- page: shared shell from tools/build.py ----------
     title = "Carmel Valley Condo & Townhome Communities (Directory)"
     desc = "A directory of every condo and townhome community in Carmel Valley, San Diego, with home counts and links to each community guide."
     assert len(title) <= 60 and len(desc) <= 155, (len(title), len(desc))
-    listings = tpl[tpl.index('<section class="listings" id="listings"'):]
-    listings = listings[:listings.index("</section>") + len("</section>")]
-    listings = listings.replace('style="padding-top:12px;padding-bottom:16px"', 'style="padding:8px 0 24px"').replace(
-        "{{name}} Homes for Sale Listings", "Carmel Valley Condo and Townhome Listings")
-
-    page = f'''<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title>
-<meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{SITE}{PATH}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Carmel Valley Condos">
-<meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{SITE}{PATH}">
-<meta property="og:image" content="{SITE}{HERO}">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" type="text/markdown" href="{SITE}{PATH}index.md">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="/assets/rs-embed.css?v=3">
-<script src="/assets/rs-embed.js?v=3" defer></script>
-<style>{css}
-  /* ============ HOME: DIRECTORY ============ */
-  .hub-intro .lead-links{{max-width:680px;margin:10px auto 0;font-size:15px;color:var(--label)}}
-  .hub-intro .lead-links a{{font-weight:600}}
-  .choose{{padding:36px 0 8px}}
-  .choose-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:1100px;margin:0 auto}}
-  .choose-grid div{{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 18px}}
-  .choose-grid h3{{font-size:16.5px;font-weight:800;margin-bottom:6px}}
-  .choose-grid p{{font-size:15px;color:#333a42}}
-  .choose .answer{{max-width:820px;margin:0 auto 18px;font-size:16px;color:#333a42}}
-  /* ============ COMMUNITIES HUB ============ */
-  .hub-intro{{padding:40px 0 8px;text-align:center}}
-  .hub-intro .eyebrow{{display:inline-block;font-size:12.5px;color:var(--lake);background:#eaf0fe;padding:5px 14px;border-radius:100px;font-weight:700;margin-bottom:14px}}
-  .hub-intro h1{{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.12;letter-spacing:-.02em;max-width:820px;margin:0 auto}}
-  .hub-intro p{{max-width:680px;margin:14px auto 0;color:var(--label);font-size:16px}}
-  .hub-stats{{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}}
-  .hub-stats div{{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px;color:var(--label)}}
-  .hub-stats b{{color:var(--ink);font-size:16px;margin-right:4px}}
-{xp["css"]}
-  .areas-wrap{{padding:32px 0 8px}}
-  .area{{padding:28px 0}}
-  .area + .area{{border-top:1px solid var(--line)}}
-  .area-head{{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}}
-  .area-head h3{{display:flex;align-items:center;gap:10px;font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.01em}}
-  .area-head .dot{{width:14px;height:14px}}
-  .area-stats{{font-size:14px;color:var(--label);font-weight:600}}
-  .area-text{{margin:8px 0 18px;color:#333a42;font-size:15.5px;max-width:820px}}
-  .cc-grid{{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}}
-  .cc{{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white);display:flex;flex-direction:column}}
-  .cc img,.cc-ph{{width:100%;aspect-ratio:16/10;object-fit:cover}}
-  .cc-ph{{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--paper),var(--mist));color:var(--ac);font:700 34px var(--serif);border-bottom:3px solid var(--ac)}}
-  .cc-body{{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}}
-  .cc h4{{font-size:16px;font-weight:800}}
-  .cc-meta{{font-size:13.5px;color:var(--label)}}
-  .cc-cta{{font-size:13.5px;font-weight:700;color:var(--lake);margin-top:auto;padding-top:4px}}
-  .cc-link{{position:absolute;inset:0;z-index:1}}
-  .cc:has(.cc-link):hover{{border-color:var(--lake);box-shadow:0 4px 14px rgba(20,86,232,.12)}}
-  .cc-map{{position:relative;z-index:2;align-self:flex-start;border:0;background:none;padding:0;font:600 12.5px var(--sans);color:var(--label);text-decoration:underline;cursor:pointer}}
-  .cc-map:hover{{color:var(--lake)}}
-  @media(max-width:760px){{
-    .hub-intro{{padding:26px 0 0}}
-    .hub-intro p{{font-size:15px}}
-    .hub-stats{{gap:6px;flex-wrap:nowrap}}
-    .hub-stats div{{padding:6px 9px;font-size:12.5px}}
-    .hub-stats b{{font-size:14px;margin-right:3px}}
-    .cc-grid{{grid-template-columns:1fr 1fr;gap:10px}}
-    .cc h4{{font-size:14.5px}}
-    .cc-body{{padding:10px 10px 12px}}
-    .area{{padding:22px 0}}
-  }}
-</style>
-{xp["head_js"]}
-</head>
-<body>
-
-{masthead}
-
-<section class="hub-intro">
-  <div class="wrap">
-    <span class="eyebrow">Carmel Valley &middot; San Diego 92130</span>
-    <h1>Every Condo and Townhome Community in Carmel Valley</h1>
-    <p data-speakable>Carmel Valley (San Diego, 92130) has {len(comms)} condo and townhome communities with more than {homes_floor} homes between them, spread across {len(groups)} areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.</p>
-    <p class="lead-links">For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
-    <div class="hub-stats"><div><b>{len(comms)}</b>communities</div><div><b>{homes_floor}+</b>homes</div><div><b>{len(groups)}</b>areas</div></div>
-  </div>
-</section>
-
+    hero_key = "carmel-valley/arborlake/arborlake-carmel-valley-32.jpg"
+    hero = shell.hero("Every Condo and Townhome Community in Carmel Valley", [(None, "Home")],
+                      img=shell.lib_img(hero_key, "Arborlake condos around the lake in Carmel Valley", eager=True),
+                      eyebrow="Carmel Valley &middot; San Diego 92130",
+                      ctas=[("#map-section", "Explore the map"), ("#communities", "Browse by area")],
+                      extra=f'<div class="dir-stats"><div><b>{len(comms)}</b>communities</div><div><b>{homes_floor}+</b>homes</div><div><b>{len(groups)}</b>areas</div></div>')
+    body = f'''<section class="band intro-band"><div class="wrap narrow prose">
+<p class="lead" data-speakable>Carmel Valley (San Diego, 92130) has {len(comms)} condo and townhome communities with more than {homes_floor} homes between them, spread across {len(groups)} areas. This directory shows each one on a map and in a list by area, with its type and number of homes, and links to a full guide where one exists.</p>
+<p>For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
+</div></section>
+<section class="band map-band">
 {xp["html"]}
-
-<div class="areas-wrap" id="communities">
-<div class="wrap"><div class="sec-head" style="margin-bottom:8px"><h2>Carmel Valley Condo and Townhome Complexes by Area</h2><p>Each area has its own feel, prices and mix of homes. Start with the area, then compare the communities in it.</p></div></div>
+</section>
+<section class="band" id="communities"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">By area</div><h2>Carmel Valley Condo and Townhome Complexes by Area</h2><p>Each area has its own feel, prices and mix of homes. Start with the area, then compare the communities in it.</p></div>
 {chr(10).join(sec)}
-</div>
-
-<section class="choose" id="choose">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:14px"><h2>How to Choose a Carmel Valley Condo Community</h2></div>
-    <p class="answer">Start with location, then compare what you pay each month and what you get for it. Two homes at the same price can cost very different amounts to own once monthly dues and Mello-Roos are added, and a community&rsquo;s age, size and layout shape day-to-day life more than its name does.</p>
-    <div class="choose-grid">
-      <div><h3>Area and commute</h3><p>Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.</p></div>
-      <div><h3>Condo or townhome</h3><p>Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.</p></div>
-      <div><h3>Full monthly cost</h3><p>Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.</p></div>
-      <div><h3>Schools</h3><p>Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.</p></div>
-      <div><h3>Size and turnover</h3><p>Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.</p></div>
-      <div><h3>Rules and amenities</h3><p>Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="listings-head" style="padding:36px 0 0">
-  <div class="wrap"><div class="sec-head" style="margin-bottom:12px"><h2>Condos and Townhomes on the Market Now</h2><p>Live MLS listings across Carmel Valley (92130). Tap to search full screen.</p></div></div>
-</section>
-{listings}
-
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div class="sec-head"><h2>Carmel Valley Communities: Common Questions</h2></div>
-    <div class="faq-list">
+</div></section>
+<section class="band" id="choose"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">How to choose</div><h2>How to Choose a Carmel Valley Condo Community</h2></div>
+<p class="lede">Start with location, then compare what you pay each month and what you get for it. Two homes at the same price can cost very different amounts to own once monthly dues and Mello-Roos are added, and a community&rsquo;s age, size and layout shape day-to-day life more than its name does.</p>
+<ul class="facts">
+<li><strong>Area and commute</strong>Communities south of Del Mar Heights Road are closest to the shops, offices and I-5/SR-56. Pacific Highlands Ranch is newer and further east; Torrey Hills sits near Sorrento Valley.</li>
+<li><strong>Condo or townhome</strong>Condos are often single-level with shared walls above or below. Townhomes usually have two or more levels, an attached garage and no one overhead.</li>
+<li><strong>Full monthly cost</strong>Add the monthly dues, any Mello-Roos tax and property tax to the mortgage. Newer communities often carry Mello-Roos; older ones may have lower dues but older systems.</li>
+<li><strong>Schools</strong>Most of Carmel Valley is in the Del Mar Union and San Dieguito Union districts, but school assignment depends on the address. Each community guide lists its schools.</li>
+<li><strong>Size and turnover</strong>Larger communities have more sales each year, so prices are easier to compare and there is more to choose from. Smaller ones come up less often.</li>
+<li><strong>Rules and amenities</strong>Pools, gyms, pet rules and rental limits differ by community. Ask for the HOA documents before you commit, and check the reserves.</li>
+</ul></div></section>
+<section class="band listings" id="listings"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Live MLS listings</div><h2>Condos and Townhomes on the Market Now</h2><p>Live MLS listings across Carmel Valley (92130). Tap to search full screen.</p></div>
+<div class="rs-embed"><iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=TC&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Carmel Valley Condo and Townhome Listings"></iframe></div>
+</div></section>
+<section class="band" id="faq"><div class="wrap narrow faq">
+<h2>Carmel Valley Communities: Common Questions</h2>
 {faq_html}
-    </div>
-  </div>
-</section>
-
-{contact_footer}
-
-{jsonld}
-
-<nav class="bottom-nav" aria-label="Jump to section">
-  <a href="#expand-map"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Find Homes</a>
-  <a href="#map-section"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Map</a>
-  <a href="#communities"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Communities</a>
-  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Contact</a>
-  <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
-</nav>
-
-{xp["js"]}
+</div></section>'''
+    extra_head = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">\n'
+                  + shell.RS_HEAD + xp["head_js"] + "\n")
+    tail = jsonld + "\n" + xp["js"] + '''
 <script>
 // area cards: "Show on map" picks the community in the list beside the map
-document.querySelectorAll('.cc-map').forEach(function(b){{b.addEventListener('click',function(){{
+document.querySelectorAll('.cc-map').forEach(function(b){b.addEventListener('click',function(){
   var r=document.querySelector('.nr-pick[data-n="'+b.dataset.n.replace(/"/g,'\\"')+'"]');if(!r)return;
-  document.getElementById('map-section').scrollIntoView({{behavior:'smooth',block:'start'}});setTimeout(function(){{r.click();}},350);}});}});
-</script>
-<script>
-(function(){{
-  var links=Array.prototype.slice.call(document.querySelectorAll('.bottom-nav a[href^="#"]')).filter(function(a){{return a.getAttribute('href').length>1&&document.getElementById(a.getAttribute('href').slice(1));}});
-  if(!links.length||!('IntersectionObserver' in window))return;
-  var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(!e.isIntersecting)return;
-    links.forEach(function(a){{a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);}});}});}},{{rootMargin:'-45% 0px -50% 0px'}});
-  links.forEach(function(a){{io.observe(document.getElementById(a.getAttribute('href').slice(1)));}});
-}})();
-</script>
-{hide_js}
-</body>
-</html>
-'''
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    open(OUT, "w", encoding="utf-8").write(page)
+  document.getElementById('map-section').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){r.click();},350);});});
+</script>'''
+    page = shell.page(PATH, e(title), e(desc), hero_html=hero, body=body, og_image=shell.og_photo(hero_key),
+                      contact_html=shell.contact("Thinking About a Carmel Valley Condo or Townhome?",
+                                                 "Tell me what matters to you (size, budget, schools, commute) and I&rsquo;ll point you to the communities that fit, with current listings and recent sales for each.",
+                                                 "Carmel Valley condo and townhome question"),
+                      extra_head=extra_head, tail=tail)
+    shell.write(PATH, page)
     print(f"wrote {os.path.relpath(OUT, ROOT)}: {len(comms)} communities, {total_homes:,} homes, {len(groups)} areas, {len(page)//1024} KB")
 
 

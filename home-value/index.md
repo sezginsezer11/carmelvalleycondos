@@ -4,41 +4,31 @@
 
 Source page: https://www.carmelvalleycondos.com/home-value/
 
-*Free & Instant*
+![Del Mar Villas condo homes in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/del-mar-villas/del-mar-villas-carmel-valley-11.jpg)
+
+*Free & instant*
 
 ## What's Your Carmel Valley Condo Worth?
 
-Get an instant estimate below, then a complimentary, hands-on market analysis from a specialist who actually tracks these communities — not just an algorithm.
+Get an instant estimate below, then a complimentary, hands-on market analysis from an agent who tracks these communities.
+
+*Instant estimate*
+
+## Enter Your Address
 
 *An instant home value estimate tool (RealScout) is available on the web page: https://www.carmelvalleycondos.com/home-value/#valuation-form*
 
 Automated estimates are a starting point, not a substitute for a local market read — HOA fees, floor plan, and recent comparable sales all move the number. Want the real figure? See below.
 
-*Beyond the Estimate*
+*Beyond the estimate*
 
 ## Want a More Accurate Number?
 
 Automated estimates miss what actually moves condo and townhome prices in Carmel Valley. A quick call gets you the real picture.
 
-01
-
-### Community-Level Data
-
-HOA dues, building age, and recent closings vary widely between communities like Arborlake, The Lakes, and Palmilla — an estimate tool can't see that detail. I can.
-
-02
-
-### Real Comparable Sales
-
-I pull the actual closed comps for your floor plan and building, not just a zip-code average, so the number reflects what buyers are really paying right now.
-
-03
-
-### 11+ Years Local
-
-Eleven-plus years specializing in Carmel Valley condos and townhomes means I know which upgrades and unit locations actually add value — and which don't.
-
-*Good to Know*
+1. **Community-Level Data**HOA dues, building age, and recent closings vary widely between communities like Arborlake, The Lakes, and Palmilla — an estimate tool can't see that detail. I can.
+2. **Real Comparable Sales**I pull the actual closed comps for your floor plan and building, not just a zip-code average, so the number reflects what buyers are really paying right now.
+3. **11+ Years Local**Eleven-plus years specializing in Carmel Valley condos and townhomes means I know which upgrades and unit locations actually add value — and which don't.
 
 ## Home Value FAQ
 
@@ -58,24 +48,14 @@ That's fine — most people who use this tool aren't ready to list yet. It's jus
 
 No — I work across all Carmel Valley condo and townhome communities in 92130, including Arborlake, The Lakes, Palmilla, Andalucia, and more.
 
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+
 ## Get Your Real Market Value
 
-Skip the guesswork. Reach out for a tailored, no-obligation market analysis specific to your community, building, and floor plan.
+Skip the guesswork. Text, call or email for a tailored, no-obligation market analysis specific to your community, building and floor plan.
 
-**Sez Sezer** · Keller Williams Realty
-
-DRE #01988197
-
-12750 High Bluff Drive, San Diego, CA 92130
-
-**Phone:** (858) 436-6585
-
-Sez Sezer
-
-Luxury Real Estate Advisor
-
-[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [See the Market Report](https://www.carmelvalleycondos.com/carmel-valley-condo-market-report/)
+Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@carmelvalley.com · 12750 High Bluff Drive, San Diego, CA 92130
 
 ---
 
-Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity.
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)
