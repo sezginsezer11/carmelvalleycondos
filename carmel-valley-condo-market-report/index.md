@@ -20,10 +20,10 @@ Updated November 2026 · Attached homes · San Diego 92130
 
 Figures below cover closed condo and townhome sales in the 92130 zip code, reported in the MLS.
 
-- **Median sale price · 98 sales, Jan 1 – Oct 22, 2026:** $995,000
-- **Average price per sq ft, 2026 year to date:** $815
+- **Median sale price · 105 sales, Jan 1 – Dec 1, 2026:** $965,000
+- **Average price per sq ft, 2026 year to date:** $813
 - **Average days on market, 2026 year to date:** 32 days
-- **Sale price vs. original list, 2026 year to date:** 97.9%
+- **Sale price vs. original list, 2026 year to date:** 97.8%
 
 *2022 – 2026*
 
@@ -33,26 +33,26 @@ Closed condo and townhome sales in Carmel Valley San Diego 92130, by calendar ye
 
 | Year | Homes Sold | Median Sale Price | Avg. Price / Sq Ft | Avg. Days on Market | Sale vs. Original List |
 |---|---|---|---|---|---|
-| 2026 (Jan 1 – Oct 22) | 98 | $995,000 | $815 | 32 | 97.9% |
+| 2026 (Jan 1 – Dec 1) | 105 | $965,000 | $813 | 32 | 97.8% |
 | 2025 | 151 | $970,000 | $815 | 30 | 98.4% |
 | 2024 | 143 | $970,000 | $838 | 19 | 100.0% |
 | 2023 | 139 | $969,000 | $790 | 28 | 100.0% |
 | 2022 | 180 | $942,500 | $799 | 16 | 102.2% |
 
-Condos and townhomes are reported together as attached homes, since listing agents frequently enter a townhome as a condo — or the reverse — in the MLS. Source: closed sales reported in the MLS for zip code 92130, January 3, 2022 – October 22, 2026, compiled by Sez Sezer, Keller Williams Realty. 2026 is year to date.
+Condos and townhomes are reported together as attached homes, since listing agents frequently enter a townhome as a condo — or the reverse — in the MLS. Source: closed sales reported in the MLS for zip code 92130, January 3, 2022 – December 1, 2026, compiled by Sez Sezer, Keller Williams Realty. 2026 is year to date.
 
 *What it means*
 
 ## Reading the Carmel Valley Condo Market
 
-- **For Buyers**The median condo and townhome price has climbed from $942,500 in 2022 to $995,000 year to date in 2026 — a gain of roughly 5.6% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
-- **For Sellers**Price per square foot has held in the high-$700s to low-$800s range every year since 2022, with 2026 pricing right in line with 2025. Units are still selling close to original list price — 97.9% to 100% most years — which means overpricing, not a soft market, is the main thing costing sellers time on market. A well-priced, well-presented condo in an established Carmel Valley community is still moving in roughly a month or less.
+- **For Buyers**The median condo and townhome price has moved from $942,500 in 2022 to $965,000 year to date in 2026 — a gain of roughly 2.4% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
+- **For Sellers**Price per square foot has held in the high-$700s to low-$800s range every year since 2022, with 2026 pricing right in line with 2025. Units are still selling close to original list price — 97.8% to 100% most years — which means overpricing, not a soft market, is the main thing costing sellers time on market. A well-priced, well-presented condo in an established Carmel Valley community is still moving in roughly a month or less.
 
 ## Market Report FAQ
 
 ### What is the median price for a condo or townhome in Carmel Valley?
 
-The median sale price for Carmel Valley condos and townhomes in 92130 is $995,000 year to date in 2026, based on 98 closed sales, up from a median of $970,000 in 2025.
+The median sale price for Carmel Valley condos and townhomes in 92130 is $965,000 year to date in 2026, based on 105 closed sales, just under the $970,000 median for 2025.
 
 ### Why are condos and townhomes reported together?
 
@@ -60,7 +60,7 @@ Listing agents frequently enter a townhome as a condo in the MLS, or the reverse
 
 ### How fast are Carmel Valley condos selling right now?
 
-Condos and townhomes averaged 32 days on market in 2026 year to date, up slightly from 2024's 19-day average, but still selling at 97.9% of original list price — a sign that well-priced units continue to move efficiently.
+Condos and townhomes averaged 32 days on market in 2026 year to date, up slightly from 2024's 19-day average, but still selling at 97.8% of original list price — a sign that well-priced units continue to move efficiently.
 
 ### Is now a good time to buy or sell a Carmel Valley condo?
 
