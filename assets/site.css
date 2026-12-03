@@ -784,3 +784,4 @@ section.alt .pm-item:hover,section.alt .pm-item.hl{background:var(--paper)}
 .map-band .phr-map{margin-top:28px}
 .pm-controls button[aria-pressed="true"],section.alt .pm-controls button[aria-pressed="true"]{background:var(--ink);color:#fff}
 @media(max-width:760px){.pm-school-label{width:100%}.pm-school-sel{flex:1;min-width:0;max-width:100%}}
+#floor-plans table{min-width:0}

@@ -482,6 +482,43 @@ def render_seller(c, st):
 </section>'''
 
 
+def render_floor_plans(c):
+    """Builder floor plans from content-brain (Cal Title plan library sheets). Shown only where the record has
+    named builder plans; flagged approximate, since they were read by OCR and built homes can measure differently."""
+    path = os.path.expanduser(f"~/content-brain/communities/{c['slug']}.json")
+    if not os.path.exists(path):
+        return ""
+    plans = [p for p in json.load(open(path, encoding="utf-8")).get("floor_plans") or [] if p.get("plan")]
+    if not plans:
+        return ""
+    def sq(p):
+        a, b = p["sqft_min"], p["sqft_max"]
+        return f"{a:,}" if a == b else f"{a:,}&ndash;{b:,}"
+    def beds(p):
+        if not p.get("beds"):
+            return "&ndash;"
+        return str(p["beds"]) + (f" (up to {p['beds_max']})" if p.get("beds_max") else "")
+    rows = "".join(f'<tr><td>{html.escape(p["plan"])}</td><td>{beds(p)}</td><td>{p["baths"] if p.get("baths") else "&ndash;"}</td>'
+                   f'<td class="num">{sq(p)}</td></tr>' for p in sorted(plans, key=lambda p: (p["sqft_min"], p["plan"])))
+    lo, hi = min(p["sqft_min"] for p in plans), max(p["sqft_max"] for p in plans)
+    return f'''<!-- ============ FLOOR PLANS (content-brain, builder sheets) ============ -->
+<section class="band" id="floor-plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Floor plans</div>
+      <h2>{html.escape(c["name"])} Floor Plans</h2>
+      <p>The builder offered {len(plans)} floor plans at {html.escape(c["name"])}, from about {lo:,} to {hi:,} square feet, according to the original plan sheets.</p>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Plan</th><th>Beds</th><th>Baths</th><th>Sq ft</th></tr></thead>
+      <tbody>{rows}</tbody>
+    </table></div>
+    <p class="note">Approximate. These figures come from the builder&rsquo;s original plan sheets in the California Title Company floor-plan library and are the builder&rsquo;s estimates. Homes as built, and as measured for MLS listings, often come out larger or smaller, so the sold sizes elsewhere on this page don&rsquo;t line up exactly with these plans. A dash means the sheet doesn&rsquo;t give that figure. Ask Sez for the plan of a specific home.</p>
+  </div>
+</section>
+'''
+
+
 def build(slug):
     with open(os.path.join(TOOLS, "communities", slug + ".json"), encoding="utf-8") as f:
         c = json.load(f)
@@ -504,6 +541,7 @@ def build(slug):
         "schools_html": render_schools(c), "nearby_html": render_nearby(c),
         "glance_h2": c["glance"]["h2"], "glance_lede": c["glance"]["lede"],
         "glance_cards_html": render_glance_cards(c), "glance_n": len(c["glance"]["cards"]), "glance_after_html": render_glance_after(c),
+        "floor_plans_html": render_floor_plans(c),
         "life_html": render_life(c), "walk_html": render_walk(c), "hoa_html": render_hoa(c),
         "similar_h2": c["similar"]["h2"], "similar_intro": c["similar"]["intro"], "similar_aria": c["similar"]["h2"],
         "similar_cards_html": render_similar(c),

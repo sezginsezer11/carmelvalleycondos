@@ -84,6 +84,21 @@ Over the last 5 years, 41 of 47 sales were 2-bedrooms. A 1-bedroom comes up abou
 
 Closed MLS sales, last 5 years.
 
+*Floor plans*
+
+## Camino Villas Floor Plans
+
+The builder offered 4 floor plans at Camino Villas, from about 586 to 933 square feet, according to the original plan sheets.
+
+| Plan | Beds | Baths | Sq ft |
+|---|---|---|---|
+| Plan 1 | 1 | 1 | 586 |
+| Plan 2 | 2 | 2 | 894 |
+| Plan 3 | – | – | 894 |
+| Plan 4 | – | – | 933 |
+
+Approximate. These figures come from the builder’s original plan sheets in the California Title Company floor-plan library and are the builder’s estimates. Homes as built, and as measured for MLS listings, often come out larger or smaller, so the sold sizes elsewhere on this page don’t line up exactly with these plans. A dash means the sheet doesn’t give that figure. Ask Sez for the plan of a specific home.
+
 *Life here*
 
 ## Life at Camino Villas
