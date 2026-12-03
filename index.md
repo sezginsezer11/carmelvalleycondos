@@ -14,7 +14,7 @@ Source page: https://www.carmelvalleycondos.com/
 
 ## Questions about a Carmel Valley condo? Ask Sez.
 
-![Sez Sezer, Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 Ask me anything about Carmel Valley condos and townhomes.
 
@@ -199,7 +199,7 @@ Yes. The list beside the map on this page has all 41 condo and townhome communit
 
 Tap the community on the map, then See homes. Where we have a community guide, it shows live listings, recent sales, monthly dues and schools. For any other community, call or email Sez Sezer for current listings and recent sales.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About a Carmel Valley Condo or Townhome?
 

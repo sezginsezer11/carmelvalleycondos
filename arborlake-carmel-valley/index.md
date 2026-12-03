@@ -368,7 +368,7 @@ Well-priced, updated listings typically go under contract within 2–3 weeks, re
 4. **Age of systems:** water heater, HVAC and plumbing updates. The buildings date to 1986–1989.
 5. **Carport and storage:** which space and storage unit convey, and how far they are from the door.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About Arborlake?
 

@@ -320,7 +320,7 @@ The median time on market over the last 5 years was about 20 days, so well-price
 
 Condition. Because the buildings date from 1990, buyers compare finishes closely, and a fully updated home can sell for $100K or more above one in original condition. Floor plan and location within the grounds matter next. I can show you which recent sales are true comparisons for your home.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About Del Mar Villas?
 

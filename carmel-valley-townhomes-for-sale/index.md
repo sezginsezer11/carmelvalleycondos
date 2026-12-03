@@ -90,7 +90,7 @@ Most Carmel Valley townhome HOAs cover exterior maintenance, common-area landsca
 
 Well-priced townhomes in desirable communities often move quickly, especially larger floor plans near top-rated schools. Working with a local specialist who sees new inventory early — and understands each HOA — gives you a meaningful edge.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Start Your Townhome Search
 

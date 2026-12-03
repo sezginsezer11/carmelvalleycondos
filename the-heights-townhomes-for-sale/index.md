@@ -334,7 +334,7 @@ About 6 homes a year have sold here over the last 5 years, with a median of abou
 
 Most listings show Carmel Del Mar Elementary (Del Mar Union), Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union); some show Carmel Creek Elementary instead. Canyon Crest Academy is a district-wide option. Confirm with each district for a specific address.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About The Heights?
 

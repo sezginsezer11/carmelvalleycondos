@@ -40,7 +40,9 @@ NAV = [("/", "All Communities"), ("/carmel-valley-condos-for-sale/", "Condos"),
 GUIDES = [("/arborlake-carmel-valley/", "Arborlake"), ("/camino-villas-condos-for-sale/", "Camino Villas"),
           ("/carmel-pointe-carmel-valley/", "Carmel Pointe"), ("/del-mar-villas-carmel-valley/", "Del Mar Villas"),
           ("/the-heights-townhomes-for-sale/", "The Heights"), ("/the-lakes-condos-for-sale/", "The Lakes")]
-SEZ_IMG = "/images/sez-sezer-carmel-valley-realtor.jpg"
+# same headshot as the other sites (more room above the head in the round crop); ?v= is a content hash so caches refresh
+SEZ_IMG = "/images/sez-sezer-carmel-valley-realtor.jpg?v=" + __import__("hashlib").sha1(
+    open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "images", "sez-sezer-carmel-valley-realtor.jpg"), "rb").read()).hexdigest()[:8]
 
 e = html.escape
 

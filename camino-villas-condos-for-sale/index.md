@@ -336,7 +336,7 @@ Listings show Carmel Del Mar Elementary (Del Mar Union), Carmel Valley Middle Sc
 
 Arborlake is older (1986–1989), built around a lake, with higher dues ($450–$460) and no Mello-Roos. Camino Villas is newer and larger, with mostly 2-bedroom, 2-bath condos and lower dues, but a small Mello-Roos assessment.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About Camino Villas?
 

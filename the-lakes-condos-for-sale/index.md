@@ -319,7 +319,7 @@ About 8 homes a year have sold here over the last 5 years. The median time on ma
 
 The Lakes and neighboring Arborlake are the two Carmel Valley condo communities built around water. The Lakes is a few years older, sells at similar prices, has a higher HOA ($560–$599 vs. $450–$460) and carport parking. Carmel Pointe is newer with garage parking and a lower HOA.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About The Lakes?
 

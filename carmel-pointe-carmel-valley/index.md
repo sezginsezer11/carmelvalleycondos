@@ -318,7 +318,7 @@ About 5 homes sell here a year. Over the last 5 years the median time on market 
 
 Carmel Pointe (2001–2002) is newer than neighboring Arborlake (1986–1989) and The Lakes, has garage parking instead of carports, and its HOA ($340–$433/mo) is lower while also covering utilities.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Thinking About Carmel Pointe?
 

@@ -66,7 +66,7 @@ Condos and townhomes averaged 32 days on market in 2026 year to date, up slightl
 
 Prices have risen steadily and days on market remain reasonable by historical standards, which tends to favor sellers who price accurately and buyers who are prepared to move quickly on well-presented units. The right strategy depends on your specific community and timeline — reach out for a tailored read on your situation.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Get a Community-Specific Breakdown
 

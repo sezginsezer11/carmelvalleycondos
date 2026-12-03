@@ -48,7 +48,7 @@ That's fine — most people who use this tool aren't ready to list yet. It's jus
 
 No — I work across all Carmel Valley condo and townhome communities in 92130, including Arborlake, The Lakes, Palmilla, Andalucia, and more.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Get Your Real Market Value
 

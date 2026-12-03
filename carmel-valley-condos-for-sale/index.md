@@ -90,7 +90,7 @@ Carmel Valley's top-rated schools, coastal access, and steady demand have histor
 
 Well-priced condos in desirable communities often move quickly. Working with a local specialist who sees new inventory early — and understands each HOA — gives you a meaningful edge.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleycondos.com/images/sez-sezer-carmel-valley-realtor.jpg?v=ed6feb9e)
 
 ## Start Your Condo Search
 
