@@ -51,8 +51,8 @@
     "lead": "A 192-unit condo community built around five small lakes, koi ponds and walking paths in southwest Carmel Valley &mdash; guided by an agent who has specialized in this community for more than 11 years.",
     "img": "/images/the-lakes-condos-carmel-valley.jpg",
     "alt": "The Lakes condo community in Carmel Valley, San Diego",
-    "photo": "carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg",
-    "photo_alt": "The Lakes entrance sign in Carmel Valley"
+    "photo": "carmel-valley/the-lakes/the-lakes-carmel-valley-09.jpg",
+    "photo_alt": "Palms, flowers and a lake beside the condos at The Lakes in Carmel Valley"
   },
   "facts": [
     {
@@ -382,19 +382,24 @@
   "contact_lead": "Whether you're buying your first condo or selling at The Lakes, let's talk strategy. No pressure — just straight answers from someone who knows this community.",
   "photos": [
     {
+      "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-07.jpg",
+      "cap": "One of the lakes",
+      "alt": "A lake and condo buildings at The Lakes, Carmel Valley"
+    },
+    {
+      "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-12.jpg",
+      "cap": "Homes across the water",
+      "alt": "Condo buildings across a pond at The Lakes, Carmel Valley"
+    },
+    {
+      "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-06.jpg",
+      "cap": "The walking path",
+      "alt": "Walking path along a lake at The Lakes, Carmel Valley"
+    },
+    {
       "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg",
       "cap": "The Lakes entrance",
       "alt": "The Lakes Carmel Del Mar entrance sign, Carmel Valley"
-    },
-    {
-      "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-05.jpg",
-      "cap": "Entrance landscaping",
-      "alt": "Landscaping at The Lakes entrance"
-    },
-    {
-      "key": "carmel-valley/the-lakes/the-lakes-carmel-valley-01.jpg",
-      "cap": "Along the street",
-      "alt": "The Lakes entrance from the sidewalk"
     }
   ]
 }

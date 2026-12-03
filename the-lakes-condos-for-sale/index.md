@@ -4,7 +4,7 @@
 
 Source page: https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/
 
-![The Lakes entrance sign in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg)
+![Palms, flowers and a lake beside the condos at The Lakes in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-09.jpg)
 
 *Carmel Valley · 92130*
 
@@ -101,17 +101,21 @@ Built by Baldwin Homes in 1984–1985, The Lakes is set around five small lakes 
 
 ## A Look Around The Lakes
 
+![A lake and condo buildings at The Lakes, Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-07.jpg)
+
+One of the lakes
+
+![Condo buildings across a pond at The Lakes, Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-12.jpg)
+
+Homes across the water
+
+![Walking path along a lake at The Lakes, Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-06.jpg)
+
+The walking path
+
 ![The Lakes Carmel Del Mar entrance sign, Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg)
 
 The Lakes entrance
-
-![Landscaping at The Lakes entrance](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-05.jpg)
-
-Entrance landscaping
-
-![The Lakes entrance from the sidewalk](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-01.jpg)
-
-Along the street
 
 *HOA*
 

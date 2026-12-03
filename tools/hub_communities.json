@@ -104,5 +104,27 @@
   "Sausalito": "detached",
   "Senterra": "detached",
   "Stratford": "detached"
+ },
+ "lib_photos": {
+  "_note": "Photo-library keys for the home page community cards (picked by eye: buildings or pools over signs and plan maps). Guides use their own hero photo.",
+  "Cambria": "carmel-valley/cambria/cambria-carmel-valley-01.jpg",
+  "East Bluff": "carmel-valley/east-bluff/east-bluff-carmel-valley-05.jpg",
+  "Martinique": "carmel-valley/martinique/martinique-carmel-valley-02.jpg",
+  "Palmilla": "carmel-valley/palmilla/palmilla-carmel-valley-04.jpg",
+  "Regents Square": "carmel-valley/regents-square/regents-square-carmel-valley-01.jpg",
+  "Andalucia": "carmel-valley/andalucia/andalucia-carmel-valley-13.jpg",
+  "Antares": "carmel-valley/antares/antares-carmel-valley-09.jpg",
+  "Canyon Ridge": "carmel-valley/canyon-ridge/canyon-ridge-carmel-valley-01.jpg",
+  "Chateau Village": "carmel-valley/chateau-village/chateau-village-carmel-valley-03.jpg",
+  "Coral Cove": "carmel-valley/coral-cove/coral-cove-carmel-valley-15.jpg",
+  "Crest Del Mar": "carmel-valley/crest-del-mar/crest-del-mar-carmel-valley-02.jpg",
+  "Elysian": "carmel-valley/elysian/elysian-carmel-valley-20.jpg",
+  "Halcyon": "carmel-valley/halcyon/halcyon-carmel-valley-01.jpg",
+  "Pell Place": "carmel-valley/pell-place/pell-place-carmel-valley-01.jpg",
+  "Sunstream": "carmel-valley/sunstream/sunstream-carmel-valley-07.jpg",
+  "The Groves": "carmel-valley/the-groves/the-groves-carmel-valley-07.jpg",
+  "Highlands Village": "carmel-valley/highlands-village/highlands-village-carmel-valley-12.jpg",
+  "Rancho Milagro": "pacific-highlands-ranch/rancho-milagro/rancho-milagro-pacific-highlands-ranch-01.jpg",
+  "San Raphael": "torrey-hills/san-raphael/san-raphael-torrey-hills-02.jpg"
  }
 }

@@ -52,7 +52,7 @@ The Heights
 
 [~215–225 homes · built 2003](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/)
 
-![The Lakes entrance sign in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-03.jpg)
+![Palms, flowers and a lake beside the condos at The Lakes in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-lakes/the-lakes-carmel-valley-09.jpg)
 
 The Lakes
 

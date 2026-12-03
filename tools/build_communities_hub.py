@@ -70,6 +70,12 @@ def main():
     areas = [(k, l) for k, l in data["subs"]]
     comms = [by_name[n] for n in hub["communities"]]
     pages, ext, photos, atext = hub.get("pages", {}), hub.get("ext", {}), hub.get("photos", {}), hub.get("areas", {})
+    libp = {k: v for k, v in hub.get("lib_photos", {}).items() if not k.startswith("_")}
+    guide_photo = {}
+    for f in glob.glob(os.path.join(ROOT, "tools", "communities", "*.json")):
+        g = json.load(open(f, encoding="utf-8"))
+        if g.get("hero", {}).get("photo"):
+            guide_photo[g["name"]] = g["hero"]["photo"]
     groups = [(k, l, sorted((c for c in comms if c.get("sub") == k), key=lambda c: c["n"])) for k, l in areas]
     groups = [g for g in groups if g[2]]
     total_homes = sum(c.get("homes") or 0 for c in comms)
@@ -85,9 +91,14 @@ def main():
         cards = []
         for c in cs:
             u = link(c)
-            ph = photos.get(c["n"])
-            img = (f'<img src="{ph}" alt="{e(c["n"])} in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px">'
-                   if ph else f'<div class="cc-ph" aria-hidden="true">{e(c["n"][:1])}</div>')
+            ph, lk = photos.get(c["n"]), guide_photo.get(c["n"]) or libp.get(c["n"])
+            if lk:   # photo library: the guide's hero, else the card pick in hub_communities.json "lib_photos"
+                img = (f'<img src="{shell.photo_src(lk, 640)}" srcset="{shell.photo_src(lk, 400)} 400w, {shell.photo_src(lk, 640)} 640w, {shell.photo_src(lk, 960)} 960w" '
+                       f'alt="{e(c["n"])} in Carmel Valley" loading="lazy" decoding="async" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px">')
+            elif ph:
+                img = f'<img src="{ph}" alt="{e(c["n"])} in Carmel Valley" loading="lazy" width="320" height="200" sizes="(max-width: 460px) 92vw, 260px">'
+            else:
+                img = f'<div class="cc-ph" aria-hidden="true">{e(c["n"][:1])}</div>'
             dt = "Detached condos" if hub.get("types", {}).get(c["n"]) == "detached" else ""
             meta = " &middot; ".join(s for s in [f'{c["homes"]} homes' if c.get("homes") else "", dt] if s) or "Condos &amp; townhomes"
             cta = ""
