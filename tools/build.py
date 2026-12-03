@@ -46,21 +46,14 @@ e = html.escape
 
 
 # ---------------------------------------------------------------- site.css
+def _hash(path):
+    return hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
+
+
 def sync_explorer_css():
-    """Copy the map explorer's CSS (tools/explorer.py, shared with carmelvalleyhomesforsale.com) into site.css,
-    mapped onto this design's tokens. Returns the stylesheet version (a hash, so caches refresh on any change)."""
-    sys.path.insert(0, HERE)
-    from explorer import CSS
-    x = CSS
-    for a, b in [("var(--paper)", "var(--box)"), ("var(--white)", "var(--paper)"), ("var(--lake)", "var(--accent)"),
-                 ("var(--label)", "var(--muted)"), ("var(--serif)", "var(--sans)")]:
-        x = x.replace(a, b)
-    x = "\n".join(l.strip() for l in x.strip().splitlines() if l.strip())
-    s = open(CSS_PATH, encoding="utf-8").read()
-    a, b = "/* ==== explorer: generated, do not edit by hand ==== */", "/* ==== end explorer ==== */"
-    s = s[:s.index(a) + len(a)] + "\n" + x + "\n" + s[s.index(b):]
-    open(CSS_PATH, "w", encoding="utf-8").write(s)
-    return hashlib.sha1(s.encode()).hexdigest()[:8]
+    """Stylesheet version: a content hash, so caches refresh on any change. (The old explorer CSS block is gone:
+    maps now use the PHR map port, assets/cv-map.js + the .phr-map/.pm-* rules in site.css.)"""
+    return _hash(CSS_PATH)
 
 
 CSS_V = None
@@ -259,6 +252,9 @@ def ld(obj):
 
 
 # ---------------------------------------------------------------- pages with a hand-written body (tools/pages/)
+# The neighborhood map (port of the pacifichighlandsranchhomes.com map). cv-map.js loads Leaflet itself when the map nears the screen.
+MAP_JS = (f'<script src="/assets/basemap.js?v={_hash(os.path.join(ROOT, "assets", "basemap.js"))}" defer></script>\n'
+          f'<script src="/assets/cv-map.js?v={_hash(os.path.join(ROOT, "assets", "cv-map.js"))}" defer></script>')
 RS_HEAD = '<link rel="stylesheet" href="/assets/rs-embed.css?v=3">\n<script src="/assets/rs-embed.js?v=3" defer></script>\n'
 PAGES = [
     dict(path="/carmel-valley-condos-for-sale/", body="condos-for-sale.html", crumb="Condos",
@@ -337,6 +333,8 @@ def main(argv):
         return
     import build_communities
     import build_communities_hub
+    import build_map_data
+    build_map_data.main()
     build_communities.main([])
     build_communities_hub.main()
     import build_llm_files

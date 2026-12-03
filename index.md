@@ -62,28 +62,13 @@ Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more
 
 For everything currently on the market, browse [Carmel Valley condos for sale](https://www.carmelvalley.com/condos-for-sale/) or [Carmel Valley townhomes for sale](https://www.carmelvalley.com/townhomes-for-sale/).
 
-## Communities by Area
+*Map*
 
-Every condo and townhome community in Carmel Valley, grouped by area. Open an area to see its communities, their type and how many homes each has, then tap one to find it on the map.
+## Carmel Valley Condo and Townhome Communities on the Map
 
-### North of Del Mar Heights Road8
+All 41 communities, shaded by type. Filter by condos, townhomes or detached homes, or by elementary school, then tap a community for its last 12 months of sales, HOA dues and school.
 
-### South of Del Mar Heights Road23
-
-- [Guide to Arborlake →](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
-- [Guide to Camino Villas →](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/)
-- [Guide to Carmel Pointe →](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
-- [Guide to Del Mar Villas →](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/)
-- [Guide to The Heights →](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/)
-- [Guide to The Lakes →](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
-
-### Carmel Country Highlands2
-
-### Pacific Highlands Ranch6
-
-### Torrey Hills2
-
-Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.
+Boundaries are drawn by Sez Sezer and are approximate. Sales are closed MLS sales over the last 12 months; HOA is the median reported on listings. Elementary is the assigned school for the community’s address; confirm with the district.
 
 *By area*
 
@@ -208,7 +193,7 @@ Yes. Pacific Highlands Ranch, in the east of Carmel Valley, was built out from t
 
 ### Is there a list of every condo community in Carmel Valley?
 
-Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, grouped by area, with their type and number of homes. Open an area, then tap a community to see it on the map.
+Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, with a search box and filters for condos, townhomes, detached homes and elementary school. The sections below the map group the same communities by area.
 
 ### How do I find out what is for sale in a specific community?
 

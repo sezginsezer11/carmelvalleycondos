@@ -1,7 +1,7 @@
 /* Shared base maps for every Leaflet map on the site.
-   Satellite (Esri imagery + road overlay) is the default. "Map" is the
-   OpenFreeMap "Bright" street style, drawn with MapLibre; its libraries load
-   only the first time someone switches to it, so pages stay fast.
+   Kinds: "sat" (Esri imagery + road overlay, the default), "map" (OpenFreeMap Bright) and
+   "light" (OpenFreeMap Positron, a soft gray map that lets colored overlays stand out). The vector
+   kinds are drawn with MapLibre, whose libraries load only when first needed.
 
    Usage:
      var base = CVBase(map, {places: true});           // places: extra place-name labels on satellite
@@ -11,7 +11,7 @@
   var ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   var ML = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl';
   var MLL = 'https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js';
-  var STYLE = 'https://tiles.openfreemap.org/styles/bright';
+  var STYLES = { map: 'https://tiles.openfreemap.org/styles/bright', light: 'https://tiles.openfreemap.org/styles/positron' };
   var libs = null;
 
   function load(src, css) {
@@ -37,26 +37,23 @@
       L.tileLayer(ESRI + 'Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19})
     ];
     if (opts.places) satLayers.push(L.tileLayer(ESRI + 'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19}));
-    var sat = L.layerGroup(satLayers), street = null, cur = null;
+    var sat = L.layerGroup(satLayers), streets = {}, cur = null;
 
     function set(kind) {
       if (kind === cur) return Promise.resolve(kind);
-      if (kind === 'sat') {
-        if (street) map.removeLayer(street);
-        sat.addTo(map); cur = 'sat';
-        return Promise.resolve(cur);
-      }
+      function clear() { Object.keys(streets).forEach(function (k) { map.removeLayer(streets[k]); }); map.removeLayer(sat); }
+      if (kind === 'sat') { clear(); sat.addTo(map); cur = 'sat'; return Promise.resolve(cur); }
       return maplibre().then(function () {
-        if (!street) street = L.maplibreGL({
-          style: STYLE,
+        if (!streets[kind]) streets[kind] = L.maplibreGL({
+          style: STYLES[kind] || STYLES.map,
           attribution: '&copy; <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; OpenMapTiles &copy; OpenStreetMap contributors'
         });
-        map.removeLayer(sat); street.addTo(map); cur = 'map';
+        clear(); streets[kind].addTo(map); cur = kind;
         return cur;
-      }).catch(function () { return cur; }); // street map unavailable: stay on satellite
+      }).catch(function () { if (!cur) { sat.addTo(map); cur = 'sat'; } return cur; }); // vector map unavailable: fall back to satellite
     }
-    set(opts.start || 'sat');
-    return {set: set, get: function () { return cur; }};
+    var ready = set(opts.start || 'sat');
+    return {set: set, get: function () { return cur; }, ready: ready};
   };
 
   window.CVBase.bind = function (base, box, onChange) {
@@ -69,5 +66,6 @@
       });
     });
     mark(base.get());
+    if (base.ready) base.ready.then(function () { mark(base.get()); });
   };
 })();

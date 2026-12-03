@@ -69,28 +69,13 @@ Carmel Valley (San Diego, 92130) has 41 condo and townhome communities with more
 
 For everything currently on the market, browse [Carmel Valley condos for sale](https://www.carmelvalley.com/condos-for-sale/) or [Carmel Valley townhomes for sale](https://www.carmelvalley.com/townhomes-for-sale/).
 
-### Communities by Area
+*Map*
 
-Every condo and townhome community in Carmel Valley, grouped by area. Open an area to see its communities, their type and how many homes each has, then tap one to find it on the map.
+### Carmel Valley Condo and Townhome Communities on the Map
 
-#### North of Del Mar Heights Road8
+All 41 communities, shaded by type. Filter by condos, townhomes or detached homes, or by elementary school, then tap a community for its last 12 months of sales, HOA dues and school.
 
-#### South of Del Mar Heights Road23
-
-- [Guide to Arborlake →](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
-- [Guide to Camino Villas →](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/)
-- [Guide to Carmel Pointe →](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
-- [Guide to Del Mar Villas →](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/)
-- [Guide to The Heights →](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/)
-- [Guide to The Lakes →](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
-
-#### Carmel Country Highlands2
-
-#### Pacific Highlands Ranch6
-
-#### Torrey Hills2
-
-Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.
+Boundaries are drawn by Sez Sezer and are approximate. Sales are closed MLS sales over the last 12 months; HOA is the median reported on listings. Elementary is the assigned school for the community’s address; confirm with the district.
 
 *By area*
 
@@ -215,7 +200,7 @@ Yes. Pacific Highlands Ranch, in the east of Carmel Valley, was built out from t
 
 #### Is there a list of every condo community in Carmel Valley?
 
-Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, grouped by area, with their type and number of homes. Open an area, then tap a community to see it on the map.
+Yes. The list beside the map on this page has all 41 condo and townhome communities in Carmel Valley, with a search box and filters for condos, townhomes, detached homes and elementary school. The sections below the map group the same communities by area.
 
 #### How do I find out what is for sale in a specific community?
 
@@ -489,7 +474,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Southwest Carmel Valley, just north of Carmel View Road and Camino Mira Del Mar.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9446313%2C-117.233088)
+[Open Arborlake in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9446313%2C-117.233088) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -666,7 +651,7 @@ One of the lower-HOA condo options among nearby comparable communities — worth
 
 ### Arborlake Prices & Sales
 
-In the last 12 months, 3 condos sold at Arborlake, at a median of $755,750 ($793/sq ft). Over the last 5 years, 22 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 3 condos sold at Arborlake, at a median of $755,750 ($793/sq ft). Over the last 5 years, 22 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -874,7 +859,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley, off Elijah Court near Del Mar Heights Road and El Camino Real, right next to Arborlake.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9464961%2C-117.2332252)
+[Open Carmel Pointe in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9464961%2C-117.2332252) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -1031,7 +1016,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ### Carmel Pointe Prices & Sales
 
-In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1209,7 +1194,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Southwest Carmel Valley along Carmel Vista Road, a short walk from Piazza Carmel and next to Chateau Village, The Groves and Sunstream.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.941%2C-117.2374)
+[Open The Lakes in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.941%2C-117.2374) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -1373,7 +1358,7 @@ Shares a border with The Lakes; 2- and 3-bedroom homes for buyers who need more 
 
 ### The Lakes Prices & Sales
 
-In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 40 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 40 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1541,7 +1526,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Carmel Creek Road, between Route 56 and Del Mar Heights Road, next to Carmel Grove Park and within walking distance of the recreation center, library and three shopping centers.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9442%2C-117.2312)
+[Open Del Mar Villas in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9442%2C-117.2312) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -1719,7 +1704,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ### Del Mar Villas Prices & Sales
 
-In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1878,7 +1863,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Caminito El Rincon and Ruette Alliante, next to Arborlake and Carmel Pointe and a block north of The Lakes.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9447%2C-117.2368)
+[Open Camino Villas in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9447%2C-117.2368) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -2057,7 +2042,7 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 ### Camino Villas Prices & Sales
 
-In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -2216,7 +2201,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Carmel Country Road, a short walk from Carmel Valley Middle School, the recreation center and library, and Del Mar Highlands Town Center.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9472%2C-117.2281)
+[Open The Heights in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9472%2C-117.2281) · Boundaries are drawn by Sez Sezer and are approximate.
 
 #### Assigned Schools
 
@@ -2393,7 +2378,7 @@ Built around a lake with fountains and waterfalls, with no Mello-Roos.
 
 ### The Heights Prices & Sales
 
-In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

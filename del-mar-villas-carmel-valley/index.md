@@ -37,7 +37,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Carmel Creek Road, between Route 56 and Del Mar Heights Road, next to Carmel Grove Park and within walking distance of the recreation center, library and three shopping centers.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9442%2C-117.2312)
+[Open Del Mar Villas in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9442%2C-117.2312) · Boundaries are drawn by Sez Sezer and are approximate.
 
 ### Assigned Schools
 
@@ -215,7 +215,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ## Del Mar Villas Prices & Sales
 
-In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

@@ -37,7 +37,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Southwest Carmel Valley along Carmel Vista Road, a short walk from Piazza Carmel and next to Chateau Village, The Groves and Sunstream.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.941%2C-117.2374)
+[Open The Lakes in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.941%2C-117.2374) · Boundaries are drawn by Sez Sezer and are approximate.
 
 ### Assigned Schools
 
@@ -201,7 +201,7 @@ Shares a border with The Lakes; 2- and 3-bedroom homes for buyers who need more 
 
 ## The Lakes Prices & Sales
 
-In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 40 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 40 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

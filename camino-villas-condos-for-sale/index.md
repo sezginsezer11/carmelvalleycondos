@@ -37,7 +37,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Caminito El Rincon and Ruette Alliante, next to Arborlake and Carmel Pointe and a block north of The Lakes.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9447%2C-117.2368)
+[Open Camino Villas in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9447%2C-117.2368) · Boundaries are drawn by Sez Sezer and are approximate.
 
 ### Assigned Schools
 
@@ -216,7 +216,7 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 ## Camino Villas Prices & Sales
 
-In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

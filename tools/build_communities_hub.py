@@ -23,7 +23,6 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from explorer import explorer  # noqa: E402  (shared with carmelvalleyhomesforsale.com)
 import build as shell  # noqa: E402  shared head, header, hero, contact section and footer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -113,31 +112,13 @@ def main():
     </ul>
 </div>''')
 
-    # ---------- map explorer (same as carmelvalleyhomesforsale.com): area list beside the map ----------
-    # Map card buttons: "See homes" and "Community guide".
-    #   our guide:            See homes -> guide#listings, Community guide -> guide#location
-    #   carmelvalley.com page: See homes -> that page,     second button -> Ask about (contact)
-    #   neither:              See homes -> live listings full screen (#expand-map), second -> Ask about
-    tname = {"condo": "Condo", "town": "Townhome", "detached": "Detached condo (single-family home)"}
-    types.update({k: v for k, v in hub.get("types", {}).items() if not k.startswith("_")})
-    xcomms = []
-    for c in comms:
-        n = c["n"]
-        x = dict(c)
-        t = tname.get(types.get(n))
-        x["note"] = " &middot; ".join(s for s in [t or "", f"built {e(built[n])}" if n in built else ""] if s)
-        if n in pages:
-            x["hu"], x["gu"] = pages[n] + "#listings", pages[n] + "#location"
-        else:
-            x["hu"] = ext.get(n) or "#expand-map"
-            x["gu"], x["gl"] = "#contact", "Ask about " + n
-        xcomms.append(x)
-    xgroups = [(k, l, [x for x in xcomms if x["sub"] == k and x["n"] in {c["n"] for c in cs}]) for k, l, cs in groups]
-    xgroups = [(k, l, sorted(cs, key=lambda c: c["n"])) for k, l, cs in xgroups]
-    xp = explorer(xcomms, xgroups, COLORS, pages, {}, list_title="Communities by Area",
-                  hint="Every condo and townhome community in Carmel Valley, grouped by area. Open an area to see its communities, their type and how many homes each has, then tap one to find it on the map.",
-                  map_aria="Map of Carmel Valley condo and townhome communities",
-                  map_note="Boundaries are approximate. Home counts are from the California Title Company community chart. Year built is shown only where verified from MLS records.", phone_snap=False)
+    # ---------- neighborhood map: the PHR map, ported (assets/cv-map.js + data/map.json from tools/build_map_data.py) ----------
+    mapsec = f'''<div class="wrap" id="map-section">
+<div class="sec-head"><div class="eyebrow">Map</div><h2>Carmel Valley Condo and Townhome Communities on the Map</h2>
+<p>All {len(comms)} communities, shaded by type. Filter by condos, townhomes or detached homes, or by elementary school, then tap a community for its last 12 months of sales, HOA dues and school.</p></div>
+<div class="phr-map" data-preset="all" data-controls="1"><noscript><p class="note">Turn on JavaScript to see the map. Every community is listed by area below.</p></noscript></div>
+<p class="note">Boundaries are drawn by Sez Sezer and are approximate. Sales are closed MLS sales over the last 12 months; HOA is the median reported on listings. Elementary is the assigned school for the community&rsquo;s address; confirm with the district.</p>
+</div>'''
 
     # ---------- FAQ ----------
     biggest = max(groups, key=lambda g: len(g[2]))
@@ -157,8 +138,8 @@ def main():
          "Yes. Pacific Highlands Ranch, in the east of Carmel Valley, was built out from the 2000s onward, so its attached homes are newer. "
          "Many communities there carry a Mello-Roos tax on top of the HOA fee, so compare the full monthly cost."),
         ("Is there a list of every condo community in Carmel Valley?",
-         f"Yes. The list beside the map on this page has all {len(comms)} condo and townhome communities in Carmel Valley, grouped by area, "
-         "with their type and number of homes. Open an area, then tap a community to see it on the map."),
+         f"Yes. The list beside the map on this page has all {len(comms)} condo and townhome communities in Carmel Valley, with a search box "
+         "and filters for condos, townhomes, detached homes and elementary school. The sections below the map group the same communities by area."),
         ("How do I find out what is for sale in a specific community?",
          "Tap the community on the map, then See homes. Where we have a community guide, it shows live listings, recent sales, "
          "monthly dues and schools. For any other community, call or email Sez Sezer for current listings and recent sales."),
@@ -232,7 +213,7 @@ def main():
 <p>For everything currently on the market, browse <a href="https://www.carmelvalley.com/condos-for-sale/">Carmel Valley condos for sale</a> or <a href="https://www.carmelvalley.com/townhomes-for-sale/">Carmel Valley townhomes for sale</a>.</p>
 </div></section>
 <section class="band map-band">
-{xp["html"]}
+{mapsec}
 </section>
 <section class="band" id="communities"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">By area</div><h2>Carmel Valley Condo and Townhome Complexes by Area</h2><p>Each area has its own feel, prices and mix of homes. Start with the area, then compare the communities in it.</p></div>
@@ -257,14 +238,13 @@ def main():
 <h2>Carmel Valley Communities: Common Questions</h2>
 {faq_html}
 </div></section>'''
-    extra_head = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">\n'
-                  + shell.RS_HEAD + '<script src="/assets/chapters.js?v=1" defer></script>\n' + xp["head_js"] + "\n")
-    tail = jsonld + "\n" + xp["js"] + '''
+    extra_head = (shell.RS_HEAD + '<script src="/assets/chapters.js?v=1" defer></script>\n' + shell.MAP_JS + "\n")
+    tail = jsonld + "\n" + '''
 <script>
 // area cards: "Show on map" picks the community in the list beside the map
 document.querySelectorAll('.cc-map').forEach(function(b){b.addEventListener('click',function(){
-  var r=document.querySelector('.nr-pick[data-n="'+b.dataset.n.replace(/"/g,'\\"')+'"]');if(!r)return;
-  document.getElementById('map-section').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){r.click();},350);});});
+  var n=b.dataset.n;document.getElementById('map-section').scrollIntoView({behavior:'smooth',block:'start'});
+  if(window.CVMapBoot)CVMapBoot();(function go(t){if(window.CVMap)CVMap.pick(n);else if(t<40)setTimeout(function(){go(t+1);},150);})(0);});});
 </script>'''
     page = shell.page(PATH, e(title), e(desc), hero_html=hero, body=body, og_image=shell.og_photo(hero_key),
                       contact_html=shell.contact("Thinking About a Carmel Valley Condo or Townhome?",

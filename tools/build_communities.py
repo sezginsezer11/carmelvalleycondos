@@ -536,7 +536,7 @@ def build(slug):
                       ctas=[("#listings", "See homes for sale"), ("sms:+18584366585", "Text Sez")])
     out = shell.page(c["path"], c["seo"]["title"], v["seo_description"], hero_html=hero, body=body, og_image=og,
                      contact_html=shell.contact(f"Thinking About {c['name']}?", c["contact_lead"], f"{c['name']} question"),
-                     extra_head=shell.RS_HEAD, tail=tail)
+                     extra_head=shell.RS_HEAD + shell.MAP_JS + "\n", tail=tail)
     shell.write(c["path"], out)
 
 

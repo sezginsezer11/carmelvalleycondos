@@ -37,7 +37,7 @@ Condos and townhomes for sale in Carmel Valley (92130), updated directly from th
 
 Central Carmel Valley on Carmel Country Road, a short walk from Carmel Valley Middle School, the recreation center and library, and Del Mar Highlands Town Center.
 
-[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9472%2C-117.2281)
+[Open The Heights in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.9472%2C-117.2281) · Boundaries are drawn by Sez Sezer and are approximate.
 
 ### Assigned Schools
 
@@ -214,7 +214,7 @@ Built around a lake with fountains and waterfalls, with no Mello-Roos.
 
 ## The Heights Prices & Sales
 
-In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Nov 30, 2026.
+In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Dec 3, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
