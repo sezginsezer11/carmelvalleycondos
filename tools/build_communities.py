@@ -507,13 +507,13 @@ def render_floor_plans(c):
     <div class="sec-head">
       <div class="eyebrow">Floor plans</div>
       <h2>{html.escape(c["name"])} Floor Plans</h2>
-      <p>The builder offered {len(plans)} floor plans at {html.escape(c["name"])}, from about {lo:,} to {hi:,} square feet, according to the original plan sheets.</p>
+      <p>The builder offered {len(plans)} floor plans at {html.escape(c["name"])}, ranging from an estimated {lo:,} to {hi:,} square feet, based on the original floor plans.</p>
     </div>
     <div class="table-wrap"><table>
       <thead><tr><th>Plan</th><th>Beds</th><th>Baths</th><th>Sq ft</th></tr></thead>
       <tbody>{rows}</tbody>
     </table></div>
-    <p class="note">Approximate. These figures come from the builder&rsquo;s original plan sheets in the California Title Company floor-plan library and are the builder&rsquo;s estimates. Homes as built, and as measured for MLS listings, often come out larger or smaller, so the sold sizes elsewhere on this page don&rsquo;t line up exactly with these plans. A dash means the sheet doesn&rsquo;t give that figure. Ask Sez for the plan of a specific home.</p>
+    <p class="note"><strong>Estimates only.</strong> These sizes and room counts are estimated from the original floor plans, not measured from the homes. Homes as built, and as measured for MLS listings, often come out larger or smaller, so the sold sizes elsewhere on this page don&rsquo;t line up exactly with these plans. A dash means the original plan doesn&rsquo;t give that figure. Ask Sez for the plan of a specific home.</p>
   </div>
 </section>
 '''
