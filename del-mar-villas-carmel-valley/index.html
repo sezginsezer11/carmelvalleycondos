@@ -389,6 +389,7 @@
         var seen = {};
         data.rows.forEach(function(r){
           if (seen[r.group_key]) return;
+          if (/timeshare/i.test(r.property_sub_type || '')) return;  // never count timeshare sales
           seen[r.group_key] = true;
           allRows.push(r);
         });

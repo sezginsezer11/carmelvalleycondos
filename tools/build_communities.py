@@ -300,6 +300,8 @@ def fetch_sales(c):
     for r in d.get("rows", []):
         if r.get("group_key") in seen:
             continue
+        if "timeshare" in (r.get("property_sub_type") or "").lower():   # never count timeshare sales
+            continue
         seen.add(r.get("group_key"))
         if r.get("close_price") is not None and r.get("close_date"):
             r["_d"] = datetime.date.fromisoformat(r["close_date"][:10])
