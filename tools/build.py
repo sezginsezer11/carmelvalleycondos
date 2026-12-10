@@ -84,7 +84,8 @@ def og_photo(key):
 # ---------------------------------------------------------------- shared pieces
 def head(title, desc, path, og_image, extra_head="", robots=None, og_type="website", md=True):
     rob = f'<meta name="robots" content="{robots}">\n' if robots else ""
-    canon = "" if robots else f'<link rel="canonical" href="{SITE}{path}">\n'
+    # noindex pages get no canonical, except "noindex, follow" ones (privacy policy, terms of use)
+    canon = "" if robots and robots != "noindex, follow" else f'<link rel="canonical" href="{SITE}{path}">\n'
     alt_md = f'<link rel="alternate" type="text/markdown" href="{SITE}{path}index.md">\n' if md and not robots else ""
     return f'''<!doctype html>
 <html lang="en">
@@ -201,7 +202,7 @@ def footer():
 <div><h2>Contact</h2><ul><li>Sez Sezer, Keller Williams Realty</li><li>12750 High Bluff Drive</li><li>San Diego, CA 92130</li>
 <li><a href="tel:{PHONE}">{PHONE_TXT}</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li>California DRE #01988197</li></ul></div>
 </div>
-<div class="disclaimer">&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. &middot; <a href="/sitemap.xml">Sitemap</a></div>
+<div class="disclaimer">&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. &middot; <a href="/sitemap.xml">Sitemap</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-of-use/">Terms of Use</a> &middot; <a href="/privacy-policy/#privacy-choices">Your Privacy Choices</a></div>
 </div></footer>'''
 
 
@@ -214,6 +215,36 @@ nav.addEventListener('click',function(e){if(e.target.tagName==='A')setOpen(false
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);btn.focus();}});
 function edge(){head.classList.toggle('scrolled',window.scrollY>4);}
 window.addEventListener('scroll',edge,{passive:true});edge();
+})();</script>'''
+
+
+PRIVACY_JS = '''<script>(function(){
+/* Cookie banner + "Your Privacy Choices" (California opt-out of sharing for targeted ads).
+   Any advertising tag added to this site must load only when cvcPrivacy.adsAllowed() is true, and should listen for
+   the 'cvc-privacy-change' event on document to load after a visitor accepts. Global Privacy Control counts as an
+   opt-out, and such visitors never see the banner. The banner's look is in site.css (.cookie-bar). */
+var K='cvc-privacy-choice',OLD='cvc-privacy-optout';
+function get(){try{var v=localStorage.getItem(K);if(!v&&localStorage.getItem(OLD)==='1')v='optout';return v;}catch(e){return null;}}
+function gpc(){return navigator.globalPrivacyControl===true;}
+var P=window.cvcPrivacy={gpc:gpc,choice:get,
+optedOut:function(){return gpc()||get()==='optout';},adsAllowed:function(){return !(gpc()||get()==='optout');},
+set:function(o){try{localStorage.setItem(K,o?'optout':'accept');localStorage.removeItem(OLD);}catch(e){}
+hideBar();show();document.dispatchEvent(new CustomEvent('cvc-privacy-change',{detail:{adsAllowed:P.adsAllowed()}}));}};
+var bar=null;
+function hideBar(){if(bar){bar.remove();bar=null;document.documentElement.style.scrollPaddingBottom='';}}
+if(!gpc()&&!get()){
+bar=document.createElement('section');bar.className='cookie-bar';bar.setAttribute('aria-label','Cookie notice');
+bar.innerHTML='<p>This site uses cookies for analytics and ads. You can opt out of ad cookies now or any time in <a href="/privacy-policy/#privacy-choices">Your Privacy Choices</a>.</p>'
++'<div class="cookie-btns"><button type="button" class="btn" data-c="accept">Accept</button><button type="button" class="btn ghost" data-c="optout">Opt out of ad cookies</button></div>';
+bar.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(c)P.set(c==='optout');});
+document.body.appendChild(bar);
+/* keep keyboard focus from hiding behind the bar (WCAG 2.4.11) */
+document.documentElement.style.scrollPaddingBottom=(bar.offsetHeight+16)+'px';}
+var b=document.getElementById('pc-toggle'),st=document.getElementById('pc-status');
+function show(){if(!b)return;var o=P.optedOut();
+b.textContent=o?'Allow sharing for ads again':'Opt out of sharing for ads';b.setAttribute('aria-pressed',o?'true':'false');b.disabled=gpc();
+st.textContent=gpc()?'Your browser sends Global Privacy Control, so sharing for ads is off.':o?'You\\u2019ve opted out in this browser. Advertising cookies and pixels won\\u2019t load.':'You haven\\u2019t opted out in this browser.';}
+if(b)b.addEventListener('click',function(){P.set(!P.optedOut());});show();
 })();</script>'''
 
 
@@ -234,10 +265,26 @@ def page(path, title, desc, *, hero_html, body, og_image, contact_html, extra_he
          og_type="website"):
     main = bands(f"{body}\n{contact_html}")
     out = (head(title, desc, path, og_image, extra_head, robots, og_type) + "\n<body>\n" + masthead(path)
-           + f'\n<main id="main">\n{hero_html}\n{main}\n</main>\n' + footer() + "\n" + tail + "\n" + MENU_JS
+           + f'\n<main id="main" tabindex="-1">\n{hero_html}\n{main}\n</main>\n' + footer() + "\n" + tail + "\n" + MENU_JS + "\n" + PRIVACY_JS
            + "\n</body>\n</html>\n")
     assert "{{" not in out, f"{path}: unfilled placeholder"
-    return out
+    return a11y(out)
+
+
+SCROLL_BOX = re.compile(r'(?<!\')<div class="(table-wrap|sold-table-wrap|hist-table-wrap|walk-grid)"(?: tabindex="0" role="region" aria-label="[^"]*")?>')
+
+
+def a11y(out):
+    """Accessibility fixes every page gets (WCAG 2.2 AA). Running it twice changes nothing.
+    The skip link and <main id="main" tabindex="-1"> are in masthead() and page(); the CSS is at the end of site.css.
+    Tables and swipe rows in sideways-scrolling boxes: keyboard users can focus the box and scroll it."""
+    def label(m):
+        # each box is named after the heading just above it, so screen readers can tell the tables apart
+        hs = re.findall(r'<h[23][^>]*>(.*?)</h[23]>', out[:m.start()], re.S)
+        name = re.sub(r'<[^>]+>', '', hs[-1]).strip() if hs else "Table"
+        what = "swipe row, scrolls sideways" if m.group(1) == "walk-grid" else "table scrolls sideways"
+        return f'<div class="{m.group(1)}" tabindex="0" role="region" aria-label="{name} ({what})">'
+    return SCROLL_BOX.sub(label, out)
 
 
 def write(path, text):
@@ -331,6 +378,8 @@ def build_pages():
 def main(argv):
     css_v()
     build_pages()
+    import build_legal
+    build_legal.main()
     if "pages" in argv:
         return
     import build_communities

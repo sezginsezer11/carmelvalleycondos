@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/site.css?v=2345d955">
+<link rel="stylesheet" href="/assets/site.css?v=1037e3f2">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
 </head>
@@ -33,7 +33,7 @@
 <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="pnav" aria-expanded="false"><span class="mt-bar"></span><span class="mt-bar"></span><span class="mt-bar"></span></button>
 <nav class="primary-nav" id="pnav" aria-label="Main"><a href="/">All Communities</a><a href="/carmel-valley-condos-for-sale/" aria-current=page>Condos</a><a href="/carmel-valley-townhomes-for-sale/">Townhomes</a><a href="/carmel-valley-condo-market-report/">Market Report</a><a href="/home-value/">Home Value</a><a href="#contact" class="nav-cta">Contact</a></nav>
 </div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="hero has-photo"><div class="hero-grid">
 <div class="hero-photo"><img src="https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg" srcset="https://photos.liveincarmelvalley.com/cdn-cgi/image/width=640,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg 640w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg 960w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg 1600w, https://photos.liveincarmelvalley.com/cdn-cgi/image/width=2400,format=auto,quality=80,metadata=keep/carmel-valley/arborlake/arborlake-carmel-valley-26.jpg 2400w" sizes="100vw" width="2400" height="1800" alt="Arborlake condos around the lake in Carmel Valley" fetchpriority="high" decoding="async"></div>
 <div class="hero-text">
@@ -175,7 +175,7 @@
 <div><h2>Contact</h2><ul><li>Sez Sezer, Keller Williams Realty</li><li>12750 High Bluff Drive</li><li>San Diego, CA 92130</li>
 <li><a href="tel:+18584366585">(858) 436-6585</a></li><li><a href="mailto:sez@carmelvalley.com">sez@carmelvalley.com</a></li><li>California DRE #01988197</li></ul></div>
 </div>
-<div class="disclaimer">&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. &middot; <a href="/sitemap.xml">Sitemap</a></div>
+<div class="disclaimer">&copy; 2026 Carmel Valley Condos &middot; Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. &middot; <a href="/sitemap.xml">Sitemap</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-of-use/">Terms of Use</a> &middot; <a href="/privacy-policy/#privacy-choices">Your Privacy Choices</a></div>
 </div></footer>
 
 <script>(function(){
@@ -187,6 +187,34 @@ nav.addEventListener('click',function(e){if(e.target.tagName==='A')setOpen(false
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);btn.focus();}});
 function edge(){head.classList.toggle('scrolled',window.scrollY>4);}
 window.addEventListener('scroll',edge,{passive:true});edge();
+})();</script>
+<script>(function(){
+/* Cookie banner + "Your Privacy Choices" (California opt-out of sharing for targeted ads).
+   Any advertising tag added to this site must load only when cvcPrivacy.adsAllowed() is true, and should listen for
+   the 'cvc-privacy-change' event on document to load after a visitor accepts. Global Privacy Control counts as an
+   opt-out, and such visitors never see the banner. The banner's look is in site.css (.cookie-bar). */
+var K='cvc-privacy-choice',OLD='cvc-privacy-optout';
+function get(){try{var v=localStorage.getItem(K);if(!v&&localStorage.getItem(OLD)==='1')v='optout';return v;}catch(e){return null;}}
+function gpc(){return navigator.globalPrivacyControl===true;}
+var P=window.cvcPrivacy={gpc:gpc,choice:get,
+optedOut:function(){return gpc()||get()==='optout';},adsAllowed:function(){return !(gpc()||get()==='optout');},
+set:function(o){try{localStorage.setItem(K,o?'optout':'accept');localStorage.removeItem(OLD);}catch(e){}
+hideBar();show();document.dispatchEvent(new CustomEvent('cvc-privacy-change',{detail:{adsAllowed:P.adsAllowed()}}));}};
+var bar=null;
+function hideBar(){if(bar){bar.remove();bar=null;document.documentElement.style.scrollPaddingBottom='';}}
+if(!gpc()&&!get()){
+bar=document.createElement('section');bar.className='cookie-bar';bar.setAttribute('aria-label','Cookie notice');
+bar.innerHTML='<p>This site uses cookies for analytics and ads. You can opt out of ad cookies now or any time in <a href="/privacy-policy/#privacy-choices">Your Privacy Choices</a>.</p>'
++'<div class="cookie-btns"><button type="button" class="btn" data-c="accept">Accept</button><button type="button" class="btn ghost" data-c="optout">Opt out of ad cookies</button></div>';
+bar.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(c)P.set(c==='optout');});
+document.body.appendChild(bar);
+/* keep keyboard focus from hiding behind the bar (WCAG 2.4.11) */
+document.documentElement.style.scrollPaddingBottom=(bar.offsetHeight+16)+'px';}
+var b=document.getElementById('pc-toggle'),st=document.getElementById('pc-status');
+function show(){if(!b)return;var o=P.optedOut();
+b.textContent=o?'Allow sharing for ads again':'Opt out of sharing for ads';b.setAttribute('aria-pressed',o?'true':'false');b.disabled=gpc();
+st.textContent=gpc()?'Your browser sends Global Privacy Control, so sharing for ads is off.':o?'You\u2019ve opted out in this browser. Advertising cookies and pixels won\u2019t load.':'You haven\u2019t opted out in this browser.';}
+if(b)b.addEventListener('click',function(){P.set(!P.optedOut());});show();
 })();</script>
 </body>
 </html>

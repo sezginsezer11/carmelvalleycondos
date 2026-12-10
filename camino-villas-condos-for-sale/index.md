@@ -74,11 +74,11 @@ Almost every home at Camino Villas is a 2-bedroom, 2-bath condo, with a few 1-be
 
 ### 2 Bedroom
 
-5 sales · 12 mo
+4 sales · 12 mo
 
 - **Size:** 944 sq ft
-- **Median sale price:** $750,000
-- **Price range:** $719K–$775K
+- **Median sale price:** $755,625
+- **Price range:** $750K–$775K
 
 Over the last 5 years, 41 of 47 sales were 2-bedrooms. A 1-bedroom comes up about once a year, so if you want one, be ready to move when it lists. See the [price history](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/#sold-data).
 
@@ -231,7 +231,7 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 ## Camino Villas Prices & Sales
 
-In the last 12 months, 6 condos sold at Camino Villas, at a median of $750,000 ($799/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 3, 2026.
+In the last 12 months, 5 condos sold at Camino Villas, at a median of $750,000 ($807/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 9, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -278,8 +278,8 @@ Every closed sale over the last 5 years, plotted by close date and price.
 ## What's Your Camino Villas Condo Worth?
 
 - **Median sale price, last 12 months:** $750,000
-- **Average price per sq ft, last 12 months:** $799
-- **Closed in the last 12 months:** 6 sales
+- **Average price per sq ft, last 12 months:** $807
+- **Closed in the last 12 months:** 5 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Camino Villas sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -306,7 +306,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 ### What do Camino Villas condos sell for?
 
-Recent sales at Camino Villas ranged from about $500,000 to $775,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $719K–$775K (median $750K; 5 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at Camino Villas ranged from about $500,000 to $775,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $750K–$775K (median $756K; 4 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 ### What are the monthly dues at Camino Villas?
 
@@ -346,4 +346,4 @@ Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@ca
 
 ---
 
-© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml) · [Privacy Policy](https://www.carmelvalleycondos.com/privacy-policy/) · [Terms of Use](https://www.carmelvalleycondos.com/terms-of-use/) · [Your Privacy Choices](https://www.carmelvalleycondos.com/privacy-policy/#privacy-choices)

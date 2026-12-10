@@ -785,3 +785,23 @@ section.alt .pm-item:hover,section.alt .pm-item.hl{background:var(--paper)}
 .pm-controls button[aria-pressed="true"],section.alt .pm-controls button[aria-pressed="true"]{background:var(--ink);color:#fff}
 @media(max-width:760px){.pm-school-label{width:100%}.pm-school-sel{flex:1;min-width:0;max-width:100%}}
 #floor-plans table{min-width:0}
+
+/* ---------------------------------------------------------------- accessibility (WCAG 2.2 AA)
+   The skip link and <main id="main" tabindex="-1"> come from tools/build.py (masthead, page); scrolling tables get
+   tabindex/role/aria-label there too (a11y). */
+main:focus{outline:none}
+/* small links inside the footer's legal line: underlined, not shown by color alone (1.4.1) */
+.footer .disclaimer a{text-decoration:underline;text-underline-offset:2px}
+/* "Show on map" on the home page cards: at least 24px tall to tap (2.5.8) */
+.cc-map{min-height:24px;padding:4px 0}
+/* the "Your Privacy Choices" switch on /privacy-policy/ */
+.privacy-choice{background:var(--box);border-radius:var(--radius-s);padding:20px;margin:0 0 18px}
+.privacy-choice .note{margin:12px 0 0}
+.privacy-choice .btn[disabled]{opacity:.6;cursor:default}
+/* cookie banner (built by PRIVACY_JS in tools/build.py): a bar at the bottom, never covers the full-screen map or listings */
+.cookie-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:900;max-width:760px;margin:0 auto;background:var(--paper);color:var(--body);border:1px solid var(--line-2);border-radius:var(--radius-s);box-shadow:0 10px 30px rgba(28,43,51,.18);padding:16px 18px;display:flex;gap:14px 20px;align-items:center;flex-wrap:wrap}
+.cookie-bar p{flex:1 1 300px;margin:0;font-size:.92rem;line-height:1.5}
+.cookie-bar a{text-decoration:underline;text-underline-offset:2px}
+.cookie-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-btns .btn{padding:10px 18px;font-size:.92rem}
+@media (max-width:560px){.cookie-bar{left:8px;right:8px;bottom:8px;padding:14px}.cookie-btns{width:100%}.cookie-btns .btn{flex:1 1 auto;text-align:center}}

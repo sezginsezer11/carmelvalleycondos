@@ -214,7 +214,7 @@ One of the lower-HOA condo options among nearby comparable communities — worth
 
 ## Arborlake Prices & Sales
 
-In the last 12 months, 3 condos sold at Arborlake, at a median of $755,750 ($793/sq ft). Over the last 5 years, 22 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 3, 2026.
+In the last 12 months, 2 condos sold at Arborlake, at a median of $802,875 ($833/sq ft). Over the last 5 years, 21 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 9, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -309,9 +309,9 @@ None of this happens in a vacuum. Arborlake's HOA is $450–$460/month in 2025�
 
 ## What's Your Arborlake Condo Worth?
 
-- **Median sale price, last 12 months:** $755,750
-- **Average price per sq ft, last 12 months:** $793
-- **Closed in the last 12 months:** 3 sales
+- **Median sale price, last 12 months:** $802,875
+- **Average price per sq ft, last 12 months:** $833
+- **Closed in the last 12 months:** 2 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Arborlake sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -378,4 +378,4 @@ Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@ca
 
 ---
 
-© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml) · [Privacy Policy](https://www.carmelvalleycondos.com/privacy-policy/) · [Terms of Use](https://www.carmelvalleycondos.com/terms-of-use/) · [Your Privacy Choices](https://www.carmelvalleycondos.com/privacy-policy/#privacy-choices)

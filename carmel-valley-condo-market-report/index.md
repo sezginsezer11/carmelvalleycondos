@@ -76,4 +76,4 @@ Sez Sezer · Keller Williams Realty · DRE #01988197 · (858) 436-6585 · sez@ca
 
 ---
 
-© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml)
+© 2026 Carmel Valley Condos · Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company. · [Sitemap](https://www.carmelvalleycondos.com/sitemap.xml) · [Privacy Policy](https://www.carmelvalleycondos.com/privacy-policy/) · [Terms of Use](https://www.carmelvalleycondos.com/terms-of-use/) · [Your Privacy Choices](https://www.carmelvalleycondos.com/privacy-policy/#privacy-choices)

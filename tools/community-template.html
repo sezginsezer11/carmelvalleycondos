@@ -404,8 +404,8 @@
       }
       var rows = allRows.slice().sort(function(a,b){ return new Date(b.close_date) - new Date(a.close_date); });
 
-      function tableFor(groupRows){
-        var html = '<div class="sold-table-wrap"><table class="sold-table"><thead><tr>' +
+      function tableFor(groupRows, label){
+        var html = '<div class="sold-table-wrap" tabindex="0" role="region" aria-label="' + label + ' (table scrolls sideways)"><table class="sold-table"><thead><tr>' +
           '<th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th>' +
           '</tr></thead><tbody>';
         groupRows.forEach(function(r){
@@ -431,7 +431,7 @@
         var g = rows.filter(function(r){ return r.beds_total === b; }).slice(0, 8);
         if (!g.length) return;
         shown += g.length;
-        html += '<div class="sold-group"><div class="sold-group-head"><h3>' + b + ' Bedroom</h3><span class="cnt">' + g.length + ' most recent</span></div>' + tableFor(g) + '</div>';
+        html += '<div class="sold-group"><div class="sold-group-head"><h3>' + b + ' Bedroom</h3><span class="cnt">' + g.length + ' most recent</span></div>' + tableFor(g, b + ' Bedroom sales') + '</div>';
       });
       if (!html){
         state.textContent = 'Recently sold data isn’t available right now — call or email for current comps.';
@@ -522,7 +522,7 @@
       var maxYrMedian = Math.max.apply(null, years.map(function(yr){ return median(byYear[yr].map(function(r){ return r.close_price; })); }));
 
       var tableHtml = '<p class="snap-caption">Price by Year, last 5 years (' + years[years.length - 1] + ' and ' + currentYear + ' are partial years)</p>' +
-        '<div class="hist-table-wrap"><table class="hist"><thead><tr>' +
+        '<div class="hist-table-wrap" tabindex="0" role="region" aria-label="Price by year (table scrolls sideways)"><table class="hist"><thead><tr>' +
         '<th>Year</th><th>Median</th><th>Sales</th><th>$/Sq Ft</th><th>Avg. DOM</th>' +
         '</tr></thead><tbody>';
       years.slice().reverse().forEach(function(yr){
