@@ -82,7 +82,10 @@ def main():
     homes_floor = f"{total_homes // 100 * 100:,}"  # some communities have no count, so show "5,700+"
 
     def link(c):
-        return pages.get(c["n"]) or ext.get(c["n"])
+        # only this site's own guides. Cards without a guide link nowhere (their "Show on map" button opens the map
+        # card); the one link to carmelvalley.com listings is in the lead paragraph (network link cleanup, 2026-12-14:
+        # a directory that sends every row to one main site reads as a doorway). The map card still offers "See homes".
+        return pages.get(c["n"])
 
     # ---------- area sections (static, crawlable) ----------
     sec = []
@@ -104,8 +107,6 @@ def main():
             cta = ""
             if c["n"] in pages:
                 cta = '<span class="cc-cta">Community guide &rarr;</span>'
-            elif u:
-                cta = '<span class="cc-cta">See homes &rarr;</span>'
             inner = (f'{img}<div class="cc-body"><h4>{e(c["n"])}</h4><div class="cc-meta">{meta}</div>'
                      f'<button type="button" class="cc-map" data-n="{e(c["n"])}">Show on map</button>{cta}</div>')
             if u:

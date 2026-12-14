@@ -66,19 +66,19 @@ The Heights sells all three sizes, from about 770 sq ft to over 1,400. Here's wh
 
 ### 1 Bedroom
 
-4 sales · 12 mo
+5 sales · 12 mo
 
 - **Size:** 783–800 sq ft
-- **Median sale price:** $610,000
+- **Median sale price:** $617,000
 - **Price range:** $585K–$640K
 
 ### 2 Bedroom
 
-3 sales · 12 mo
+4 sales · 12 mo
 
 - **Size:** 1,145–1,244 sq ft
-- **Median sale price:** $847,500
-- **Price range:** $800K–$939K
+- **Median sale price:** $823,750
+- **Price range:** $790K–$939K
 
 ### 3 Bedroom
 
@@ -214,7 +214,7 @@ Built around a lake with fountains and waterfalls, with no Mello-Roos.
 
 ## The Heights Prices & Sales
 
-In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 27 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 11 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 2-bedroom, 1,145 sq ft home that closed at $790,000 on Dec 4, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -228,6 +228,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 12360 Carmel Country Rd 103 | 1 / 1 | 783 | 2003 | $617,000 | Dec 4, 2026 |
 | 12360 Carmel Country Rd 303 | 1 / 1 | 800 | 2003 | $600,000 | May 22, 2026 |
 | 12368 Carmel Country Rd 103 | 1 / 1 | 783 | 2003 | $620,000 | Mar 19, 2026 |
 | 12364 Carmel Country Rd 306 | 1 / 1 | 800 | 2003 | $640,000 | Feb 18, 2026 |
@@ -235,7 +236,6 @@ The most recent closed sales, grouped by bedroom count.
 | 12360 Carmel Country Rd 105 | 1 / 1 | 783 | 2003 | $678,000 | Jul 8, 2025 |
 | 12368 Carmel Country Rd 306 | 1 / 1 | 800 | 2003 | $650,000 | Mar 17, 2025 |
 | 12360 Carmel Country Rd. B306 | 1 / 1 | 800 | 2003 | $682,000 | May 2, 2024 |
-| 12364 Carmel Country Rd C203 | 1 / 1 | 770 | 2003 | $640,000 | Oct 31, 2023 |
 
 ### 2 Bedroom
 
@@ -243,6 +243,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 12362 Carmel Country Rd 201 | 2 / 2 | 1,145 | 2003 | $790,000 | Dec 4, 2026 |
 | 12376 Carmel Country Rd 107 | 2 / 2 | 1,145 | 2003 | $800,000 | May 14, 2026 |
 | 12374 Carmel Country Rd 208 | 2 / 2 | 1,208 | 2003 | $847,500 | Apr 10, 2026 |
 | 12372 Carmel Country Rd 207 | 2 / 2 | 1,244 | 2003 | $939,000 | Dec 30, 2025 |
@@ -250,7 +251,6 @@ The most recent closed sales, grouped by bedroom count.
 | 12368 Carmel Country Rd D308 | 2 / 2 | 1,145 | 2003 | $825,000 | Nov 1, 2023 |
 | 12368 Carmel Country Rd D202 | 2 / 2 | 1,145 | 2003 | $830,000 | Aug 21, 2023 |
 | 12366 Carmel Country Rd 207 | 2 / 2 | 1,145 | 2003 | $850,000 | May 24, 2023 |
-| 12372 Carmel Country Rd 208 | 2 / 2 | 1,208 | 2003 | $769,000 | Apr 17, 2023 |
 
 ### 3 Bedroom
 
@@ -277,7 +277,7 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 - **Median sale price, last 12 months:** $790,000
 - **Average price per sq ft, last 12 months:** $739
-- **Closed in the last 12 months:** 9 sales
+- **Closed in the last 12 months:** 11 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every The Heights sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -304,7 +304,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 ### What do homes at The Heights sell for?
 
-Recent sales at The Heights ranged from about $585,000 to $1,079,000. By size: 1-bedrooms $585K–$640K (median $610K; 4 sales in the last 12 months), 2-bedrooms $800K–$939K (median $848K; 3 sales in the last 12 months) and 3-bedrooms $790K–$1.1M (median $915K; 4 sales in the last 24 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at The Heights ranged from about $585,000 to $1,079,000. By size: 1-bedrooms $585K–$640K (median $617K; 5 sales in the last 12 months), 2-bedrooms $790K–$939K (median $824K; 4 sales in the last 12 months) and 3-bedrooms $790K–$1.1M (median $915K; 4 sales in the last 24 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 ### What are the monthly dues at The Heights?
 

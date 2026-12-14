@@ -331,7 +331,7 @@ PAGES = [
          desc="Carmel Valley condo and townhome market data for 92130: median sale price, price per square foot and days on market by year, from Sez Sezer.",
          h1="Condo &amp; Townhome Market Report", eyebrow="Carmel Valley &middot; 92130",
          lead="Median sale price, price per square foot, and days on market for Carmel Valley condos and townhomes, tracked year over year.",
-         extra='<p class="note" style="color:rgba(255,255,255,.85);margin-top:18px">Updated November 2026 &middot; Attached homes &middot; San Diego 92130</p>',
+         extra='<p class="note" style="color:rgba(255,255,255,.85);margin-top:18px">Updated December 2026 &middot; Attached homes &middot; San Diego 92130</p>',
          photo=("carmel-valley/arborlake/arborlake-carmel-valley-22.jpg", "Arborlake condos in Carmel Valley"),
          ctas=[("#prices", "See prices by year"), ("#contact", "Ask about your community")],
          contact=("Get a Community-Specific Breakdown",

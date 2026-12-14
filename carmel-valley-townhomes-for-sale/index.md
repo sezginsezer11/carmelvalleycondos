@@ -38,23 +38,17 @@ Townhomes
 
 ### [Palmilla](https://www.carmelvalley.com/townhomes-for-sale/palmilla/)
 
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/palmilla/)
-
 ![Andalucia community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/andalucia-townhomes-carmel-valley.jpg)
 
 Townhomes
 
 ### [Andalucia](https://www.carmelvalley.com/townhomes-for-sale/andalucia/)
 
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/andalucia/)
-
 ![Pacifica community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/pacifica-townhomes-carmel-valley.jpg)
 
 Townhomes
 
 ### [Pacifica](https://www.carmelvalley.com/townhomes-for-sale/pacifica/)
-
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/pacifica/)
 
 ![The Heights community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-heights-townhomes-carmel-valley.webp)
 

@@ -214,7 +214,7 @@ One of the lower-HOA condo options among nearby comparable communities — worth
 
 ## Arborlake Prices & Sales
 
-In the last 12 months, 2 condos sold at Arborlake, at a median of $802,875 ($833/sq ft). Over the last 5 years, 21 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 2 condos sold at Arborlake, at a median of $802,875 ($833/sq ft). Over the last 5 years, 21 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

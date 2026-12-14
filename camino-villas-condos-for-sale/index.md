@@ -14,7 +14,7 @@ A 316-home condo community from the mid-1990s, with a pool, spa and tennis court
 
 ## Camino Villas Quick Facts
 
-- **Recent Sales:** $500K–$775K
+- **Recent Sales:** $500K–$780K
 - **Monthly Dues:** $375–$450/mo
 - **Square Feet:** 624–974
 - **Total Units:** 316
@@ -74,11 +74,11 @@ Almost every home at Camino Villas is a 2-bedroom, 2-bath condo, with a few 1-be
 
 ### 2 Bedroom
 
-4 sales · 12 mo
+5 sales · 12 mo
 
 - **Size:** 944 sq ft
-- **Median sale price:** $755,625
-- **Price range:** $750K–$775K
+- **Median sale price:** $761,250
+- **Price range:** $750K–$780K
 
 Over the last 5 years, 41 of 47 sales were 2-bedrooms. A 1-bedroom comes up about once a year, so if you want one, be ready to move when it lists. See the [price history](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/#sold-data).
 
@@ -231,7 +231,7 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 ## Camino Villas Prices & Sales
 
-In the last 12 months, 5 condos sold at Camino Villas, at a median of $750,000 ($807/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 6 condos sold at Camino Villas, at a median of $755,625 ($810/sq ft). Over the last 5 years, 48 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $780,000 on Dec 8, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -260,6 +260,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 3574 Caminito El Rincon 103 | 2 / 2 | 944 | 1995 | $780,000 | Dec 8, 2026 |
 | 3504 Caminito El Rincon 5 | 2 / 2 | 944 | 1993 | $750,000 | Oct 16, 2026 |
 | 3544 Caminito El Rincon 46 | 2 / 2 | 944 | 1993 | $761,250 | Sep 28, 2026 |
 | 3504 Caminito El Rincon 2 | 2 / 2 | 944 | 1993 | $750,000 | Aug 14, 2026 |
@@ -267,7 +268,6 @@ The most recent closed sales, grouped by bedroom count.
 | 3545 Caminito El Rincon 237 | 2 / 2 | 944 | 1995 | $718,765 | Dec 5, 2025 |
 | 3519 Caminito El Rincon 300 | 2 / 2 | 944 | 1994 | $755,000 | Nov 21, 2025 |
 | 12585 Ruette Alliante 152 | 2 / 2 | 944 | 1997 | $780,000 | Nov 12, 2025 |
-| 3550 Caminito El Rincon 69 | 2 / 2 | 974 | 1993 | $780,000 | Oct 7, 2025 |
 
 Every closed sale over the last 5 years, plotted by close date and price.
 
@@ -277,9 +277,9 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 ## What's Your Camino Villas Condo Worth?
 
-- **Median sale price, last 12 months:** $750,000
-- **Average price per sq ft, last 12 months:** $807
-- **Closed in the last 12 months:** 5 sales
+- **Median sale price, last 12 months:** $755,625
+- **Average price per sq ft, last 12 months:** $810
+- **Closed in the last 12 months:** 6 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Camino Villas sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -306,7 +306,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 ### What do Camino Villas condos sell for?
 
-Recent sales at Camino Villas ranged from about $500,000 to $775,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $750K–$775K (median $756K; 4 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at Camino Villas ranged from about $500,000 to $780,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $750K–$780K (median $761K; 5 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 ### What are the monthly dues at Camino Villas?
 

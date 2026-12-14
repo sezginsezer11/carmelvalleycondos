@@ -82,12 +82,12 @@ Each area has its own feel, prices and mix of homes. Start with the area, then c
 
 The northern half of central Carmel Valley, above Del Mar Heights Road. Its condo and townhome communities sit among single-family neighborhoods, a short drive from the Del Mar coast and Torrey Pines.
 
-- [Cambria](https://www.carmelvalley.com/townhomes-for-sale/cambria/) — **Cambria** — 235 homes
-- [East Bluff](https://www.carmelvalley.com/condos-for-sale/east-bluff/) — **East Bluff** — 306 homes
-- [Martinique](https://www.carmelvalley.com/condos-for-sale/martinique/) — **Martinique** — 116 homes
-- [Pacifica](https://www.carmelvalley.com/townhomes-for-sale/pacifica/) — **Pacifica** — 192 homes
-- [Palmilla](https://www.carmelvalley.com/townhomes-for-sale/palmilla/) — **Palmilla** — 92 homes
-- [Regents Square](https://www.carmelvalley.com/townhomes-for-sale/regents-square/) — **Regents Square** — 29 homes
+- **Cambria** — 235 homes
+- **East Bluff** — 306 homes
+- **Martinique** — 116 homes
+- **Pacifica** — 192 homes
+- **Palmilla** — 92 homes
+- **Regents Square** — 29 homes
 - **Senterra** — Detached condos
 - **Stratford** — Detached condos
 
@@ -97,29 +97,29 @@ The northern half of central Carmel Valley, above Del Mar Heights Road. Its cond
 
 Where most of Carmel Valley's condos and townhomes are. These communities sit below Del Mar Heights Road, close to the shopping, offices and freeway access (I-5 and SR-56) in the center of Carmel Valley, with the widest range of sizes and prices.
 
-- [Andalucia](https://www.carmelvalley.com/townhomes-for-sale/andalucia/) — **Andalucia** — 184 homes
-- [Antares](https://www.carmelvalley.com/townhomes-for-sale/antares/) — **Antares** — 100 homes
+- **Andalucia** — 184 homes
+- **Antares** — 100 homes
 - [Arborlake](https://www.carmelvalleycondos.com/arborlake-carmel-valley/) — **Arborlake** — 189 homes
 - [Camino Villas](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/) — **Camino Villas** — 316 homes
-- [Canyon Ridge](https://www.carmelvalley.com/townhomes-for-sale/canyon-ridge/) — **Canyon Ridge** — 116 homes
+- **Canyon Ridge** — 116 homes
 - [Carmel Pointe](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/) — **Carmel Pointe** — 202 homes
-- [Chateau Village](https://www.carmelvalley.com/townhomes-for-sale/chateau-village/) — **Chateau Village** — 170 homes
-- [Coral Cove](https://www.carmelvalley.com/townhomes-for-sale/coral-cove/) — **Coral Cove** — 118 homes
-- [Crest Del Mar](https://www.carmelvalley.com/townhomes-for-sale/crest-del-mar/) — **Crest Del Mar** — 197 homes
+- **Chateau Village** — 170 homes
+- **Coral Cove** — 118 homes
+- **Crest Del Mar** — 197 homes
 - [Del Mar Villas](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/) — **Del Mar Villas** — 241 homes
-- [Elysian](https://www.carmelvalley.com/townhomes-for-sale/elysian/) — **Elysian** — 160 homes
-- [Halcyon](https://www.carmelvalley.com/townhomes-for-sale/halcyon/) — **Halcyon** — 184 homes
-- [La Plage](https://www.carmelvalley.com/townhomes-for-sale/la-plage/) — **La Plage** — 126 homes
-- [Montemar](https://www.carmelvalley.com/townhomes-for-sale/montemar/) — **Montemar** — 118 homes
-- [Palermo](https://www.carmelvalley.com/townhomes-for-sale/palermo/) — **Palermo** — 188 homes
-- [Pelagos](https://www.carmelvalley.com/townhomes-for-sale/pelagos/) — **Pelagos** — 99 homes
-- [Pell Place](https://www.carmelvalley.com/condos-for-sale/pell-place/) — **Pell Place** — 317 homes
+- **Elysian** — 160 homes
+- **Halcyon** — 184 homes
+- **La Plage** — 126 homes
+- **Montemar** — 118 homes
+- **Palermo** — 188 homes
+- **Pelagos** — 99 homes
+- **Pell Place** — 317 homes
 - **Stone Canyon** — 99 homes
-- [Sunstream](https://www.carmelvalley.com/townhomes-for-sale/sunstream/) — **Sunstream** — 260 homes
-- [The Groves](https://www.carmelvalley.com/townhomes-for-sale/the-groves/) — **The Groves** — 173 homes
+- **Sunstream** — 260 homes
+- **The Groves** — 173 homes
 - [The Heights](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/) — **The Heights** — 267 homes
 - [The Lakes](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/) — **The Lakes** — 192 homes
-- [Windwood](https://www.carmelvalley.com/townhomes-for-sale/windwood/) — **Windwood** — 167 homes
+- **Windwood** — 167 homes
 
 ### Carmel Country Highlands
 
@@ -127,8 +127,8 @@ Where most of Carmel Valley's condos and townhomes are. These communities sit be
 
 A quieter, mostly single-family area in the north-east of Carmel Valley. Only a couple of attached-home communities are here, so listings come up less often than in the central neighborhoods.
 
-- [Carmel Row](https://www.carmelvalley.com/townhomes-for-sale/carmel-row/) — **Carmel Row** — Condos & townhomes
-- [Highlands Village](https://www.carmelvalley.com/townhomes-for-sale/highlands-village/) — **Highlands Village** — 127 homes
+- **Carmel Row** — Condos & townhomes
+- **Highlands Village** — 127 homes
 
 ### Pacific Highlands Ranch
 
@@ -136,11 +136,11 @@ A quieter, mostly single-family area in the north-east of Carmel Valley. Only a 
 
 The newest part of Carmel Valley, built out from the 2000s onward, and home to Canyon Crest Academy. Its condos and townhomes are newer construction; check each community's Mello-Roos tax along with the HOA fee.
 
-- [Airoso](https://www.carmelvalley.com/townhomes-for-sale/airoso/) — **Airoso** — 256 homes
+- **Airoso** — 256 homes
 - **Alta Del Mar-Coastal** — Condos & townhomes
-- [Laterra](https://www.carmelvalley.com/townhomes-for-sale/laterra/) — **Laterra** — Condos & townhomes
+- **Laterra** — Condos & townhomes
 - **Lumen** — Condos & townhomes
-- [Rancho Milagro](https://www.carmelvalley.com/townhomes-for-sale/rancho-milagro/) — **Rancho Milagro** — Condos & townhomes
+- **Rancho Milagro** — Condos & townhomes
 - **Villa Andalucia** — Condos & townhomes
 
 ### Torrey Hills

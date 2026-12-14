@@ -66,10 +66,10 @@ Carmel Pointe has 1-, 2- and 3-bedroom floor plans. Here's what each has sold fo
 
 ### 1 Bedroom
 
-3 sales · 12 mo
+4 sales · 12 mo
 
 - **Size:** 704–777 sq ft
-- **Median sale price:** $575,000
+- **Median sale price:** $560,000
 - **Price range:** $540K–$575K
 
 ### 2 Bedroom
@@ -194,7 +194,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ## Carmel Pointe Prices & Sales
 
-In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 6 condos sold at Carmel Pointe, at a median of $575,000 ($744/sq ft). Over the last 5 years, 25 condos have sold there. The most recent sale was a 1-bedroom, 777 sq ft home that closed at $545,000 on Nov 5, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -208,6 +208,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 3840 Elijah Ct 821 | 1 / 1 | 777 | 2002 | $545,000 | Nov 5, 2026 |
 | 3825 Elijah 327 | 1 / 1 | 777 | 2002 | $540,000 | Sep 23, 2026 |
 | 3835 Elijah Ct 533 | 1 / 1 | 704 | 2002 | $575,000 | Jun 10, 2026 |
 | 3830 Elijah Ct 435 | 1 / 1 | 704 | 2002 | $575,000 | May 1, 2026 |
@@ -215,7 +216,6 @@ The most recent closed sales, grouped by bedroom count.
 | 3845 Elijah Ct 633 | 1 / 1 | 704 | 2002 | $689,000 | Mar 24, 2022 |
 | 3850 Elijah Ct 917 | 1 / 1 | 777 | 2002 | $550,000 | Dec 20, 2021 |
 | 3820 Elijah Ct 213 | 1 / 1 | 808 | 2002 | $500,000 | Sep 15, 2021 |
-| 3850 Elijah Ct 925 | 1 / 1 | 704 | 2002 | $500,000 | Aug 27, 2021 |
 
 ### 2 Bedroom
 
@@ -264,8 +264,8 @@ Every closed sale over the last 5 years, plotted by close date and price.
 ## What's Your Carmel Pointe Condo Worth?
 
 - **Median sale price, last 12 months:** $575,000
-- **Average price per sq ft, last 12 months:** $753
-- **Closed in the last 12 months:** 5 sales
+- **Average price per sq ft, last 12 months:** $744
+- **Closed in the last 12 months:** 6 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Carmel Pointe sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -292,7 +292,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 ### What is the price range for Carmel Pointe condos?
 
-Recent sales at Carmel Pointe ranged from about $540,000 to $995,000. By size: 1-bedrooms $540K–$575K (median $575K; 3 sales in the last 12 months), 2-bedrooms $725K–$863K (median $810K; 3 sales in the last 24 months) and 3-bedrooms $970K–$995K (median $970K; the last 3 sales, since Nov 2023). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at Carmel Pointe ranged from about $540,000 to $995,000. By size: 1-bedrooms $540K–$575K (median $560K; 4 sales in the last 12 months), 2-bedrooms $725K–$863K (median $810K; 3 sales in the last 24 months) and 3-bedrooms $970K–$995K (median $970K; the last 3 sales, since Nov 2023). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 ### What do the monthly dues at Carmel Pointe cover?
 

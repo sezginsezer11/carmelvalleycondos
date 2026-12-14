@@ -89,12 +89,12 @@ Each area has its own feel, prices and mix of homes. Start with the area, then c
 
 The northern half of central Carmel Valley, above Del Mar Heights Road. Its condo and townhome communities sit among single-family neighborhoods, a short drive from the Del Mar coast and Torrey Pines.
 
-- [Cambria](https://www.carmelvalley.com/townhomes-for-sale/cambria/) — **Cambria** — 235 homes
-- [East Bluff](https://www.carmelvalley.com/condos-for-sale/east-bluff/) — **East Bluff** — 306 homes
-- [Martinique](https://www.carmelvalley.com/condos-for-sale/martinique/) — **Martinique** — 116 homes
-- [Pacifica](https://www.carmelvalley.com/townhomes-for-sale/pacifica/) — **Pacifica** — 192 homes
-- [Palmilla](https://www.carmelvalley.com/townhomes-for-sale/palmilla/) — **Palmilla** — 92 homes
-- [Regents Square](https://www.carmelvalley.com/townhomes-for-sale/regents-square/) — **Regents Square** — 29 homes
+- **Cambria** — 235 homes
+- **East Bluff** — 306 homes
+- **Martinique** — 116 homes
+- **Pacifica** — 192 homes
+- **Palmilla** — 92 homes
+- **Regents Square** — 29 homes
 - **Senterra** — Detached condos
 - **Stratford** — Detached condos
 
@@ -104,29 +104,29 @@ The northern half of central Carmel Valley, above Del Mar Heights Road. Its cond
 
 Where most of Carmel Valley's condos and townhomes are. These communities sit below Del Mar Heights Road, close to the shopping, offices and freeway access (I-5 and SR-56) in the center of Carmel Valley, with the widest range of sizes and prices.
 
-- [Andalucia](https://www.carmelvalley.com/townhomes-for-sale/andalucia/) — **Andalucia** — 184 homes
-- [Antares](https://www.carmelvalley.com/townhomes-for-sale/antares/) — **Antares** — 100 homes
+- **Andalucia** — 184 homes
+- **Antares** — 100 homes
 - [Arborlake](https://www.carmelvalleycondos.com/arborlake-carmel-valley/) — **Arborlake** — 189 homes
 - [Camino Villas](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/) — **Camino Villas** — 316 homes
-- [Canyon Ridge](https://www.carmelvalley.com/townhomes-for-sale/canyon-ridge/) — **Canyon Ridge** — 116 homes
+- **Canyon Ridge** — 116 homes
 - [Carmel Pointe](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/) — **Carmel Pointe** — 202 homes
-- [Chateau Village](https://www.carmelvalley.com/townhomes-for-sale/chateau-village/) — **Chateau Village** — 170 homes
-- [Coral Cove](https://www.carmelvalley.com/townhomes-for-sale/coral-cove/) — **Coral Cove** — 118 homes
-- [Crest Del Mar](https://www.carmelvalley.com/townhomes-for-sale/crest-del-mar/) — **Crest Del Mar** — 197 homes
+- **Chateau Village** — 170 homes
+- **Coral Cove** — 118 homes
+- **Crest Del Mar** — 197 homes
 - [Del Mar Villas](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/) — **Del Mar Villas** — 241 homes
-- [Elysian](https://www.carmelvalley.com/townhomes-for-sale/elysian/) — **Elysian** — 160 homes
-- [Halcyon](https://www.carmelvalley.com/townhomes-for-sale/halcyon/) — **Halcyon** — 184 homes
-- [La Plage](https://www.carmelvalley.com/townhomes-for-sale/la-plage/) — **La Plage** — 126 homes
-- [Montemar](https://www.carmelvalley.com/townhomes-for-sale/montemar/) — **Montemar** — 118 homes
-- [Palermo](https://www.carmelvalley.com/townhomes-for-sale/palermo/) — **Palermo** — 188 homes
-- [Pelagos](https://www.carmelvalley.com/townhomes-for-sale/pelagos/) — **Pelagos** — 99 homes
-- [Pell Place](https://www.carmelvalley.com/condos-for-sale/pell-place/) — **Pell Place** — 317 homes
+- **Elysian** — 160 homes
+- **Halcyon** — 184 homes
+- **La Plage** — 126 homes
+- **Montemar** — 118 homes
+- **Palermo** — 188 homes
+- **Pelagos** — 99 homes
+- **Pell Place** — 317 homes
 - **Stone Canyon** — 99 homes
-- [Sunstream](https://www.carmelvalley.com/townhomes-for-sale/sunstream/) — **Sunstream** — 260 homes
-- [The Groves](https://www.carmelvalley.com/townhomes-for-sale/the-groves/) — **The Groves** — 173 homes
+- **Sunstream** — 260 homes
+- **The Groves** — 173 homes
 - [The Heights](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/) — **The Heights** — 267 homes
 - [The Lakes](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/) — **The Lakes** — 192 homes
-- [Windwood](https://www.carmelvalley.com/townhomes-for-sale/windwood/) — **Windwood** — 167 homes
+- **Windwood** — 167 homes
 
 #### Carmel Country Highlands
 
@@ -134,8 +134,8 @@ Where most of Carmel Valley's condos and townhomes are. These communities sit be
 
 A quieter, mostly single-family area in the north-east of Carmel Valley. Only a couple of attached-home communities are here, so listings come up less often than in the central neighborhoods.
 
-- [Carmel Row](https://www.carmelvalley.com/townhomes-for-sale/carmel-row/) — **Carmel Row** — Condos & townhomes
-- [Highlands Village](https://www.carmelvalley.com/townhomes-for-sale/highlands-village/) — **Highlands Village** — 127 homes
+- **Carmel Row** — Condos & townhomes
+- **Highlands Village** — 127 homes
 
 #### Pacific Highlands Ranch
 
@@ -143,11 +143,11 @@ A quieter, mostly single-family area in the north-east of Carmel Valley. Only a 
 
 The newest part of Carmel Valley, built out from the 2000s onward, and home to Canyon Crest Academy. Its condos and townhomes are newer construction; check each community's Mello-Roos tax along with the HOA fee.
 
-- [Airoso](https://www.carmelvalley.com/townhomes-for-sale/airoso/) — **Airoso** — 256 homes
+- **Airoso** — 256 homes
 - **Alta Del Mar-Coastal** — Condos & townhomes
-- [Laterra](https://www.carmelvalley.com/townhomes-for-sale/laterra/) — **Laterra** — Condos & townhomes
+- **Laterra** — Condos & townhomes
 - **Lumen** — Condos & townhomes
-- [Rancho Milagro](https://www.carmelvalley.com/townhomes-for-sale/rancho-milagro/) — **Rancho Milagro** — Condos & townhomes
+- **Rancho Milagro** — Condos & townhomes
 - **Villa Andalucia** — Condos & townhomes
 
 #### Torrey Hills
@@ -275,9 +275,9 @@ Condos
 
 Condos
 
-#### [The Lakes](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
+#### [The Lakes](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
 
-[View listings](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
+[View listings](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
 
 ![Camino Villas community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/camino-villas-condos-carmel-valley.webp)
 
@@ -368,23 +368,17 @@ Townhomes
 
 #### [Palmilla](https://www.carmelvalley.com/townhomes-for-sale/palmilla/)
 
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/palmilla/)
-
 ![Andalucia community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/andalucia-townhomes-carmel-valley.jpg)
 
 Townhomes
 
 #### [Andalucia](https://www.carmelvalley.com/townhomes-for-sale/andalucia/)
 
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/andalucia/)
-
 ![Pacifica community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/pacifica-townhomes-carmel-valley.jpg)
 
 Townhomes
 
 #### [Pacifica](https://www.carmelvalley.com/townhomes-for-sale/pacifica/)
-
-[View listings](https://www.carmelvalley.com/townhomes-for-sale/pacifica/)
 
 ![The Heights community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-heights-townhomes-carmel-valley.webp)
 
@@ -651,7 +645,7 @@ One of the lower-HOA condo options among nearby comparable communities — worth
 
 ### Arborlake Prices & Sales
 
-In the last 12 months, 2 condos sold at Arborlake, at a median of $802,875 ($833/sq ft). Over the last 5 years, 21 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 2 condos sold at Arborlake, at a median of $802,875 ($833/sq ft). Over the last 5 years, 21 condos have sold there. The most recent sale was a 2-bedroom, 964 sq ft home that closed at $850,000 on May 19, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -888,10 +882,10 @@ Carmel Pointe has 1-, 2- and 3-bedroom floor plans. Here's what each has sold fo
 
 #### 1 Bedroom
 
-3 sales · 12 mo
+4 sales · 12 mo
 
 - **Size:** 704–777 sq ft
-- **Median sale price:** $575,000
+- **Median sale price:** $560,000
 - **Price range:** $540K–$575K
 
 #### 2 Bedroom
@@ -1016,7 +1010,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ### Carmel Pointe Prices & Sales
 
-In the last 12 months, 5 condos sold at Carmel Pointe, at a median of $575,000 ($753/sq ft). Over the last 5 years, 24 condos have sold there. The most recent sale was a 2-bedroom, 1,018 sq ft home that closed at $725,000 on Oct 27, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 6 condos sold at Carmel Pointe, at a median of $575,000 ($744/sq ft). Over the last 5 years, 25 condos have sold there. The most recent sale was a 1-bedroom, 777 sq ft home that closed at $545,000 on Nov 5, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1030,6 +1024,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 3840 Elijah Ct 821 | 1 / 1 | 777 | 2002 | $545,000 | Nov 5, 2026 |
 | 3825 Elijah 327 | 1 / 1 | 777 | 2002 | $540,000 | Sep 23, 2026 |
 | 3835 Elijah Ct 533 | 1 / 1 | 704 | 2002 | $575,000 | Jun 10, 2026 |
 | 3830 Elijah Ct 435 | 1 / 1 | 704 | 2002 | $575,000 | May 1, 2026 |
@@ -1037,7 +1032,6 @@ The most recent closed sales, grouped by bedroom count.
 | 3845 Elijah Ct 633 | 1 / 1 | 704 | 2002 | $689,000 | Mar 24, 2022 |
 | 3850 Elijah Ct 917 | 1 / 1 | 777 | 2002 | $550,000 | Dec 20, 2021 |
 | 3820 Elijah Ct 213 | 1 / 1 | 808 | 2002 | $500,000 | Sep 15, 2021 |
-| 3850 Elijah Ct 925 | 1 / 1 | 704 | 2002 | $500,000 | Aug 27, 2021 |
 
 #### 2 Bedroom
 
@@ -1086,8 +1080,8 @@ Every closed sale over the last 5 years, plotted by close date and price.
 ### What's Your Carmel Pointe Condo Worth?
 
 - **Median sale price, last 12 months:** $575,000
-- **Average price per sq ft, last 12 months:** $753
-- **Closed in the last 12 months:** 5 sales
+- **Average price per sq ft, last 12 months:** $744
+- **Closed in the last 12 months:** 6 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Carmel Pointe sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -1114,7 +1108,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 #### What is the price range for Carmel Pointe condos?
 
-Recent sales at Carmel Pointe ranged from about $540,000 to $995,000. By size: 1-bedrooms $540K–$575K (median $575K; 3 sales in the last 12 months), 2-bedrooms $725K–$863K (median $810K; 3 sales in the last 24 months) and 3-bedrooms $970K–$995K (median $970K; the last 3 sales, since Nov 2023). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at Carmel Pointe ranged from about $540,000 to $995,000. By size: 1-bedrooms $540K–$575K (median $560K; 4 sales in the last 12 months), 2-bedrooms $725K–$863K (median $810K; 3 sales in the last 24 months) and 3-bedrooms $970K–$995K (median $970K; the last 3 sales, since Nov 2023). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 #### What do the monthly dues at Carmel Pointe cover?
 
@@ -1362,7 +1356,7 @@ Shares a border with The Lakes; 2- and 3-bedroom homes for buyers who need more 
 
 ### The Lakes Prices & Sales
 
-In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 39 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 5 condos sold at The Lakes, at a median of $660,000 ($710/sq ft). Over the last 5 years, 39 condos have sold there. The most recent sale was a 1-bedroom, 951 sq ft home that closed at $650,000 on Sep 9, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1708,7 +1702,7 @@ For buyers who want a multi-level townhome with more space instead of a single-l
 
 ### Del Mar Villas Prices & Sales
 
-In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 2 condos sold at Del Mar Villas, at a median of $599,000 ($939/sq ft). Over the last 5 years, 15 condos have sold there. The most recent sale was a 1-bedroom, 638 sq ft home that closed at $599,000 on Jul 7, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -1844,7 +1838,7 @@ A 316-home condo community from the mid-1990s, with a pool, spa and tennis court
 
 ### Camino Villas Quick Facts
 
-- **Recent Sales:** $500K–$775K
+- **Recent Sales:** $500K–$780K
 - **Monthly Dues:** $375–$450/mo
 - **Square Feet:** 624–974
 - **Total Units:** 316
@@ -1904,11 +1898,11 @@ Almost every home at Camino Villas is a 2-bedroom, 2-bath condo, with a few 1-be
 
 #### 2 Bedroom
 
-4 sales · 12 mo
+5 sales · 12 mo
 
 - **Size:** 944 sq ft
-- **Median sale price:** $755,625
-- **Price range:** $750K–$775K
+- **Median sale price:** $761,250
+- **Price range:** $750K–$780K
 
 Over the last 5 years, 41 of 47 sales were 2-bedrooms. A 1-bedroom comes up about once a year, so if you want one, be ready to move when it lists. See the [price history](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/#sold-data).
 
@@ -2061,7 +2055,7 @@ A newer gated community with 1-, 2- and 3-bedroom homes on Carmel Country Road.
 
 ### Camino Villas Prices & Sales
 
-In the last 12 months, 5 condos sold at Camino Villas, at a median of $750,000 ($807/sq ft). Over the last 5 years, 47 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $750,000 on Oct 16, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 6 condos sold at Camino Villas, at a median of $755,625 ($810/sq ft). Over the last 5 years, 48 condos have sold there. The most recent sale was a 2-bedroom, 944 sq ft home that closed at $780,000 on Dec 8, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -2090,6 +2084,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 3574 Caminito El Rincon 103 | 2 / 2 | 944 | 1995 | $780,000 | Dec 8, 2026 |
 | 3504 Caminito El Rincon 5 | 2 / 2 | 944 | 1993 | $750,000 | Oct 16, 2026 |
 | 3544 Caminito El Rincon 46 | 2 / 2 | 944 | 1993 | $761,250 | Sep 28, 2026 |
 | 3504 Caminito El Rincon 2 | 2 / 2 | 944 | 1993 | $750,000 | Aug 14, 2026 |
@@ -2097,7 +2092,6 @@ The most recent closed sales, grouped by bedroom count.
 | 3545 Caminito El Rincon 237 | 2 / 2 | 944 | 1995 | $718,765 | Dec 5, 2025 |
 | 3519 Caminito El Rincon 300 | 2 / 2 | 944 | 1994 | $755,000 | Nov 21, 2025 |
 | 12585 Ruette Alliante 152 | 2 / 2 | 944 | 1997 | $780,000 | Nov 12, 2025 |
-| 3550 Caminito El Rincon 69 | 2 / 2 | 974 | 1993 | $780,000 | Oct 7, 2025 |
 
 Every closed sale over the last 5 years, plotted by close date and price.
 
@@ -2107,9 +2101,9 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 ### What's Your Camino Villas Condo Worth?
 
-- **Median sale price, last 12 months:** $750,000
-- **Average price per sq ft, last 12 months:** $807
-- **Closed in the last 12 months:** 5 sales
+- **Median sale price, last 12 months:** $755,625
+- **Average price per sq ft, last 12 months:** $810
+- **Closed in the last 12 months:** 6 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every Camino Villas sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -2136,7 +2130,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 #### What do Camino Villas condos sell for?
 
-Recent sales at Camino Villas ranged from about $500,000 to $775,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $750K–$775K (median $756K; 4 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at Camino Villas ranged from about $500,000 to $780,000. By size: 1-bedrooms $500K–$565K (median $510K; 3 sales in the last 24 months) and 2-bedrooms $750K–$780K (median $761K; 5 sales in the last 12 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 #### What are the monthly dues at Camino Villas?
 
@@ -2249,19 +2243,19 @@ The Heights sells all three sizes, from about 770 sq ft to over 1,400. Here's wh
 
 #### 1 Bedroom
 
-4 sales · 12 mo
+5 sales · 12 mo
 
 - **Size:** 783–800 sq ft
-- **Median sale price:** $610,000
+- **Median sale price:** $617,000
 - **Price range:** $585K–$640K
 
 #### 2 Bedroom
 
-3 sales · 12 mo
+4 sales · 12 mo
 
 - **Size:** 1,145–1,244 sq ft
-- **Median sale price:** $847,500
-- **Price range:** $800K–$939K
+- **Median sale price:** $823,750
+- **Price range:** $790K–$939K
 
 #### 3 Bedroom
 
@@ -2397,7 +2391,7 @@ Built around a lake with fountains and waterfalls, with no Mello-Roos.
 
 ### The Heights Prices & Sales
 
-In the last 12 months, 9 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 27 homes have sold there. The most recent sale was a 3-bedroom, 1,131 sq ft home that closed at $790,000 on Sep 22, 2026. MLS closed sales as of Dec 9, 2026.
+In the last 12 months, 11 homes sold at The Heights, at a median of $790,000 ($739/sq ft). Over the last 5 years, 28 homes have sold there. The most recent sale was a 2-bedroom, 1,145 sq ft home that closed at $790,000 on Dec 4, 2026. MLS closed sales as of Dec 14, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -2411,6 +2405,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 12360 Carmel Country Rd 103 | 1 / 1 | 783 | 2003 | $617,000 | Dec 4, 2026 |
 | 12360 Carmel Country Rd 303 | 1 / 1 | 800 | 2003 | $600,000 | May 22, 2026 |
 | 12368 Carmel Country Rd 103 | 1 / 1 | 783 | 2003 | $620,000 | Mar 19, 2026 |
 | 12364 Carmel Country Rd 306 | 1 / 1 | 800 | 2003 | $640,000 | Feb 18, 2026 |
@@ -2418,7 +2413,6 @@ The most recent closed sales, grouped by bedroom count.
 | 12360 Carmel Country Rd 105 | 1 / 1 | 783 | 2003 | $678,000 | Jul 8, 2025 |
 | 12368 Carmel Country Rd 306 | 1 / 1 | 800 | 2003 | $650,000 | Mar 17, 2025 |
 | 12360 Carmel Country Rd. B306 | 1 / 1 | 800 | 2003 | $682,000 | May 2, 2024 |
-| 12364 Carmel Country Rd C203 | 1 / 1 | 770 | 2003 | $640,000 | Oct 31, 2023 |
 
 #### 2 Bedroom
 
@@ -2426,6 +2420,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 12362 Carmel Country Rd 201 | 2 / 2 | 1,145 | 2003 | $790,000 | Dec 4, 2026 |
 | 12376 Carmel Country Rd 107 | 2 / 2 | 1,145 | 2003 | $800,000 | May 14, 2026 |
 | 12374 Carmel Country Rd 208 | 2 / 2 | 1,208 | 2003 | $847,500 | Apr 10, 2026 |
 | 12372 Carmel Country Rd 207 | 2 / 2 | 1,244 | 2003 | $939,000 | Dec 30, 2025 |
@@ -2433,7 +2428,6 @@ The most recent closed sales, grouped by bedroom count.
 | 12368 Carmel Country Rd D308 | 2 / 2 | 1,145 | 2003 | $825,000 | Nov 1, 2023 |
 | 12368 Carmel Country Rd D202 | 2 / 2 | 1,145 | 2003 | $830,000 | Aug 21, 2023 |
 | 12366 Carmel Country Rd 207 | 2 / 2 | 1,145 | 2003 | $850,000 | May 24, 2023 |
-| 12372 Carmel Country Rd 208 | 2 / 2 | 1,208 | 2003 | $769,000 | Apr 17, 2023 |
 
 #### 3 Bedroom
 
@@ -2460,7 +2454,7 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 - **Median sale price, last 12 months:** $790,000
 - **Average price per sq ft, last 12 months:** $739
-- **Closed in the last 12 months:** 9 sales
+- **Closed in the last 12 months:** 11 sales
 
 Your unit's value depends on its size, floor, view, parking and updates, not just the community median. I track every The Heights sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
@@ -2487,7 +2481,7 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 
 #### What do homes at The Heights sell for?
 
-Recent sales at The Heights ranged from about $585,000 to $1,079,000. By size: 1-bedrooms $585K–$640K (median $610K; 4 sales in the last 12 months), 2-bedrooms $800K–$939K (median $848K; 3 sales in the last 12 months) and 3-bedrooms $790K–$1.1M (median $915K; 4 sales in the last 24 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
+Recent sales at The Heights ranged from about $585,000 to $1,079,000. By size: 1-bedrooms $585K–$640K (median $617K; 5 sales in the last 12 months), 2-bedrooms $790K–$939K (median $824K; 4 sales in the last 12 months) and 3-bedrooms $790K–$1.1M (median $915K; 4 sales in the last 24 months). Condition, floor level and location in the community explain most of the gap. Ask for a current comparison before you make an offer.
 
 #### What are the monthly dues at The Heights?
 
@@ -2546,7 +2540,7 @@ Source page: https://www.carmelvalleycondos.com/carmel-valley-condo-market-repor
 
 Median sale price, price per square foot, and days on market for Carmel Valley condos and townhomes, tracked year over year.
 
-Updated November 2026 · Attached homes · San Diego 92130
+Updated December 2026 · Attached homes · San Diego 92130
 
 *2026 year to date*
 
@@ -2554,10 +2548,10 @@ Updated November 2026 · Attached homes · San Diego 92130
 
 Figures below cover closed condo and townhome sales in the 92130 zip code, reported in the MLS.
 
-- **Median sale price · 105 sales, Jan 1 – Dec 1, 2026:** $965,000
-- **Average price per sq ft, 2026 year to date:** $813
+- **Median sale price · 112 sales, Jan 1 – Dec 9, 2026:** $972,500
+- **Average price per sq ft, 2026 year to date:** $811
 - **Average days on market, 2026 year to date:** 32 days
-- **Sale price vs. original list, 2026 year to date:** 97.8%
+- **Sale price vs. original list, Jan 1 – Dec 1, 2026:** 97.8%
 
 *2022 – 2026*
 
@@ -2567,26 +2561,26 @@ Closed condo and townhome sales in Carmel Valley San Diego 92130, by calendar ye
 
 | Year | Homes Sold | Median Sale Price | Avg. Price / Sq Ft | Avg. Days on Market | Sale vs. Original List |
 |---|---|---|---|---|---|
-| 2026 (Jan 1 – Dec 1) | 105 | $965,000 | $813 | 32 | 97.8% |
+| 2026 (Jan 1 – Dec 9) | 112 | $972,500 | $811 | 32 | 97.8%* |
 | 2025 | 151 | $970,000 | $815 | 30 | 98.4% |
 | 2024 | 143 | $970,000 | $838 | 19 | 100.0% |
 | 2023 | 139 | $969,000 | $790 | 28 | 100.0% |
 | 2022 | 180 | $942,500 | $799 | 16 | 102.2% |
 
-Condos and townhomes are reported together as attached homes, since listing agents frequently enter a townhome as a condo — or the reverse — in the MLS. Source: closed sales reported in the MLS for zip code 92130, January 3, 2022 – December 1, 2026, compiled by Sez Sezer, Keller Williams Realty. 2026 is year to date.
+Condos and townhomes are reported together as attached homes, since listing agents frequently enter a townhome as a condo — or the reverse — in the MLS. Source: closed sales reported in the MLS for zip code 92130, January 3, 2022 – December 9, 2026, compiled by Sez Sezer, Keller Williams Realty. 2026 is year to date. *Its sale-vs-original-list figure covers sales through December 1.
 
 *What it means*
 
 ### Reading the Carmel Valley Condo Market
 
-- **For Buyers**The median condo and townhome price has moved from $942,500 in 2022 to $965,000 year to date in 2026 — a gain of roughly 2.4% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
+- **For Buyers**The median condo and townhome price has moved from $942,500 in 2022 to $972,500 year to date in 2026 — a gain of roughly 3.2% over five years, far steadier than the swings seen in detached single-family homes over the same stretch. Days on market in 2026 sit at 32, up from the 16-19 day pace of 2022-2024, giving buyers a bit more room to evaluate HOA financials and unit condition before competing.
 - **For Sellers**Price per square foot has held in the high-$700s to low-$800s range every year since 2022, with 2026 pricing right in line with 2025. Units are still selling close to original list price — 97.8% to 100% most years — which means overpricing, not a soft market, is the main thing costing sellers time on market. A well-priced, well-presented condo in an established Carmel Valley community is still moving in roughly a month or less.
 
 ### Market Report FAQ
 
 #### What is the median price for a condo or townhome in Carmel Valley?
 
-The median sale price for Carmel Valley condos and townhomes in 92130 is $965,000 year to date in 2026, based on 105 closed sales, just under the $970,000 median for 2025.
+The median sale price for Carmel Valley condos and townhomes in 92130 is $972,500 year to date in 2026, based on 112 closed sales, just above the $970,000 median for 2025.
 
 #### Why are condos and townhomes reported together?
 

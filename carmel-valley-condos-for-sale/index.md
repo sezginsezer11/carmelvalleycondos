@@ -52,9 +52,9 @@ Condos
 
 Condos
 
-### [The Lakes](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
+### [The Lakes](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
 
-[View listings](https://www.carmelvalley.com/condos-for-sale/the-lakes/)
+[View listings](https://www.carmelvalleycondos.com/the-lakes-condos-for-sale/)
 
 ![Camino Villas community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/camino-villas-condos-carmel-valley.webp)
 
