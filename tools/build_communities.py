@@ -271,7 +271,8 @@ def render_jsonld(c):
     page = {"@context": "https://schema.org", "@type": "WebPage", "@id": url, "url": url, "name": c["seo"]["title"],
             "description": c["seo"]["description"], "inLanguage": "en-US",
             "isPartOf": {"@type": "WebSite", "name": "Carmel Valley Condos", "url": SITE + "/"},
-            "about": {"@id": url + "#place"}, "primaryImageOfPage": SITE + c["hero"]["img"]}
+            "about": {"@id": url + "#place"},
+            "primaryImageOfPage": c["hero"]["img"] if c["hero"]["img"].startswith("http") else SITE + c["hero"]["img"]}
     place = {"@context": "https://schema.org", "@type": "Place", "@id": url + "#place",
              "name": f'{c["name"]}, Carmel Valley',
              "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA",

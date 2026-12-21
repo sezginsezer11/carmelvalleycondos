@@ -44,6 +44,8 @@ PAGES = [
      "Camino Villas: 316-home condo community (built 1993-1997) with a pool, spa and tennis - recent sold prices by bedroom count, monthly dues, Mello-Roos, schools, FAQs."),
     ("/the-heights-townhomes-for-sale/", "Communities",
      "The Heights: gated community built in 2003 on Carmel Country Road with 1- to 3-bedroom homes - recent sold prices by bedroom count, monthly dues, Mello-Roos, schools, FAQs."),
+    ("/pell-place-carmel-valley/", "Communities",
+     "Pell Place: three four-story condo buildings (built 2005-2006) with elevators and a gated garage, between Carmel Valley Middle School and the Recreation Center - recent sold prices by bedroom count, floor plans, monthly dues, Mello-Roos, schools, FAQs."),
     ("/carmel-valley-condo-market-report/", "Guides",
      "Carmel Valley condo and townhome market report: 92130 prices, trends, and what they mean for buyers and sellers."),
     ("/home-value/", "Guides",

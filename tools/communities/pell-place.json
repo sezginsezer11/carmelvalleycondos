@@ -1,0 +1,396 @@
+{
+  "slug": "pell-place",
+  "name": "Pell Place",
+  "path": "/pell-place-carmel-valley/",
+  "type": "condo",
+  "parent_name": "Home",
+  "parent_url": "/",
+  "api_community": "Pell Place",
+  "seo": {
+    "title": "Pell Place Carmel Valley Condos",
+    "description": "Pell Place in Carmel Valley: sold prices by bedroom, floor plans, monthly dues, Mello-Roos, parking and schools, from Sez Sezer.",
+    "jsonld_description": "Pell Place in Carmel Valley, San Diego 92130: three four-story condo buildings built 2005-2006 with elevators and a secured, gated garage, 1- and 2-bedroom floor plans of about 748 to 1,246 sq ft, monthly dues of about $398-$473 in 2025-2026 MLS listings. Represented by Sez Sezer, Keller Williams Realty."
+  },
+  "geo": {
+    "lat": 32.949136,
+    "lng": -117.231247
+  },
+  "boundary": [
+    [
+      32.949926,
+      -117.232284
+    ],
+    [
+      32.949536,
+      -117.232645
+    ],
+    [
+      32.949019,
+      -117.232006
+    ],
+    [
+      32.948717,
+      -117.231645
+    ],
+    [
+      32.94843,
+      -117.230966
+    ],
+    [
+      32.948363,
+      -117.230509
+    ],
+    [
+      32.948411,
+      -117.230165
+    ],
+    [
+      32.949343,
+      -117.230175
+    ],
+    [
+      32.949926,
+      -117.232284
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Carmel Valley &middot; 92130",
+    "h1": "Pell Place Carmel Valley Condos",
+    "lead": "Three four-story condo buildings from 2005&ndash;2006 with elevators and a gated garage, set between two schools and the Carmel Valley Recreation Center. Guided by an agent who has worked in Carmel Valley for more than 11 years.",
+    "img": "https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=jpeg,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg",
+    "alt": "Pell Place condos in Carmel Valley, San Diego",
+    "photo": "carmel-valley/pell-place/pell-place-carmel-valley-01.jpg",
+    "photo_alt": "Pell Place condo community in Carmel Valley, San Diego"
+  },
+  "facts": [
+    {
+      "icon": "price",
+      "value": "$606K&ndash;$1.05M",
+      "label": "Price"
+    },
+    {
+      "icon": "hoa",
+      "value": "$398&ndash;$473/mo",
+      "label": "Monthly Dues"
+    },
+    {
+      "icon": "sqft",
+      "value": "748&ndash;1,246",
+      "label": "Square Feet"
+    },
+    {
+      "icon": "units",
+      "value": "313",
+      "label": "Total Units"
+    },
+    {
+      "icon": "built",
+      "value": "2005&ndash;2006",
+      "label": "Year Built"
+    },
+    {
+      "icon": "mello",
+      "value": "~$366&ndash;$653/yr",
+      "label": "Mello-Roos"
+    },
+    {
+      "icon": "units",
+      "value": "3 &middot; 4 stories",
+      "label": "Buildings"
+    },
+    {
+      "icon": "time",
+      "value": "~2 weeks",
+      "label": "Time to Sell"
+    }
+  ],
+  "location_intro": "Central Carmel Valley on Pell Place, between Carmel Valley Middle School and Solana Pacific Elementary, next to the Carmel Valley Recreation Center and about a quarter mile from Del Mar Highlands Town Center.",
+  "schools": [
+    {
+      "level": "Elementary",
+      "name": "Carmel Del Mar Elementary",
+      "district": "Del Mar Union School District &middot; as listed in MLS; confirm by address"
+    },
+    {
+      "level": "Middle School",
+      "name": "Carmel Valley Middle School",
+      "district": "San Dieguito Union High School District &middot; about 0.15 miles"
+    },
+    {
+      "level": "High School",
+      "name": "Torrey Pines High School",
+      "district": "San Dieguito Union &middot; among California's top-ranked public high schools"
+    },
+    {
+      "level": "High School (Alt.)",
+      "name": "Canyon Crest Academy",
+      "district": "San Dieguito Union &middot; arts &amp; academics magnet"
+    }
+  ],
+  "nearby": [
+    [
+      "Carmel Valley Recreation Center",
+      "~0.1 miles"
+    ],
+    [
+      "Carmel Valley Middle School",
+      "~0.15 miles"
+    ],
+    [
+      "Solana Pacific Elementary",
+      "~0.15 miles"
+    ],
+    [
+      "Del Mar Highlands Town Center",
+      "~0.25 miles"
+    ],
+    [
+      "One Paseo",
+      "~0.35 miles"
+    ],
+    [
+      "Torrey Pines High School",
+      "~0.7 miles"
+    ]
+  ],
+  "glance": {
+    "h2": "What a 1-Bed vs. a 2-Bed Actually Costs",
+    "lede": "Pell Place has 1- and 2-bedroom condos. Here's what each has sold for recently: the last 12 months, or a longer window where fewer than three sold.",
+    "cards": [
+      {
+        "beds": 1,
+        "count": "5 sales &middot; 12 mo",
+        "size": "748 sq ft",
+        "median": "$637,000",
+        "range": "$628K&ndash;$669K"
+      },
+      {
+        "beds": 2,
+        "count": "3 sales &middot; 12 mo",
+        "size": "1,020&ndash;1,052 sq ft",
+        "median": "$818,000",
+        "range": "$804K&ndash;$830K"
+      }
+    ],
+    "ratio": "Over the last 5 years, 31 two-bedrooms and 21 one-bedrooms sold here, so there are recent sales to compare for either size."
+  },
+  "life": {
+    "lead": "Pell Place is three four-story condo buildings at 3857, 3877 and 3887 Pell Place, built in 2005&ndash;2006. Recent MLS listings describe elevators, a secured gated garage with assigned spaces, a fitness center, a landscaped courtyard, a BBQ area, a dog run, a putting green and EV charging. To see what is on the market right now, browse <a href=\"https://www.carmelvalley.com/condos-for-sale/pell-place/\">Pell Place condos for sale</a>.",
+    "reasons": [
+      [
+        "Elevators and garage parking.",
+        "The buildings have elevators, and parking is in a secured, gated garage, according to recent MLS listings."
+      ],
+      [
+        "Newer buildings.",
+        "Built in 2005&ndash;2006, Pell Place is newer than nearby Carmel Pointe (2001&ndash;2002) and Arborlake (1986&ndash;1989)."
+      ],
+      [
+        "Walk to school and the park.",
+        "Carmel Valley Middle School, Solana Pacific Elementary and the Recreation Center are all within about 0.15 miles."
+      ]
+    ]
+  },
+  "hoa": {
+    "h2": "Pell Place Monthly Dues &amp; Amenities",
+    "intro": "One monthly fee covers common-area upkeep and the gated community, according to recent MLS listings.",
+    "fee": "$398&ndash;$473",
+    "fee_note": "2025&ndash;2026 MLS listings show $398&ndash;$473. The 2026 sales listed about $431&ndash;$432 for 1-bedrooms and $434&ndash;$473 for 2-bedrooms. Confirm the current fee for a specific unit.",
+    "amenities": [
+      [
+        "gate",
+        "Gated community &amp; elevators"
+      ],
+      [
+        "garage",
+        "Secured garage with EV charging"
+      ],
+      [
+        "gym",
+        "Fitness center"
+      ],
+      [
+        "trees",
+        "Landscaped courtyard"
+      ],
+      [
+        "bbq",
+        "BBQ area"
+      ],
+      [
+        "path",
+        "Dog run &amp; putting green"
+      ]
+    ],
+    "also": "common-area maintenance and the gated entry. Ask for the current budget to see exactly what the fee includes.",
+    "compare": [
+      [
+        "The Lakes",
+        "$560&ndash;$599/mo",
+        100,
+        false
+      ],
+      [
+        "The Heights",
+        "$392&ndash;$485/mo",
+        81,
+        false
+      ],
+      [
+        "Pell Place",
+        "$398&ndash;$473/mo",
+        79,
+        true
+      ],
+      [
+        "Arborlake",
+        "$450&ndash;$460/mo",
+        77,
+        false
+      ],
+      [
+        "Camino Villas",
+        "$375&ndash;$450/mo",
+        75,
+        false
+      ],
+      [
+        "Carmel Pointe",
+        "$340&ndash;$433/mo",
+        72,
+        false
+      ],
+      [
+        "Del Mar Villas",
+        "$330&ndash;$370/mo",
+        62,
+        false
+      ]
+    ],
+    "compare_note": "Ranges are from 2025&ndash;2026 MLS listings. Bars compare the top of each range.",
+    "compare_h3": "How the Monthly Dues Compare"
+  },
+  "similar": {
+    "h2": "Other Carmel Valley Condo Communities",
+    "intro": "Worth comparing if you're weighing Pell Place's newer, elevator buildings against the condos around it.",
+    "cards": [
+      {
+        "href": "/carmel-pointe-carmel-valley/",
+        "img": "/images/carmel-pointe-condos-carmel-valley.jpg",
+        "alt": "Carmel Pointe condo community in Carmel Valley, San Diego",
+        "name": "Carmel Pointe",
+        "meta": "HOA $340&ndash;$433/mo &middot; Built 2001&ndash;2002",
+        "desc": "About a quarter mile away, with underground and garage parking and a fee that includes water, sewer and trash.",
+        "cta": "Carmel Pointe Carmel Valley condos"
+      },
+      {
+        "href": "/the-heights-townhomes-for-sale/",
+        "img": "/images/the-heights-townhomes-carmel-valley.webp",
+        "alt": "The Heights community in Carmel Valley, San Diego",
+        "name": "The Heights",
+        "meta": "HOA $392&ndash;$485/mo &middot; Built 2003",
+        "desc": "A gated community of 1- to 3-bedroom homes nearby, for buyers who need a third bedroom.",
+        "cta": "The Heights Carmel Valley homes"
+      },
+      {
+        "href": "/del-mar-villas-carmel-valley/",
+        "img": "/images/del-mar-villas-condos-carmel-valley.webp",
+        "alt": "Del Mar Villas condos in Carmel Valley",
+        "name": "Del Mar Villas",
+        "meta": "HOA $330&ndash;$370/mo",
+        "desc": "Single-level 1- and 2-bedrooms near the same schools, at a lower monthly fee.",
+        "cta": "Del Mar Villas homes"
+      },
+      {
+        "href": "/arborlake-carmel-valley/",
+        "img": "/images/arborlake-condos-carmel-valley.jpg",
+        "alt": "Arborlake condo community in Carmel Valley, San Diego",
+        "name": "Arborlake",
+        "meta": "HOA $450&ndash;$460/mo &middot; Built 1986&ndash;1989",
+        "desc": "Older buildings and carport parking, set around a central lake with fountains and waterfalls.",
+        "cta": "Arborlake condos"
+      },
+      {
+        "href": "https://www.carmelvalley.com/townhomes-for-sale/elysian/",
+        "img": "",
+        "alt": "",
+        "name": "Elysian",
+        "meta": "Townhomes &middot; next door",
+        "desc": "For buyers who want a multi-level townhome instead of a single-level condo.",
+        "cta": "Elysian townhomes in Carmel Valley"
+      }
+    ]
+  },
+  "analysis": null,
+  "fit": {
+    "good": [
+      [
+        "Buyers Who Want an Elevator",
+        "The buildings have elevators and a secured, gated garage."
+      ],
+      [
+        "Walkers",
+        "The Recreation Center, two schools and Del Mar Highlands Town Center are all within about a quarter mile."
+      ],
+      [
+        "First-Time Buyers",
+        "1-bedrooms are the lowest-priced way into these 2005&ndash;2006 buildings, and enough sell each year to compare."
+      ]
+    ],
+    "weigh": [
+      [
+        "Mello-Roos on some units",
+        "Several 2025&ndash;2026 listings show about $366&ndash;$653 a year; others show none. Check the tax bill for the unit."
+      ],
+      [
+        "Shared garage, not a private one",
+        "Parking is assigned spaces in the gated garage. Ask how many spaces come with a specific unit."
+      ],
+      [
+        "No 3-bedroom plans",
+        "The largest homes sold here are about 1,246 sq ft with 2 bedrooms."
+      ],
+      [
+        "Four-story buildings",
+        "Most units have neighbors above or below. Ask about the floor and which way it faces."
+      ]
+    ]
+  },
+  "faq_h2": "Pell Place Carmel Valley FAQs",
+  "faq": [
+    {
+      "q": "What is the price range for Pell Place condos?",
+      "a": "<p>Over the last 5 years, Pell Place 1-bedrooms sold for about $606,000 to $775,000 and 2-bedrooms for about $690,000 to $1,050,000.</p>"
+    },
+    {
+      "q": "What are the monthly dues at Pell Place?",
+      "a": "<p>2025&ndash;2026 MLS listings show $398&ndash;$473 a month. The 2026 sales listed about $431&ndash;$432 for 1-bedrooms and $434&ndash;$473 for 2-bedrooms. Listings say the fee covers common-area maintenance and the gated community. Confirm the current fee for a specific unit.</p>"
+    },
+    {
+      "q": "Does Pell Place have Mello-Roos?",
+      "a": "<p>Some units do. Several 2025&ndash;2026 MLS listings show a Mello-Roos (CFD) amount of about $366&ndash;$653 a year, and others show none. Check the tax bill for the specific unit before you make an offer.</p>"
+    },
+    {
+      "q": "What floor plans does Pell Place have?",
+      "a": "<p>MLS sales show 1-bedroom, 1-bath condos of about 748 and 900 sq ft, and 2-bedroom, 2-bath condos of about 1,020, 1,052 and 1,246 sq ft. There are no 3-bedroom plans.</p>"
+    },
+    {
+      "q": "Does Pell Place have elevators and garage parking?",
+      "a": "<p>Yes. Recent MLS listings describe elevators in the buildings and parking in a secured, gated garage with assigned spaces. The number of spaces can differ by unit, so ask what comes with the one you're considering.</p>"
+    },
+    {
+      "q": "Which schools serve Pell Place?",
+      "a": "<p>MLS listings name Carmel Del Mar Elementary (Del Mar Union School District), Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union High School District). Solana Pacific Elementary, in the Solana Beach School District, is next door, and some sources list it for Pell Place instead. Confirm the assigned schools by address with each district.</p>"
+    },
+    {
+      "q": "How quickly do Pell Place condos sell?",
+      "a": "<p>About 10 condos a year sold at Pell Place over the last 5 years, with a median of about 2 weeks on the market.</p>"
+    },
+    {
+      "q": "How does Pell Place compare to Carmel Pointe?",
+      "a": "<p>Pell Place (2005&ndash;2006, 313 units) has elevators and a gated garage, with monthly dues of about $398&ndash;$473. Carmel Pointe (2001&ndash;2002, 200 units), about a quarter mile away, has underground and garage parking and a lower fee of about $340&ndash;$433 that also covers water, sewer and trash.</p>"
+    }
+  ],
+  "contact_lead": "Whether you're buying your first condo or selling at Pell Place, let's talk it through. Straight answers from someone who knows Carmel Valley's condo communities.",
+  "photos": []
+}

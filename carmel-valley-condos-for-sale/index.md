@@ -48,6 +48,14 @@ Condos
 
 [View listings](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
 
+![Pell Place community in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
+
+Condos
+
+### [Pell Place](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
+[See Pell Place condos](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
 ![The Lakes community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-lakes-condos-carmel-valley.jpg)
 
 Condos

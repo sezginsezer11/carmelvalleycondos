@@ -113,7 +113,7 @@ Where most of Carmel Valley's condos and townhomes are. These communities sit be
 - **Montemar** — 118 homes
 - **Palermo** — 188 homes
 - **Pelagos** — 99 homes
-- **Pell Place** — 317 homes
+- [Pell Place](https://www.carmelvalleycondos.com/pell-place-carmel-valley/) — **Pell Place** — 317 homes
 - **Stone Canyon** — 99 homes
 - **Sunstream** — 260 homes
 - **The Groves** — 173 homes
