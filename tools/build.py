@@ -39,6 +39,7 @@ NAV = [("/", "All Communities"), ("/carmel-valley-condos-for-sale/", "Condos"),
        ("/home-value/", "Home Value")]
 GUIDES = [("/arborlake-carmel-valley/", "Arborlake"), ("/camino-villas-condos-for-sale/", "Camino Villas"),
           ("/carmel-pointe-carmel-valley/", "Carmel Pointe"), ("/del-mar-villas-carmel-valley/", "Del Mar Villas"),
+          ("/east-bluff-carmel-valley/", "East Bluff"),
           ("/pell-place-carmel-valley/", "Pell Place"),
           ("/the-heights-townhomes-for-sale/", "The Heights"), ("/the-lakes-condos-for-sale/", "The Lakes")]
 # same headshot as the other sites (more room above the head in the round crop); ?v= is a content hash so caches refresh

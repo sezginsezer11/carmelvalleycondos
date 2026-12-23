@@ -56,6 +56,14 @@ Condos
 
 [See Pell Place condos](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
 
+![East Bluff community in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/east-bluff/east-bluff-carmel-valley-05.jpg)
+
+Condos & townhomes
+
+### [East Bluff](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/)
+
+[See East Bluff homes](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/)
+
 ![The Lakes community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-lakes-condos-carmel-valley.jpg)
 
 Condos

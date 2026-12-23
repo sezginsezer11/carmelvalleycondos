@@ -1,0 +1,475 @@
+{
+  "slug": "east-bluff",
+  "name": "East Bluff",
+  "path": "/east-bluff-carmel-valley/",
+  "type": "mixed",
+  "parent_name": "Home",
+  "parent_url": "/",
+  "api_community": "East Bluff",
+  "seo": {
+    "title": "East Bluff Carmel Valley Townhomes and Condos",
+    "description": "East Bluff in Carmel Valley: sold prices by bedroom, floor plans, monthly dues, Mello-Roos, pools, garages and schools, from Sez Sezer.",
+    "jsonld_description": "East Bluff in Carmel Valley, San Diego 92130: 306 condos and townhomes built 1985-1988 on Voyager, Seahorn and Fallon Circles and Candela Place, with 2- and 3-bedroom plans of about 942 to 1,668 sq ft, community pools and spas, and monthly dues of about $478-$678 in 2025-2026 MLS listings. Represented by Sez Sezer, Keller Williams Realty."
+  },
+  "geo": {
+    "lat": 32.953067,
+    "lng": -117.239087
+  },
+  "boundary": [
+    [
+      32.95506,
+      -117.236527
+    ],
+    [
+      32.954703,
+      -117.236765
+    ],
+    [
+      32.954305,
+      -117.237357
+    ],
+    [
+      32.954152,
+      -117.237906
+    ],
+    [
+      32.954127,
+      -117.238296
+    ],
+    [
+      32.954286,
+      -117.23937
+    ],
+    [
+      32.95429,
+      -117.239809
+    ],
+    [
+      32.954094,
+      -117.240568
+    ],
+    [
+      32.953284,
+      -117.24018
+    ],
+    [
+      32.953188,
+      -117.240357
+    ],
+    [
+      32.952943,
+      -117.24117
+    ],
+    [
+      32.952873,
+      -117.242444
+    ],
+    [
+      32.952956,
+      -117.242949
+    ],
+    [
+      32.952908,
+      -117.243537
+    ],
+    [
+      32.951726,
+      -117.243454
+    ],
+    [
+      32.950592,
+      -117.242829
+    ],
+    [
+      32.953044,
+      -117.236507
+    ],
+    [
+      32.953823,
+      -117.234567
+    ],
+    [
+      32.953933,
+      -117.234364
+    ],
+    [
+      32.954938,
+      -117.234509
+    ],
+    [
+      32.955359,
+      -117.234539
+    ],
+    [
+      32.955258,
+      -117.234913
+    ],
+    [
+      32.95532,
+      -117.235294
+    ],
+    [
+      32.955263,
+      -117.235532
+    ],
+    [
+      32.955242,
+      -117.235878
+    ],
+    [
+      32.95506,
+      -117.236527
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Carmel Valley &middot; 92130",
+    "h1": "East Bluff Carmel Valley Townhomes &amp; Condos",
+    "lead": "306 single-level homes and two-story townhomes from 1985&ndash;1988, set around community pools and spas, next to Solana Highlands Elementary and a short walk from One Paseo. Guided by an agent who has worked in Carmel Valley for more than 11 years.",
+    "img": "https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=jpeg,quality=80,metadata=keep/carmel-valley/east-bluff/east-bluff-carmel-valley-05.jpg",
+    "alt": "East Bluff homes in Carmel Valley, San Diego",
+    "photo": "carmel-valley/east-bluff/east-bluff-carmel-valley-05.jpg",
+    "photo_alt": "East Bluff condo and townhome community in Carmel Valley, San Diego"
+  },
+  "facts": [
+    {
+      "icon": "price",
+      "value": "$712K&ndash;$1.49M",
+      "label": "Price"
+    },
+    {
+      "icon": "hoa",
+      "value": "$478&ndash;$678/mo",
+      "label": "Monthly Dues"
+    },
+    {
+      "icon": "sqft",
+      "value": "942&ndash;1,668",
+      "label": "Square Feet"
+    },
+    {
+      "icon": "units",
+      "value": "306",
+      "label": "Total Homes"
+    },
+    {
+      "icon": "built",
+      "value": "1985&ndash;1988",
+      "label": "Year Built"
+    },
+    {
+      "icon": "mello",
+      "value": "$0 in MLS",
+      "label": "Mello-Roos"
+    },
+    {
+      "icon": "sqft",
+      "value": "2&ndash;3",
+      "label": "Bedrooms"
+    },
+    {
+      "icon": "time",
+      "value": "~1 week",
+      "label": "Time to Sell"
+    }
+  ],
+  "location_intro": "Northwest Carmel Valley, just north of Del Mar Heights Road, with Solana Highlands Elementary and Solana Highlands Park at its edge and One Paseo about 0.2 miles away.",
+  "schools": [
+    {
+      "level": "Elementary",
+      "name": "Solana Highlands Elementary",
+      "district": "Solana Beach School District &middot; about 0.1 miles; confirm by address"
+    },
+    {
+      "level": "Middle School",
+      "name": "Carmel Valley Middle School",
+      "district": "San Dieguito Union High School District &middot; as listed in MLS"
+    },
+    {
+      "level": "High School",
+      "name": "San Dieguito High School Academy",
+      "district": "San Dieguito Union &middot; as listed in MLS; confirm by address"
+    },
+    {
+      "level": "Nearby High School",
+      "name": "Torrey Pines High School",
+      "district": "San Dieguito Union &middot; about 0.9 miles"
+    }
+  ],
+  "nearby": [
+    [
+      "Solana Highlands Elementary",
+      "~0.1 miles"
+    ],
+    [
+      "Solana Highlands Park",
+      "~0.2 miles"
+    ],
+    [
+      "One Paseo",
+      "~0.2 miles"
+    ],
+    [
+      "Del Mar Highlands Town Center",
+      "~0.4 miles"
+    ],
+    [
+      "Carmel Valley Recreation Center",
+      "~0.4 miles"
+    ],
+    [
+      "Carmel Valley Middle School",
+      "~0.6 miles"
+    ],
+    [
+      "Torrey Pines High School",
+      "~0.9 miles"
+    ]
+  ],
+  "glance": {
+    "h2": "What a 2-Bed vs. a 3-Bed Actually Costs",
+    "lede": "East Bluff has 2- and 3-bedroom homes. Here's what each has sold for recently: the last 12 months, or a longer window where fewer than three sold.",
+    "cards": [
+      {
+        "beds": 2,
+        "count": "",
+        "size": "942&ndash;1,401 sq ft",
+        "median": "",
+        "range": ""
+      },
+      {
+        "beds": 3,
+        "count": "",
+        "size": "1,602&ndash;1,668 sq ft",
+        "median": "",
+        "range": ""
+      }
+    ],
+    "ratio": "Over the last 5 years, 28 two-bedrooms and 11 three-bedrooms sold here, so there are recent sales to compare for either size."
+  },
+  "life": {
+    "lead": "East Bluff is 306 homes on Voyager Circle, Seahorn Circle, Fallon Circle and part of Candela Place, built in 1985&ndash;1988. MLS lists them as a mix of condos and townhomes: some are single-level, others are two-story townhomes, and several recent listings describe end units with one shared wall. Recent listings also describe two community pools with spas, walking paths, green space and two-car garages. To see what is on the market right now, browse <a href=\"https://www.carmelvalley.com/condos-for-sale/east-bluff/\">East Bluff condos for sale</a>.",
+    "reasons": [
+      [
+        "Garage parking.",
+        "Recent MLS listings describe two-car garages, and several are attached with direct access to the home."
+      ],
+      [
+        "Next to the school and park.",
+        "Solana Highlands Elementary and Solana Highlands Park sit at the edge of the community, about 0.1&ndash;0.2 miles away."
+      ],
+      [
+        "Walk to One Paseo.",
+        "One Paseo is about 0.2 miles away and Del Mar Highlands Town Center about 0.4 miles."
+      ]
+    ]
+  },
+  "hoa": {
+    "h2": "East Bluff Monthly Dues &amp; Amenities",
+    "intro": "Recent MLS listings show a main monthly fee for the East Bluff Community Association, and many also list a second, smaller fee.",
+    "fee": "$478&ndash;$678",
+    "fee_note": "2025&ndash;2026 MLS listings show a main fee of $478&ndash;$678 a month, and many also list a second fee of about $45&ndash;$56 a month. The fee differs by home. Confirm both current fees for a specific unit.",
+    "amenities": [
+      [
+        "pool",
+        "Two community pools"
+      ],
+      [
+        "spa",
+        "Spas"
+      ],
+      [
+        "path",
+        "Walking paths"
+      ],
+      [
+        "trees",
+        "Green space"
+      ],
+      [
+        "garage",
+        "Two-car garages"
+      ]
+    ],
+    "also": "one 2026 listing says the fee covers front-yard upkeep, trash, and the pool and spa. Ask for the current budget to see exactly what the fee includes.",
+    "compare": [
+      [
+        "East Bluff",
+        "$478&ndash;$678/mo",
+        100,
+        true
+      ],
+      [
+        "The Lakes",
+        "$560&ndash;$599/mo",
+        88,
+        false
+      ],
+      [
+        "The Heights",
+        "$392&ndash;$485/mo",
+        72,
+        false
+      ],
+      [
+        "Pell Place",
+        "$398&ndash;$473/mo",
+        70,
+        false
+      ],
+      [
+        "Arborlake",
+        "$450&ndash;$460/mo",
+        68,
+        false
+      ],
+      [
+        "Camino Villas",
+        "$375&ndash;$450/mo",
+        66,
+        false
+      ],
+      [
+        "Carmel Pointe",
+        "$340&ndash;$433/mo",
+        64,
+        false
+      ],
+      [
+        "Del Mar Villas",
+        "$330&ndash;$370/mo",
+        55,
+        false
+      ]
+    ],
+    "compare_note": "Ranges are from 2025&ndash;2026 MLS listings. East Bluff shows the main fee only. Bars compare the top of each range.",
+    "compare_h3": "How the Monthly Dues Compare"
+  },
+  "similar": {
+    "h2": "Other Carmel Valley Condo Communities",
+    "intro": "Worth comparing if you're weighing East Bluff's garages and 3-bedroom plans against the condos around it.",
+    "cards": [
+      {
+        "href": "/pell-place-carmel-valley/",
+        "img": "https://photos.liveincarmelvalley.com/cdn-cgi/image/width=640,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg",
+        "alt": "Pell Place condo community in Carmel Valley, San Diego",
+        "name": "Pell Place",
+        "meta": "Dues $398&ndash;$473/mo &middot; Built 2005&ndash;2006",
+        "desc": "About half a mile away: newer elevator buildings with 1- and 2-bedrooms and a gated garage.",
+        "cta": "Pell Place Carmel Valley condos"
+      },
+      {
+        "href": "/carmel-pointe-carmel-valley/",
+        "img": "/images/carmel-pointe-condos-carmel-valley.jpg",
+        "alt": "Carmel Pointe condo community in Carmel Valley, San Diego",
+        "name": "Carmel Pointe",
+        "meta": "Dues $340&ndash;$433/mo &middot; Built 2001&ndash;2002",
+        "desc": "Lower dues and garage parking, with a fee that includes water, sewer and trash.",
+        "cta": "Carmel Pointe Carmel Valley condos"
+      },
+      {
+        "href": "/camino-villas-condos-for-sale/",
+        "img": "/images/camino-villas-condos-carmel-valley.webp",
+        "alt": "Camino Villas condo community in Carmel Valley, San Diego",
+        "name": "Camino Villas",
+        "meta": "Dues $375&ndash;$450/mo &middot; Built 1993&ndash;1997",
+        "desc": "A 316-home community from the mid-1990s with a pool, spa and tennis courts.",
+        "cta": "Camino Villas condos"
+      },
+      {
+        "href": "/arborlake-carmel-valley/",
+        "img": "/images/arborlake-condos-carmel-valley.jpg",
+        "alt": "Arborlake condo community in Carmel Valley, San Diego",
+        "name": "Arborlake",
+        "meta": "Dues $450&ndash;$460/mo &middot; Built 1986&ndash;1989",
+        "desc": "Built in the same years as East Bluff, set around a lake with fountains and waterfalls.",
+        "cta": "Arborlake condos"
+      },
+      {
+        "href": "https://www.carmelvalley.com/condos-for-sale/martinique/",
+        "img": "",
+        "alt": "",
+        "name": "Martinique",
+        "meta": "Condos &middot; about 0.3 miles away",
+        "desc": "A smaller condo community of 116 homes close to East Bluff.",
+        "cta": "Martinique condos in Carmel Valley"
+      }
+    ]
+  },
+  "analysis": null,
+  "fit": {
+    "good": [
+      [
+        "Buyers Who Want a Garage",
+        "Recent listings describe two-car garages, several attached with direct access."
+      ],
+      [
+        "Buyers Who Need a Third Bedroom",
+        "3-bedroom plans of about 1,602&ndash;1,668 sq ft sold here in each of the last 5 years."
+      ],
+      [
+        "Walkers",
+        "Solana Highlands Elementary, Solana Highlands Park and One Paseo are each within about a quarter mile."
+      ]
+    ],
+    "weigh": [
+      [
+        "Higher monthly dues",
+        "The main fee of $478&ndash;$678 is the highest of the guides on this site, and many listings add a second fee of about $45&ndash;$56."
+      ],
+      [
+        "1980s construction",
+        "Built 1985&ndash;1988. Ask about the age of the roof, windows, plumbing and heating and cooling for a specific home."
+      ],
+      [
+        "Two kinds of homes",
+        "MLS lists some homes as condos and some as townhomes. Ask whether a home is single-level or two-story and how many walls it shares."
+      ],
+      [
+        "Check the school assignment",
+        "MLS lists San Dieguito High School Academy, while Torrey Pines High School is closer. Confirm the schools by address with each district."
+      ]
+    ]
+  },
+  "faq_h2": "East Bluff Carmel Valley FAQs",
+  "faq": [
+    {
+      "q": "What is the price range for East Bluff homes?",
+      "a": "<p>Rebuilt from recent sales.</p>"
+    },
+    {
+      "q": "What are the monthly dues at East Bluff?",
+      "a": "<p>2025&ndash;2026 MLS listings show a main fee of $478&ndash;$678 a month, and many also list a second fee of about $45&ndash;$56 a month. One 2026 listing says the fee covers front-yard upkeep, trash, and the pool and spa. Confirm both current fees for a specific home.</p>"
+    },
+    {
+      "q": "Does East Bluff have Mello-Roos?",
+      "a": "<p>2025&ndash;2026 MLS listings that report it show $0 in Mello-Roos (CFD) for East Bluff homes. Check the tax bill for the specific home before you make an offer.</p>"
+    },
+    {
+      "q": "What floor plans does East Bluff have?",
+      "a": "<p>MLS sales show 2-bedroom, 2-bath homes of about 942, 1,097 and 1,240 sq ft, 2-bedroom, 2.5-bath townhomes of about 1,401 sq ft, and 3-bedroom homes of about 1,602 and 1,668 sq ft. Some are single-level and some are two-story.</p>"
+    },
+    {
+      "q": "Are East Bluff homes condos or townhomes?",
+      "a": "<p>Both. MLS lists about 6 in 10 recent East Bluff sales as condominiums and the rest as townhouses, all in one community. Several listings describe end units with one shared wall. Ask how a specific home is set up and how many walls it shares.</p>"
+    },
+    {
+      "q": "Does East Bluff have pools and garages?",
+      "a": "<p>Yes. Recent MLS listings describe two community pools with spas, walking paths and green space, and two-car garages. Several listings describe the garage as attached, with direct access to the home.</p>"
+    },
+    {
+      "q": "Which schools serve East Bluff?",
+      "a": "<p>Solana Highlands Elementary, in the Solana Beach School District, is at the edge of the community. MLS listings name Carmel Valley Middle School and San Dieguito High School Academy (San Dieguito Union High School District), and Torrey Pines High School is about 0.9 miles away. Confirm the assigned schools by address with each district.</p>"
+    },
+    {
+      "q": "How quickly do East Bluff homes sell?",
+      "a": "<p>About 8 homes a year sold at East Bluff over the last 5 years, with a median of about 8 days on the market.</p>"
+    },
+    {
+      "q": "How does East Bluff compare to Pell Place?",
+      "a": "<p>East Bluff (1985&ndash;1988, 306 homes) has 2- and 3-bedroom single-level homes and townhomes with two-car garages and community pools, and monthly dues of about $478&ndash;$678. <a href=\"/pell-place-carmel-valley/\">Pell Place</a> (2005&ndash;2006, 313 units), about half a mile away, has 1- and 2-bedroom condos in elevator buildings with a gated garage, and lower dues of about $398&ndash;$473.</p>"
+    }
+  ],
+  "contact_lead": "Whether you're buying or selling at East Bluff, let's talk it through. Straight answers from someone who knows Carmel Valley's condo and townhome communities.",
+  "seller_copy": "Your home's value depends on its plan, whether it's single-level or two-story, its garage, where it sits in the community and its updates, not just the community median. I track every East Bluff sale and can tell you what yours would likely sell for today, with the comps to back it up.",
+  "photos": []
+}

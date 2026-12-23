@@ -205,7 +205,9 @@ def main():
     gt = []
     for f in sorted(glob.glob(os.path.join(ROOT, "tools", "communities", "*.json"))):
         c = json.load(open(f, encoding="utf-8"))
-        fx = {x["icon"]: html.unescape(x["value"]) for x in c.get("facts", [])}
+        fx = {}
+        for x in c.get("facts", []):   # first fact of each icon wins (Pell Place has two "units" facts)
+            fx.setdefault(x["icon"], html.unescape(x["value"]))
         kind = {"condo": "condos", "town": "townhomes"}.get(c.get("type"), "homes")
         line = " &middot; ".join(v for v in [f'{fx["units"]} {kind}' if "units" in fx else "", f'built {fx["built"]}' if "built" in fx else ""] if v)
         hp, alt = c["hero"].get("photo"), c["hero"].get("photo_alt", c["hero"]["alt"])

@@ -19,6 +19,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Camino Villas Condos for Sale](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/index.md): Camino Villas: 316-home condo community (built 1993-1997) with a pool, spa and tennis - recent sold prices by bedroom count, monthly dues, Mello-Roos, schools, FAQs.
 - [The Heights Townhomes for Sale](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/index.md): The Heights: gated community built in 2003 on Carmel Country Road with 1- to 3-bedroom homes - recent sold prices by bedroom count, monthly dues, Mello-Roos, schools, FAQs.
 - [Pell Place Carmel Valley Condos](https://www.carmelvalleycondos.com/pell-place-carmel-valley/index.md): Pell Place: three four-story condo buildings (built 2005-2006) with elevators and a gated garage, between Carmel Valley Middle School and the Recreation Center - recent sold prices by bedroom count, floor plans, monthly dues, Mello-Roos, schools, FAQs.
+- [East Bluff Carmel Valley Townhomes and Condos](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/index.md): East Bluff: 306 condos and townhomes (built 1985-1988) next to Solana Highlands Elementary, with community pools and spas and two-car garages - recent sold prices by bedroom count, floor plans, monthly dues, Mello-Roos, schools, FAQs.
 
 ## Guides
 
@@ -37,6 +38,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Camino Villas Condos for Sale - FAQs](https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/index.md): 8 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/camino-villas-condos-for-sale/).
 - [The Heights Townhomes for Sale - FAQs](https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/index.md): 8 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/the-heights-townhomes-for-sale/).
 - [Pell Place Carmel Valley Condos - FAQs](https://www.carmelvalleycondos.com/pell-place-carmel-valley/index.md): 8 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/pell-place-carmel-valley/).
+- [East Bluff Carmel Valley Townhomes and Condos - FAQs](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/index.md): 9 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/east-bluff-carmel-valley/).
 - [Carmel Valley Condo & Townhome Market Report - FAQs](https://www.carmelvalleycondos.com/carmel-valley-condo-market-report/index.md): 4 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/carmel-valley-condo-market-report/).
 - [What's My Carmel Valley Condo Worth? - FAQs](https://www.carmelvalleycondos.com/home-value/index.md): 4 questions and answers (the FAQ section near the end of https://www.carmelvalleycondos.com/home-value/).
 

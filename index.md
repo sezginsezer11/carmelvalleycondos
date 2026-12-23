@@ -46,6 +46,12 @@ Del Mar Villas
 
 [216 condos · built 1990](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/)
 
+![East Bluff condo and townhome community in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/east-bluff/east-bluff-carmel-valley-05.jpg)
+
+East Bluff
+
+[306 homes · built 1985–1988](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/)
+
 ![Pell Place condo community in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
 
 Pell Place
@@ -89,7 +95,7 @@ Each area has its own feel, prices and mix of homes. Start with the area, then c
 The northern half of central Carmel Valley, above Del Mar Heights Road. Its condo and townhome communities sit among single-family neighborhoods, a short drive from the Del Mar coast and Torrey Pines.
 
 - **Cambria** — 235 homes
-- **East Bluff** — 306 homes
+- [East Bluff](https://www.carmelvalleycondos.com/east-bluff-carmel-valley/) — **East Bluff** — 306 homes
 - **Martinique** — 116 homes
 - **Pacifica** — 192 homes
 - **Palmilla** — 92 homes
