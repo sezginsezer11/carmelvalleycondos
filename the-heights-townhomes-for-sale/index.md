@@ -180,6 +180,16 @@ Built around the same time, with underground garage parking and 1- to 3-bedroom 
 
 [Carmel Pointe condos for sale →](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
 
+![Pell Place condos in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
+
+### Pell Place
+
+HOA $398–$473/mo · Built 2005–2006
+
+Nearby 1- and 2-bedroom condos in three four-story buildings with elevators and a gated garage.
+
+[Pell Place homes →](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
 ![Del Mar Villas condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/del-mar-villas-condos-carmel-valley.webp)
 
 ### Del Mar Villas

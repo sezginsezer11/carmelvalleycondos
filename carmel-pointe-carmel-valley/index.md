@@ -152,6 +152,16 @@ Right next door, built around a central lake with fountains and waterfalls. Olde
 
 [Arborlake condos for sale →](https://www.carmelvalleycondos.com/arborlake-carmel-valley/)
 
+![Pell Place condos in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
+
+### Pell Place
+
+HOA $398–$473/mo · Built 2005–2006
+
+About a quarter mile away and a few years newer, with elevators and a gated garage in three four-story buildings.
+
+[Pell Place Carmel Valley condos →](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
 ![The Lakes condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/the-lakes-condos-carmel-valley.jpg)
 
 ### The Lakes

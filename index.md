@@ -46,6 +46,12 @@ Del Mar Villas
 
 [216 condos · built 1990](https://www.carmelvalleycondos.com/del-mar-villas-carmel-valley/)
 
+![Pell Place condo community in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
+
+Pell Place
+
+[313 condos · built 2005–2006](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
 ![Palm-lined entry drive at The Heights in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=80,metadata=keep/carmel-valley/the-heights/the-heights-carmel-valley-08.jpg)
 
 The Heights
@@ -93,7 +99,7 @@ The northern half of central Carmel Valley, above Del Mar Heights Road. Its cond
 
 ### South of Del Mar Heights Road
 
-23 communities · 4,183 homes
+23 communities · 4,179 homes
 
 Where most of Carmel Valley's condos and townhomes are. These communities sit below Del Mar Heights Road, close to the shopping, offices and freeway access (I-5 and SR-56) in the center of Carmel Valley, with the widest range of sizes and prices.
 
@@ -113,7 +119,7 @@ Where most of Carmel Valley's condos and townhomes are. These communities sit be
 - **Montemar** — 118 homes
 - **Palermo** — 188 homes
 - **Pelagos** — 99 homes
-- [Pell Place](https://www.carmelvalleycondos.com/pell-place-carmel-valley/) — **Pell Place** — 317 homes
+- [Pell Place](https://www.carmelvalleycondos.com/pell-place-carmel-valley/) — **Pell Place** — 313 homes
 - **Stone Canyon** — 99 homes
 - **Sunstream** — 260 homes
 - **The Groves** — 173 homes
@@ -185,7 +191,7 @@ South of Del Mar Heights Road. It has 23 of the 41 condo and townhome communitie
 
 ### What are the largest condo communities in Carmel Valley?
 
-By number of homes, the largest are Pell Place (317 homes), Camino Villas (316 homes), East Bluff (306 homes). Bigger communities tend to have more sales each year, which makes prices easier to compare.
+By number of homes, the largest are Camino Villas (316 homes), Pell Place (313 homes), East Bluff (306 homes). Bigger communities tend to have more sales each year, which makes prices easier to compare.
 
 ### Are there newer condos and townhomes in Carmel Valley?
 

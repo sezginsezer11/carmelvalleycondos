@@ -36,6 +36,10 @@ AREAS = [
 CONDO_FOLDER = "Carmel Valley Condos"
 
 # California Title Company chart (2012): area key, name, homes; (a) = condo/fractional ownership.
+# Counts Sez chose over the 2012 chart. Pell Place: 313 units in San Diego County address records
+# (3857 Pell Pl 74, 3877 Pell Pl 112, 3887 Pell Pl 127); Sez picked the county count on 2026-12-23.
+HOME_COUNT_OVERRIDES = {"Pell Place": 313}
+
 CHART = {
     "n": "Alta Mar 216;Cambria (a) 235;Del Mar Summit 5;Derby Point 10;East Bluff (a) 306;Heights 566;Lexington Summit 14;Martinique (a) 116;Mayfield 66;Pacifica (a) 192;Palmilla (a) 92;Promontory 190;Regentz Square (a) 29;San Remo 289;Santa Fe Summit 187;Stallions Crossing 48;Sundowner Estates 6;Torrey Del Mar 47;Torrey Glen 151;Venezia 42;Vista Santa Barbara 85;Windmill Estates 6;4x4 Construction 4",
     "s": "Amador 38;Andalucia (a) 184;Antares (a) 100;Arborlake (a) 189;Bayshore 149;Cantamar 227;Canyon Ridge (a) 116;Carmel Point (a) 202;Carmel Village 51;Carmel Villas (a) 316;Chateau Village (a) 170;Coral Cove (a) 118;Creek Park 155;Crest Del Mar (a) 197;Del Mar Bluffs 120;Del Mar Place 241;Del Mar Villas (a) 241;Elysian (a) 160;Estates 99;Granada 73;Groves (a) 173;Halcyon (a) 184;Heights 566;Hunt Club 50;Huntington Heights 132;La Plage (a) 126;Lakes (a) 192;Montemar (a) 118;Palacio 422;Palermo (a) 188;Palisades 164;Palma Del Mar 78;Pelagos (a) 99;Pell Place (a) 317;Pines 176;Private Collection 40;Promontory 190;Provence 57;San Remo 289;Seabridge 171;Sonoma 219;Stone Canyon (a) 99;Sunstream (a) 260;The Heights (a) 267;Triple Crown 41;Verona 8;Watercolors 79;Wild Horse 55;Windwood (a) 167",
@@ -66,7 +70,8 @@ def parse_chart():
         for part in txt.split(";"):
             m = re.match(r"(.+?)\s*(\(a\))?\s+(\d+)$", part.strip())
             name = m.group(1).strip()
-            out.setdefault(name.lower(), []).append({"name": name, "area": area, "homes": int(m.group(3)), "condo": bool(m.group(2))})
+            homes = HOME_COUNT_OVERRIDES.get(name, int(m.group(3)))
+            out.setdefault(name.lower(), []).append({"name": name, "area": area, "homes": homes, "condo": bool(m.group(2))})
     return out
 
 

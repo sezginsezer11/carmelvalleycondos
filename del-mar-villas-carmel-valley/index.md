@@ -173,6 +173,16 @@ Newer buildings with underground garage parking, for buyers ready to pay more fo
 
 [Carmel Pointe condos for sale →](https://www.carmelvalleycondos.com/carmel-pointe-carmel-valley/)
 
+![Pell Place condos in Carmel Valley, San Diego](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/pell-place/pell-place-carmel-valley-01.jpg)
+
+### Pell Place
+
+HOA $398–$473/mo · Built 2005–2006
+
+Newer condos near the same schools, with elevators and a gated garage, at a higher monthly fee.
+
+[Elevator buildings at Pell Place →](https://www.carmelvalleycondos.com/pell-place-carmel-valley/)
+
 ![Camino Villas condo community in Carmel Valley, San Diego](https://www.carmelvalleycondos.com/images/camino-villas-condos-carmel-valley.webp)
 
 ### Camino Villas
